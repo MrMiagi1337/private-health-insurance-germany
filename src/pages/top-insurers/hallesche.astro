@@ -2,22 +2,19 @@
 import Layout from '../../layouts/Layout.astro';
 import '../../styles/review.css';
 import ConsultationCTA from '../../components/ConsultationCTA.astro';
+import ReviewOthers from '../../components/ReviewOthers.astro';
 
 const insurer = {
   name: "Hallesche",
-  tagline: "Specialist private health insurer with some of the best dental coverage in Germany and historically low premium increases.",
+  tagline: "Specialist private health insurer with a clear focus on dental coverage and historically low premium increases.",
   founded: "1933",
   hq: "Stuttgart",
   type: "Mutual insurer",
-  englishSupport: "&#9733;&#9733;&#9733;&#9734;&#9734;",
-  pricing: "&#9733;&#9733;&#9733;&#9733;&#9734;",
-  coverage: "&#9733;&#9733;&#9733;&#9733;&#9733;",
-  service: "&#9733;&#9733;&#9733;&#9733;&#9734;",
-  pros: ["Market-leading dental coverage across most tariffs", "Historically very low premium increases", "Mutual structure with no shareholder pressure", "Strong customer satisfaction scores", "Good outpatient mental health coverage"],
+  pros: ["Strong dental coverage in many tariffs", "Historically very low premium increases", "Mutual structure with no shareholder pressure", "Good outpatient mental health coverage"],
   cons: ["Limited English customer service", "Smaller brand, less known outside Germany", "Digital tools lag behind Allianz and DKV", "Some tariffs are region-centric in hospital networks"],
   tariffs: [{"name": "NK Plus", "level": "Premium", "desc": "Full single room, Chefarzt, 100% dental, comprehensive mental health coverage"}, {"name": "NK Select", "level": "Mid-range", "desc": "Two-bed room, 80% dental, strong outpatient, deductible options"}, {"name": "NK Start", "level": "Entry", "desc": "Higher deductible entry tariff, good dental even at entry level"}],
   bestFor: "Anyone who values strong dental coverage, long-term cost stability, and is comfortable managing in German.",
-  verdict: "Hallesche is the insurer dentists recommend. Its dental coverage is genuinely best-in-class with no fine print exclusions. Combined with one of the best premium-stability records in the market, Hallesche is a favourite among brokers who think long-term. If dental costs are a concern and you plan to stay in Germany for many years, Hallesche deserves a spot on your shortlist.",
+  verdict: "Hallesche is worth a look if dental cover matters to you. Its tariffs put a clear focus on dental, and it has a record of restrained premium increases, which brokers who think long-term value. If dental costs are a concern and you plan to stay in Germany for many years, Hallesche deserves a spot on your shortlist.",
 };
 
 const schema = {
@@ -25,7 +22,7 @@ const schema = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Hallesche Private Health Insurance Review 2026 - Private Health Insurance Germany",
+      "headline": "Hallesche Private Health Insurance Review 2026",
       "author": { "@type": "Person", "name": "Marco Maurelli", "url": "https://private-health-insurance-germany.com/about" },
       "dateModified": "2026-04-01"
     },
@@ -42,42 +39,41 @@ const schema = {
 ---
 
 <Layout
-  title="Hallesche Private Health Insurance Review 2026 - Private Health Insurance Germany"
+  title="Hallesche Private Health Insurance Review 2026"
   description="Independent review of Hallesche private health insurance in Germany. Pros, cons, tariffs, English support, and who Hallesche private health insurance is best for in 2026."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <main id="main">
-    <div class="review-wrap container">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="/">Home</a></li>
-          <li aria-hidden="true">&#8250;</li>
-          <li><a href="/top-insurers">Top Insurers</a></li>
-          <li aria-hidden="true">&#8250;</li>
-          <li aria-current="page">{insurer.name}</li>
-        </ol>
-      </nav>
-
-      <header class="review-header">
-        <span class="page-tag">Insurer Review</span>
-        <h1>{insurer.name} Private Health Insurance Review</h1>
-        <p class="review-tagline">{insurer.tagline}</p>
-        <div class="meta-row">
-          <span class="meta-item">By Marco Maurelli</span>
-          <span class="meta-item">Updated April 2026</span>
-          <span class="meta-item">5 min read</span>
+    <section class="review-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-hidden="true">&#8250;</li>
+            <li><a href="/top-insurers">Top Insurers</a></li>
+            <li aria-hidden="true">&#8250;</li>
+            <li aria-current="page">{insurer.name}</li>
+          </ol>
+        </nav>
+        <div class="review-hero-row">
+          <div class="review-logo"><img src="/logos/hallesche.svg" alt="Hallesche logo" width="140" height="56" /></div>
+          <div class="review-header">
+            <span class="page-tag">Insurer Review</span>
+            <h1>{insurer.name} Private Health Insurance Review</h1>
+            <p class="review-tagline">{insurer.tagline}</p>
+            <div class="meta-row">
+            <span class="meta-item">By Marco Maurelli</span>
+            <span class="meta-item">Updated April 2026</span>
+            <span class="meta-item">5 min read</span>
+            </div>
+          </div>
         </div>
-      </header>
+      </div>
+    </section>
+    <div class="review-wrap container">
 
       <div class="review-grid">
         <div class="review-main">
-          <div class="scores-card">
-            <div class="score-item"><span class="score-label">English support</span><span class="score-stars" set:html={insurer.englishSupport}></span></div>
-            <div class="score-item"><span class="score-label">Pricing</span><span class="score-stars" set:html={insurer.pricing}></span></div>
-            <div class="score-item"><span class="score-label">Coverage</span><span class="score-stars" set:html={insurer.coverage}></span></div>
-            <div class="score-item"><span class="score-label">Service</span><span class="score-stars" set:html={insurer.service}></span></div>
-          </div>
-
           <div class="review-body">
             <h2>Overview</h2>
             <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market. As a {insurer.type}, it brings distinct advantages in terms of how it balances policyholder interests with long-term financial sustainability.</p>
@@ -99,11 +95,6 @@ const schema = {
 
             <h2>Verdict</h2>
             <p>{insurer.verdict}</p>
-
-            <div class="cta-inline">
-              <p>Want a personalised {insurer.name} quote alongside other top insurers?</p>
-              <a href="/free-consultation" class="btn-primary">Get free broker comparison &#8594;</a>
-            </div>
           </div>
         </div>
 
@@ -120,20 +111,11 @@ const schema = {
               <a href="/free-consultation" class="sc-btn">Get a quote &#8594;</a>
             </div>
           </div>
-          <div class="sidebar-nav-card">
-            <p class="sidebar-label">Other reviews</p>
-            <ul>
-              <li><a href="/top-insurers/debeka">Debeka</a></li>
-              <li><a href="/top-insurers/allianz">Allianz</a></li>
-              <li><a href="/top-insurers/dkv">DKV</a></li>
-              <li><a href="/top-insurers/hallesche">Hallesche</a></li>
-              <li><a href="/top-insurers">All 10 insurers &#8594;</a></li>
-            </ul>
-          </div>
+          <ReviewOthers current="hallesche" />
         </aside>
       </div>
     </div>
-    <ConsultationCTA />
+    <ConsultationCTA phone={false} />
   </main>
 </Layout>
 

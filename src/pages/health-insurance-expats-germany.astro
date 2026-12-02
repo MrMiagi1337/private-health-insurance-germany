@@ -12,7 +12,7 @@ const schema = {
           "name": "What health insurance do expats need in Germany?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "All residents in Germany are legally required to have health insurance. Expats have three options: public public health insurance (mandatory for employees earning below €77,400/year), private private health insurance (available to high earners, self-employed, and civil servants), or expat/travel health insurance for short stays under 3 months."
+            "text": "All residents in Germany are legally required to have health insurance. Expats have three options: public public health insurance (mandatory for employees earning below €84,150/year), private private health insurance (available to high earners, self-employed, and civil servants), or expat/travel health insurance for short stays under 3 months."
           }
         },
         {
@@ -20,7 +20,7 @@ const schema = {
           "name": "Can expats get private health insurance in Germany?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Expats who are employed and earn above €77,400 gross per year can choose private health insurance. Self-employed expats can choose private health insurance at any income level. Private health insurance typically offers better coverage, faster specialist access, and English-speaking support."
+            "text": "Yes. Expats who are employed and earn above €84,150 gross per year can choose private health insurance. Self-employed expats can choose private health insurance at any income level. Private health insurance typically offers better coverage, faster specialist access, and English-speaking support."
           }
         },
         {
@@ -28,7 +28,7 @@ const schema = {
           "name": "How much does health insurance cost for expats in Germany?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Public health insurance contributions are 14.6% + supplement (~1.6%) of gross salary, split with your employer. A €70,000 salary means roughly €540/month total, ~€270 from you. Private health insurance for a healthy 30-year-old expat costs €210–360/month. Employers contribute up to €421/month toward private health insurance as well."
+            "text": "Public health insurance contributions are 14.6% + supplement (~1.6%) of gross salary, split with your employer. A €70,000 salary means roughly €540/month total, ~€270 from you. Private health insurance for a 30-year-old expat costs €210–360/month. Employers contribute up to €421/month toward private health insurance as well."
           }
         },
         {
@@ -36,7 +36,7 @@ const schema = {
           "name": "Which health insurance is best for expats in Germany?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For expats earning above €77,400/year, private health insurance is usually better: lower cost, better coverage, English service. For expats below the threshold, public health insurance is mandatory. Recommended private health insurers for expats: DKV, HanseMerkur, Allianz, Hallesche."
+            "text": "For expats earning above €84,150/year, private health insurance is usually better: lower cost, better coverage, English service. For expats below the threshold, public health insurance is mandatory. Recommended private health insurers for expats: DKV, HanseMerkur, Allianz, Hallesche."
           }
         }
       ]
@@ -54,7 +54,7 @@ const schema = {
 const options = [
   {
     name: 'Public public health insurance',
-    tag: 'Mandatory below €77,400/yr',
+    tag: 'Mandatory below €84,150/yr',
     who: 'Employees below income threshold',
     cost: '~€270/month (employee share at €70k)',
     pros: ['Family members covered free', 'No health questionnaire', 'Employer pays ~50%'],
@@ -65,7 +65,7 @@ const options = [
   {
     name: 'Private private health insurance',
     tag: 'Best for high earners & self-employed',
-    who: 'Employees above €77,400/yr, freelancers',
+    who: 'Employees above €84,150/yr, freelancers',
     cost: '€210–480/month (age & plan dependent)',
     pros: ['Private hospital room', 'Direct specialist access', 'English-speaking insurers', 'Premium fixed at entry age'],
     cons: ['Separate premium per child', 'Health questionnaire required', 'Hard to switch back'],
@@ -132,7 +132,7 @@ const insurers = [
           <div class="hcard-price">€270<span>/mo</span></div>
           <div class="hcard-desc">Your share at €70k salary · employer pays ~50%</div>
         </div>
-        <div class="hcard-note">Most expats above €77,400/yr save with private health insurance</div>
+        <div class="hcard-note">Most expats above €84,150/yr save with private health insurance</div>
       </div>
     </div>
   </section>
@@ -140,7 +140,7 @@ const insurers = [
   <!-- ── STATS BAR ── -->
   <div class="stats-bar">
     <div class="container-wide stats-inner">
-      <div class="stat-item"><span class="stat-num">€77,400</span><span class="stat-label">2026 income threshold for private health insurance</span></div>
+      <div class="stat-item"><span class="stat-num">€84,150</span><span class="stat-label">2027 income threshold for private health insurance</span></div>
       <div class="stat-div"></div>
       <div class="stat-item"><span class="stat-num">40+</span><span class="stat-label">Insurers compared</span></div>
       <div class="stat-div"></div>
@@ -195,7 +195,7 @@ const insurers = [
         <div class="check-item check-yes">
           <div class="check-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
           <div>
-            <strong>Employed above €77,400/year gross</strong>
+            <strong>Employed above €84,150/year gross</strong>
             <p>You can opt into private health insurance if you earn above the 2026 Versicherungspflichtgrenze. You must have exceeded the threshold in the previous year too (or be starting a new job above it).</p>
           </div>
         </div>
@@ -217,7 +217,7 @@ const insurers = [
           <div class="check-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></div>
           <div>
             <strong>Employed below the income threshold</strong>
-            <p>If you earn below €77,400/year as an employee, public health insurance is mandatory. You cannot switch to private health insurance until your income exceeds the threshold for a full calendar year.</p>
+            <p>If you earn below €84,150/year as an employee, public health insurance is mandatory. You cannot switch to private health insurance until your income exceeds the threshold for a full calendar year.</p>
           </div>
         </div>
       </div>
@@ -268,7 +268,7 @@ const insurers = [
           </tbody>
         </table>
       </div>
-      <p class="table-note">All figures approximate for 2026. Private health insurance amounts assume mid-range plan. Employer private health insurance contribution capped at ~€421/month. <a href="/calculator">Use the calculator for your exact numbers →</a></p>
+      <p class="table-note">All figures approximate for 2026. Private health insurance amounts assume mid-range plan. Employer private health insurance contribution capped at ~€421/month. <a href="/private-health-insurance-calculator">Use the calculator for your exact numbers →</a></p>
     </div>
   </section>
 

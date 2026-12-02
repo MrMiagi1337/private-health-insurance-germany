@@ -1,0 +1,14 @@
+---
+// Article body: prose column (full width of its column) + sticky aside with table of contents and a free-consultation card.
+interface Props { toc: { id: string; label: string }[] }
+const { toc } = Astro.props;
+---
+<section class="art">
+  <div class="wrap art-grid">
+    <div class="prose"><slot /></div>
+    <aside class="art-aside">
+      <nav class="toc" aria-label="On this page"><b>On this page</b><ol>{toc.map((t) => <li><a href={`#${t.id}`}>{t.label}</a></li>)}</ol></nav>
+      <div class="aside-cta"><b>Not sure what applies to you?</b><p>A licensed broker checks your case in English. Our whole service is free.</p><a class="btn yel sm" href="/free-consultation">Free consultation</a></div>
+    </aside>
+  </div>
+</section>

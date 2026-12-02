@@ -9,8 +9,8 @@ const steps = [
     ['Employee', 'Employee'], ['Self-employed', 'Self-employed or freelancer'], ['Student', 'Student'], ['Other', 'Civil servant'], ['Other', 'Other'],
   ] },
   { key: 'income', title: 'What is your approximate gross annual income?', hint: 'A rough band is enough. You can also skip this.', name: 'income', options: [
-    ['Under 30,000 EUR', 'Under €30,000'], ['30,000 to 50,000 EUR', '€30,000 to €50,000'], ['50,000 to 77,400 EUR', '€50,000 to €77,400'],
-    ['77,400 to 100,000 EUR', '€77,400 to €100,000'], ['Over 100,000 EUR', 'Over €100,000'], ['Prefer not to say', 'Prefer not to say'],
+    ['Under 30,000 EUR', 'Under €30,000'], ['30,000 to 50,000 EUR', '€30,000 to €50,000'], ['50,000 to 84,150 EUR', '€50,000 to €84,150'],
+    ['84,150 to 100,000 EUR', '€84,150 to €100,000'], ['Over 100,000 EUR', 'Over €100,000'], ['Prefer not to say', 'Prefer not to say'],
   ] },
   { key: 'household', title: 'Who needs cover?', hint: 'Partners and children can change the best option.', name: 'household', options: [
     ['Single', 'Just me'], ['With partner', 'Me and my partner'], ['With children', 'Me and my children'], ['With partner and children', 'Me, my partner and children'],
@@ -63,7 +63,7 @@ const uid = 'cf';
       <p class="hint">A licensed broker calls you back, in English. The advice is free for you.</p>
       <div class="field"><label for={`${uid}-name`}>Full name</label><input id={`${uid}-name`} name="name" autocomplete="name" required /><p class="err" data-err-for="name" hidden></p></div>
       <div class="field"><label for={`${uid}-email`}>Email</label><input id={`${uid}-email`} name="email" type="email" autocomplete="email" required /><p class="err" data-err-for="email" hidden></p></div>
-      <div class="field"><label for={`${uid}-phone`}>Phone <span class="opt-tag">(for the callback)</span></label><input id={`${uid}-phone`} name="phone" type="tel" inputmode="tel" autocomplete="tel" /></div>
+      <div class="field"><label for={`${uid}-phone`}>Phone <span class="opt-tag">(for the callback)</span></label><input id={`${uid}-phone`} name="phone" type="tel" inputmode="tel" autocomplete="tel" required /><p class="err" data-err-for="phone" hidden></p></div>
       <div class="field"><label for={`${uid}-cb`}>Preferred callback time</label>
         <select id={`${uid}-cb`} name="callback">
           <option value="No preference">No preference</option>
@@ -191,13 +191,14 @@ const uid = 'cf';
     form.addEventListener('submit', async (ev) => {
       ev.preventDefault();
       formErr.hidden = true;
-      const name = el('name').value.trim(), email = el('email').value.trim();
+      const name = el('name').value.trim(), email = el('email').value.trim(), phone = el('phone').value.trim();
       const consent = (el('consent') as HTMLInputElement).checked;
-      const okName = name.length >= 2, okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      const okName = name.length >= 2, okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email), okPhone = /^\+?[\d\s()\/-]{6,}$/.test(phone) && phone.replace(/\D/g,'').length >= 6;
       setErr('name', okName ? '' : 'Please enter your full name.');
       setErr('email', okEmail ? '' : 'Please enter a valid email address.');
+      setErr('phone', okPhone ? '' : 'Please enter your phone number so we can call you back.');
       setErr('consent', consent ? '' : 'Please confirm your consent to continue.');
-      if (!okName || !okEmail || !consent) { form.querySelector<HTMLElement>('[aria-invalid="true"], [data-err-for="consent"]:not([hidden])')?.focus?.(); return; }
+      if (!okName || !okEmail || !okPhone || !consent) { form.querySelector<HTMLElement>('[aria-invalid="true"], [data-err-for="consent"]:not([hidden])')?.focus?.(); return; }
       const v = (n: string) => checked(n)?.dataset.label || checked(n)?.value || '';
       const income = v('income'), household = v('household'), since = v('since'), plan = v('plan');
       const callback = (el('callback') as unknown as HTMLSelectElement).value;

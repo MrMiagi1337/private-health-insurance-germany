@@ -21,15 +21,11 @@ const PHONE = '+49 711 96 98 17 20';
       <span class="lf-av" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c.6-3.3 3-5 6-5s5.4 1.7 6 5"/><path d="M16 5.6a3 3 0 010 5.8M18 14.4c1.7.6 2.7 2.1 3 4.6"/></svg></span>
       <p class="lf-name">Independent consultants</p>
       <p class="lf-role">My Healthcare Broker, advice in English</p>
-      <a class="lf-tel" href="tel:+4971196981720">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
-        <span>{PHONE}</span>
-      </a>
     </div>
     <form novalidate data-form>
       <Input uid={uid} label="Full name" name="name" required autocomplete="name" />
       <Input uid={uid} label="Email" name="email" type="email" required autocomplete="email" />
-      <Input uid={uid} label="Phone" name="phone" type="tel" optional autocomplete="tel" inputmode="tel" />
+      <Input uid={uid} label="Phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" />
       <fieldset>
         <legend>Your situation</legend>
         <div class="tiles">
@@ -166,17 +162,18 @@ const PHONE = '+49 711 96 98 17 20';
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       formErr.hidden = true;
-      const name = val('name').value.trim(), email = val('email').value.trim();
+      const name = val('name').value.trim(), email = val('email').value.trim(), phone = val('phone').value.trim();
       const consent = val('consent').checked;
-      const okName = name.length >= 2, okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      const okName = name.length >= 2, okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email), okPhone = /^\+?[\d\s()\/-]{6,}$/.test(phone) && phone.replace(/\D/g,'').length >= 6;
       setErr('name', okName ? '' : 'Please enter your full name.');
       setErr('email', okEmail ? '' : 'Please enter a valid email address.');
+      setErr('phone', okPhone ? '' : 'Please enter your phone number so we can call you back.');
       setErr('consent', consent ? '' : 'Please confirm your consent to continue.');
-      if (!okName || !okEmail || !consent) { form.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus(); return; }
+      if (!okName || !okEmail || !okPhone || !consent) { form.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus(); return; }
       const status = (form.querySelector('input[name="status"]:checked') as HTMLInputElement | null)?.value || '';
       const payload = {
         source: root.dataset.source || 'phig-contact',
-        name, email, phone: val('phone').value.trim(), status, consent,
+        name, email, phone, status, consent,
         hp: val('company').value, ts: Number(val('ts').value),
         pageUrl: location.href, landingPage: attr.landingPage, referrer: attr.referrer,
         utmSource: attr.utmSource, utmMedium: attr.utmMedium, utmCampaign: attr.utmCampaign,

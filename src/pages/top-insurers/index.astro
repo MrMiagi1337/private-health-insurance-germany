@@ -1,155 +1,90 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 
-const insurers = [
+const insurersUnsorted = [
   {
-    rank: 1,
     name: 'Debeka',
     slug: 'debeka',
     logo: '/logos/debeka.svg',
     tagline: 'Best for civil servants and families',
-    highlight: 'Largest private health insurer by members. Renowned for long-term premium stability and strong Beihilfe tariffs.',
-    badge: 'Top Pick',
-    badgeColor: 'green',
-    score: '9.4',
-    color: '#c0392b',
-    bgColor: '#fef2f2',
+    highlight: 'One of the largest private health insurers. Known for long-term premium stability and Beihilfe tariffs.',
     tags: ['Civil servants', 'Families', 'Stable premiums'],
   },
   {
-    rank: 2,
     name: 'Allianz',
     slug: 'allianz',
     logo: '/logos/allianz.svg',
     tagline: 'Premium coverage, global network',
-    highlight: 'Germany\'s most recognized insurer with outstanding English-language support and digital claims processing.',
-    badge: 'Premium',
-    badgeColor: 'blue',
-    score: '9.2',
-    color: '#003781',
-    bgColor: '#eff6ff',
+    highlight: 'A widely known insurer with English-language support and digital claims processing.',
     tags: ['English support', 'Global coverage', 'Digital-first'],
   },
   {
-    rank: 3,
     name: 'DKV',
     slug: 'dkv',
     logo: '/logos/dkv.svg',
-    tagline: 'Largest private insurer by market share',
-    highlight: 'Widest range of tariffs covering every profile. Strong reputation and consistent customer satisfaction.',
-    badge: 'Most Popular',
-    badgeColor: 'teal',
-    score: '9.0',
-    color: '#0055a4',
-    bgColor: '#eff6ff',
-    tags: ['All profiles', 'Tariff variety', 'High satisfaction'],
+    tagline: 'Broad tariff range, part of ERGO Group',
+    highlight: 'Widest range of tariffs covering every profile. Strong reputation and a broad network.',
+    tags: ['All profiles', 'Tariff variety', 'Broad network'],
   },
   {
-    rank: 4,
     name: 'HanseMerkur',
     slug: 'hansemerkur',
     logo: '/logos/hansemerkur.svg',
     tagline: 'Flexible plans, great for new expats',
     highlight: 'Known for expat-friendly onboarding, good English customer service, and competitive entry pricing.',
-    badge: 'Expat-Friendly',
-    badgeColor: 'green',
-    score: '8.8',
-    color: '#1a7a44',
-    bgColor: '#f0fdf4',
     tags: ['Expats', 'English support', 'Flexible plans'],
   },
   {
-    rank: 5,
     name: 'Signal Iduna',
     slug: 'signal-iduna',
     logo: '/logos/signal-iduna.svg',
     tagline: 'Competitive rates, solid coverage',
     highlight: 'Strong mid-market option with transparent pricing, broad network coverage, and reliable customer service.',
-    badge: '',
-    badgeColor: '',
-    score: '8.5',
-    color: '#d97706',
-    bgColor: '#fffbeb',
     tags: ['Competitive pricing', 'Broad network'],
   },
   {
-    rank: 6,
     name: 'AXA',
     slug: 'axa',
     logo: '/logos/axa.svg',
     tagline: 'International-friendly, digital-first',
-    highlight: 'Top pick for frequent travelers and professionals with international ties. Excellent digital portal.',
-    badge: '',
-    badgeColor: '',
-    score: '8.4',
-    color: '#00008f',
-    bgColor: '#eef2ff',
+    highlight: 'A fit for frequent travelers and professionals with international ties. Digital-first service.',
     tags: ['International', 'Digital tools', 'Travel cover'],
   },
   {
-    rank: 7,
     name: 'Barmenia',
     slug: 'barmenia',
     logo: '/logos/barmenia.svg',
     tagline: 'Balanced coverage and cost',
     highlight: 'Good mid-range tariffs with a long track record. Reasonable premiums for employees under 35.',
-    badge: '',
-    badgeColor: '',
-    score: '8.2',
-    color: '#c2410c',
-    bgColor: '#fff7ed',
     tags: ['Mid-range', 'Under 35', 'Stable history'],
   },
   {
-    rank: 8,
     name: 'Hallesche',
     slug: 'hallesche',
     logo: '/logos/hallesche.svg',
-    tagline: 'Top customer satisfaction ratings',
-    highlight: 'Consistently scores highest in independent customer satisfaction surveys. Excellent claims experience.',
-    badge: 'Highly Rated',
-    badgeColor: 'purple',
-    score: '8.8',
-    color: '#7e22ce',
-    bgColor: '#faf5ff',
-    tags: ['Customer satisfaction', 'Fast claims'],
+    tagline: 'Known for dental cover and stable premiums',
+    highlight: 'Well regarded for dental cover and a long record of stable premiums. Popular with brokers who think long-term.',
+    tags: ['Dental cover', 'Stable premiums'],
   },
   {
-    rank: 9,
     name: 'Gothaer',
     slug: 'gothaer',
     logo: '/logos/gothaer.svg',
     tagline: 'Reliable, long-established insurer',
     highlight: 'Founded in 1820. Solid financials, good tariff flexibility, and strong regional service network.',
-    badge: '',
-    badgeColor: '',
-    score: '8.0',
-    color: '#0369a1',
-    bgColor: '#f0f9ff',
     tags: ['Established', 'Flexible tariffs'],
   },
   {
-    rank: 10,
     name: 'Continentale',
     slug: 'continentale',
     logo: '/logos/continentale.svg',
     tagline: 'Strong for civil servants and employees',
     highlight: 'Competitive Beihilfe-supplement tariffs and good value plans for public sector employees.',
-    badge: '',
-    badgeColor: '',
-    score: '7.9',
-    color: '#1e3a5f',
-    bgColor: '#f0f4ff',
     tags: ['Civil servants', 'Beihilfe', 'Good value'],
   },
 ];
 
-const badgeStyles: Record<string, { bg: string; color: string }> = {
-  green:  { bg: '#dcfce7', color: '#15803d' },
-  blue:   { bg: '#dbeafe', color: '#1d4ed8' },
-  teal:   { bg: 'var(--blue-tint)', color: 'var(--blue-dk)' },
-  purple: { bg: '#ede9fe', color: '#7c3aed' },
-};
+const insurers = [...insurersUnsorted].sort((a, b) => a.name.localeCompare(b.name));
 
 const schema = {
   "@context": "https://schema.org",
@@ -166,7 +101,7 @@ const schema = {
 ---
 
 <Layout
-  title="Best Private Health Insurance in Germany 2026 — Top 10 Insurers"
+  title="Best Private Health Insurance Germany 2026: 10 Insurers"
   description="Independent comparison of the 10 best private health insurance companies in Germany for expats: coverage, costs, English support, and who each suits."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
@@ -174,22 +109,19 @@ const schema = {
   <main id="main">
     <div class="page-wrap">
 
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
+      <!-- Hero header -->
+      <div class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
           <ol>
             <li><a href="/">Home</a></li>
             <li aria-hidden="true">›</li>
             <li aria-current="page">Top Insurers</li>
           </ol>
         </nav>
-      </div>
-
-      <!-- Hero header -->
-      <div class="page-hero">
-        <div class="container">
           <span class="page-kicker">Independent Review · 2026</span>
-          <h1>Top 10 Private Health Insurers in Germany</h1>
-          <p class="page-lead">Ranked by coverage quality, pricing, English support, and suitability for expats. Reviewed by licensed brokers.</p>
+          <h1>Private Health Insurers in Germany: 10 Reviewed</h1>
+          <p class="page-lead">Ten insurers that expats ask about most, listed alphabetically. Each review covers tariffs, English support and who the insurer suits. Written by licensed brokers.</p>
           <div class="meta-row">
             <span class="meta-item">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
@@ -211,38 +143,17 @@ const schema = {
       <div class="container-wide grid-section">
         <div class="insurers-grid">
           {insurers.map(ins => {
-            const bs = ins.badgeColor ? badgeStyles[ins.badgeColor] : null;
             return (
-              <a href={`/top-insurers/${ins.slug}`} class="insurer-card" style={`--brand:${ins.color};--brand-bg:${ins.bgColor}`}>
-                <!-- Rank chip -->
-                <div class="card-rank">#{ins.rank}</div>
-
+              <a href={`/top-insurers/${ins.slug}`} class="insurer-card">
                 <!-- Avatar -->
                 <div class="card-avatar">
                   <img src={ins.logo} alt={`${ins.name} logo`} class="avatar-logo" width="100" height="40" loading="lazy" />
-                  <div class="avatar-glow" aria-hidden="true"></div>
-                </div>
+                                  </div>
 
                 <!-- Name + badge -->
                 <div class="card-head">
                   <h2 class="card-name">{ins.name}</h2>
-                  {ins.badge && bs && (
-                    <span class="card-badge" style={`background:${bs.bg};color:${bs.color}`}>{ins.badge}</span>
-                  )}
-                </div>
-
-                <!-- Score -->
-                <div class="card-score">
-                  <span class="score-num">{ins.score}</span>
-                  <div class="score-stars" aria-label={`Score ${ins.score} out of 10`}>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
-                  </div>
-                  <span class="score-label">/10</span>
-                </div>
+                                  </div>
 
                 <!-- Tagline -->
                 <p class="card-tagline">{ins.tagline}</p>
@@ -263,8 +174,6 @@ const schema = {
                   <svg class="cta-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </div>
 
-                <!-- Decorative 3D highlight edge -->
-                <div class="card-edge" aria-hidden="true"></div>
               </a>
             );
           })}
@@ -298,7 +207,7 @@ const schema = {
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
               </div>
               <h3>Family situation</h3>
-              <p>If you have children or a non-working spouse to insure, compare total family costs — the difference can be hundreds per month.</p>
+              <p>If you have children or a non-working spouse to insure, compare total family costs, because the difference can be hundreds per month.</p>
             </div>
             <div class="guide-card">
               <div class="guide-icon">
@@ -329,189 +238,56 @@ const schema = {
 <style>
   .page-wrap { padding-bottom: 5rem; }
 
-  /* Breadcrumb */
-  .breadcrumb ol { display: flex; align-items: center; gap: .4rem; list-style: none; flex-wrap: wrap; padding-top: 1.5rem; margin-bottom: 1.5rem; }
-  .breadcrumb li { font-size: .8rem; color: var(--muted); }
-  .breadcrumb a { color: var(--muted); transition: color var(--ease); }
-  .breadcrumb a:hover { color: var(--text); }
-
-  /* Hero header */
-  .page-hero {
-    background: var(--navy);
-    padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(2rem, 5vw, 3rem);
-    margin-bottom: 3rem;
-  }
-  .page-kicker {
-    display: inline-block;
-    font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
-    color: var(--primary); background: rgba(255,107,74,.12);
-    padding: 4px 12px; border-radius: 999px; margin-bottom: 1rem;
-    border: 1px solid rgba(255,107,74,.2);
-  }
-  .page-hero h1 {
-    font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; letter-spacing: -.04em; line-height: 1.1;
-    color: #fff; margin-bottom: .85rem;
-  }
-  .page-lead { font-size: 1.05rem; color: rgba(255,255,255,.65); line-height: 1.65; max-width: 560px; margin-bottom: 1.25rem; }
+  /* Hero band */
+  .page-hero { background: #073937; padding: 28px 0 56px; margin-bottom: 3.5rem; }
+  .page-hero .breadcrumb ol { display: flex; align-items: center; gap: 6px; list-style: none; flex-wrap: wrap; margin: 0 0 32px; padding: 0; font-size: 14px; }
+  .page-hero .breadcrumb li, .page-hero .breadcrumb a { color: rgba(255,255,255,.7); }
+  .page-hero .breadcrumb a:hover { color: #fff; text-decoration: underline; }
+  .page-hero .breadcrumb [aria-current="page"] { color: #fff; font-weight: 600; }
+  .page-kicker { display: inline-block; font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #F5B700; background: rgba(245,183,0,.12); border: 1px solid rgba(245,183,0,.5); padding: 5px 14px; border-radius: 999px; margin-bottom: 16px; }
+  .page-hero h1 { font-size: clamp(2rem, 5vw, 3.1rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; color: #fff; margin-bottom: 14px; }
+  .page-lead { font-size: 1.1rem; color: rgba(255,255,255,.82); line-height: 1.65; max-width: 640px; margin-bottom: 1.25rem; }
   .meta-row { display: flex; gap: 1.5rem; flex-wrap: wrap; }
-  .meta-item {
-    display: flex; align-items: center; gap: .4rem;
-    font-size: .8rem; color: rgba(255,255,255,.45); font-weight: 500;
-  }
+  .meta-item { display: flex; align-items: center; gap: .4rem; font-size: .85rem; color: rgba(255,255,255,.65); font-weight: 500; }
 
   /* Grid */
-  .grid-section { margin-bottom: 4rem; }
-  .insurers-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1.5rem;
-  }
+  .grid-section { margin-bottom: 4.5rem; }
+  .insurers-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
 
   /* Card */
-  .insurer-card {
-    position: relative;
-    background: #fff;
-    border: 1.5px solid var(--border);
-    border-radius: 4px;
-    padding: 1.75rem 1.5rem 1.5rem;
-    display: flex; flex-direction: column; gap: .6rem;
-    text-decoration: none;
-    cursor: pointer;
-    overflow: hidden;
-    transform-style: preserve-3d;
-    transition:
-      transform .25s cubic-bezier(.2,.8,.4,1),
-      box-shadow .25s cubic-bezier(.2,.8,.4,1),
-      border-color .2s ease;
-    box-shadow:
-      0 1px 3px rgba(0,0,0,.06),
-      0 4px 12px rgba(0,0,0,.05),
-      0 0 0 0 var(--brand, #000);
-  }
-  .insurer-card:hover {
-    transform: perspective(800px) rotateX(-4deg) rotateY(1deg) translateY(-8px);
-    box-shadow:
-      0 2px 4px rgba(0,0,0,.04),
-      0 8px 24px rgba(0,0,0,.12),
-      0 20px 40px rgba(0,0,0,.08),
-      inset 0 1px 0 rgba(255,255,255,.8);
-    border-color: var(--brand, var(--primary));
-  }
-
-  /* Top light edge for 3D effect */
-  .card-edge {
-    position: absolute; top: 0; left: 0; right: 0; height: 1px;
-    background: none;
-    pointer-events: none;
-  }
-
-  /* Rank chip */
-  .card-rank {
-    position: absolute; top: 1rem; right: 1rem;
-    font-size: .68rem; font-weight: 800; letter-spacing: .04em;
-    color: var(--muted); background: var(--surface);
-    padding: 3px 9px; border-radius: 2px;
-    border: 1px solid var(--border);
-  }
-
-  /* Avatar */
-  .card-avatar {
-    position: relative;
-    width: 120px; height: 48px;
-    background: var(--brand-bg, #f0f4ff);
-    border: 1.5px solid color-mix(in srgb, var(--brand, #0055a4) 18%, transparent);
-    border-radius: 4px;
-    display: flex; align-items: center; justify-content: center;
-    padding: 6px 10px;
-    margin-bottom: .25rem;
-    flex-shrink: 0;
-  }
-  .avatar-logo {
-    width: 100%; height: 100%;
-    object-fit: contain;
-    display: block;
-  }
-  .avatar-glow {
-    position: absolute; inset: -4px; border-radius: 4px;
-    background: var(--brand, #0055a4); opacity: 0;
-    filter: blur(12px);
-    transition: opacity .25s ease;
-    z-index: -1;
-  }
-  .insurer-card:hover .avatar-glow { opacity: .15; }
-
-  /* Head */
+  .insurer-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 1.75rem 1.5rem 1.5rem; display: flex; flex-direction: column; gap: .7rem; text-decoration: none; box-shadow: 0 10px 30px -22px rgba(16,32,30,.35); transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+  .insurer-card:hover { transform: translateY(-4px); border-color: #0A4D4A; box-shadow: 0 18px 40px -20px rgba(16,32,30,.35); }
+  .card-avatar { width: 136px; height: 64px; background: #F7F4EE; border: 1px solid var(--border); border-radius: 14px; display: flex; align-items: center; justify-content: center; padding: 10px 14px; margin-bottom: .35rem; flex-shrink: 0; }
+  .avatar-logo { width: 100%; height: 100%; object-fit: contain; display: block; }
   .card-head { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; }
-  .card-name { font-size: 1.15rem; font-weight: 800; letter-spacing: -.03em; color: var(--text); }
-  .card-badge {
-    font-size: .62rem; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
-    padding: 2px 8px; border-radius: 2px;
-  }
-
-  /* Score */
-  .card-score { display: flex; align-items: center; gap: .3rem; }
-  .score-num { font-size: 1.1rem; font-weight: 900; color: var(--brand, var(--primary)); letter-spacing: -.03em; }
-  .score-stars { display: flex; gap: 1px; color: #f59e0b; }
-  .score-label { font-size: .75rem; color: var(--muted); font-weight: 500; }
-
-  /* Text */
-  .card-tagline { font-size: .88rem; font-weight: 600; color: var(--text); line-height: 1.4; }
-  .card-highlight { font-size: .82rem; color: var(--muted); line-height: 1.6; flex: 1; }
-
-  /* Tags */
-  .card-tags { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .1rem; }
-  .card-tag {
-    font-size: .68rem; font-weight: 600; letter-spacing: .03em;
-    color: var(--brand, var(--primary));
-    background: var(--brand-bg, #f0f4ff);
-    padding: 3px 9px; border-radius: 2px;
-    border: 1px solid color-mix(in srgb, var(--brand, #0055a4) 15%, transparent);
-  }
-
-  /* CTA */
-  .card-cta {
-    display: flex; align-items: center; gap: .4rem; margin-top: .35rem;
-    font-size: .8rem; font-weight: 700; color: var(--brand, var(--primary));
-  }
+  .card-name { font-size: 1.3rem; font-weight: 800; letter-spacing: -.02em; color: #10201E; margin: 0; }
+  .card-tagline { font-size: .95rem; font-weight: 700; color: #073937; line-height: 1.4; margin: 0; }
+  .card-highlight { font-size: .9rem; color: var(--text-muted); line-height: 1.6; flex: 1; margin: 0; }
+  .card-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .2rem; }
+  .card-tag { font-size: .75rem; font-weight: 600; color: #0A4D4A; background: #E7F0EE; padding: 4px 11px; border-radius: 999px; }
+  .card-cta { display: flex; align-items: center; gap: .4rem; margin-top: .4rem; font-size: .9rem; font-weight: 700; color: #0A4D4A; }
   .cta-arrow { transition: transform .2s ease; }
   .insurer-card:hover .cta-arrow { transform: translateX(4px); }
 
   /* Guide section */
   .guide-section { padding-top: 1rem; }
   .guide-header { margin-bottom: 2rem; }
-  .guide-header h2 { font-size: clamp(1.4rem, 3vw, 1.85rem); font-weight: 800; letter-spacing: -.03em; margin-bottom: .5rem; }
-  .guide-header p { font-size: .95rem; color: var(--muted); }
+  .guide-header h2 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; letter-spacing: -.02em; margin-bottom: .5rem; }
+  .guide-header p { font-size: 1rem; color: var(--text-muted); }
+  .guide-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+  .guide-card { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 1.6rem; box-shadow: 0 10px 30px -22px rgba(16,32,30,.35); }
+  .guide-icon { width: 44px; height: 44px; border-radius: 12px; background: #E7F0EE; display: flex; align-items: center; justify-content: center; color: #0A4D4A; margin-bottom: .9rem; }
+  .guide-card h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: .4rem; }
+  .guide-card p { font-size: .93rem; color: var(--text-muted); line-height: 1.65; }
+  .guide-card-cta { background: #073937; border-color: transparent; display: flex; flex-direction: column; justify-content: center; gap: 1.25rem; }
+  .guide-card-cta p { color: rgba(255,255,255,.82); }
+  .guide-card-cta .btn-primary { background: #F5B700; color: #10201E; align-self: flex-start; }
 
-  .guide-grid {
-    display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem;
-  }
-  .guide-card {
-    background: #fff; border: 1.5px solid var(--border); border-radius: var(--radius);
-    padding: 1.5rem; box-shadow: var(--sh-sm);
-  }
-  .guide-icon {
-    width: 40px; height: 40px; border-radius: 4px;
-    background: var(--surface); border: 1px solid var(--border);
-    display: flex; align-items: center; justify-content: center;
-    color: var(--primary); margin-bottom: .85rem;
-  }
-  .guide-card h3 { font-size: .95rem; font-weight: 700; letter-spacing: -.01em; margin-bottom: .4rem; }
-  .guide-card p { font-size: .85rem; color: var(--muted); line-height: 1.65; }
-  .guide-card-cta {
-    background: var(--navy);
-    border-color: transparent;
-    display: flex; flex-direction: column; justify-content: center; gap: 1.25rem;
-  }
-  .guide-card-cta p { color: rgba(255,255,255,.65); }
-
-  /* Responsive */
   @media (max-width: 960px) {
-    .insurers-grid { grid-template-columns: repeat(2, 1fr); }
     .guide-grid { grid-template-columns: repeat(2, 1fr); }
   }
   @media (max-width: 640px) {
     .insurers-grid { grid-template-columns: 1fr; }
     .guide-grid { grid-template-columns: 1fr; }
-    .insurer-card:hover { transform: translateY(-4px); }
   }
 </style>

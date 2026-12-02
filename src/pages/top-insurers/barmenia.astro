@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import '../../styles/review.css';
 import ConsultationCTA from '../../components/ConsultationCTA.astro';
+import ReviewOthers from '../../components/ReviewOthers.astro';
 
 const insurer = {
   name: "Barmenia",
@@ -9,13 +10,9 @@ const insurer = {
   founded: "1902",
   hq: "Wuppertal",
   type: "Mutual insurer",
-  englishSupport: "&#9733;&#9733;&#9733;&#9734;&#9734;",
-  pricing: "&#9733;&#9733;&#9733;&#9733;&#9734;",
-  coverage: "&#9733;&#9733;&#9733;&#9733;&#9734;",
-  service: "&#9733;&#9733;&#9733;&#9733;&#9734;",
   pros: ["Strong psychotherapy and mental health benefits", "Mutual structure with stable premium history", "Growing digital capabilities and app quality", "Good dental coverage across mid-range tariffs", "Competitive pricing for under-40 applicants"],
   cons: ["Limited English customer service", "Less well-known than market leaders", "Some tariffs have limited hospital choice in rural areas", "Premium increases have slightly accelerated in recent years"],
-  tariffs: [{"name": "Barmenia Mehr", "level": "Premium", "desc": "Single room, full specialist access, premium dental, strong mental health coverage"}, {"name": "Barmenia Balance", "level": "Mid-range", "desc": "Two-bed room, 80% dental, comprehensive outpatient, deductible options"}, {"name": "Barmenia Start", "level": "Entry", "desc": "Entry-level with higher co-pay, best for young healthy applicants"}],
+  tariffs: [{"name": "Barmenia Mehr", "level": "Premium", "desc": "Single room, full specialist access, premium dental, strong mental health coverage"}, {"name": "Barmenia Balance", "level": "Mid-range", "desc": "Two-bed room, 80% dental, comprehensive outpatient, deductible options"}, {"name": "Barmenia Start", "level": "Entry", "desc": "Entry-level with higher co-pay, best for younger applicants"}],
   bestFor: "Younger professionals who value mental health coverage, cost-conscious applicants, those planning long-term stays in Germany.",
   verdict: "Barmenia has built a strong reputation for mental health benefits at a time when demand for psychotherapy is rising. For expats managing the stress of relocation, that coverage matters. Among mutual insurers in the mid-range, Barmenia offers good value and improving digital tools. A solid choice for under-40 applicants in good health.",
 };
@@ -25,7 +22,7 @@ const schema = {
   "@graph": [
     {
       "@type": "Article",
-      "headline": "Barmenia Private Health Insurance Review 2026 - Private Health Insurance Germany",
+      "headline": "Barmenia Private Health Insurance Review 2026",
       "author": { "@type": "Person", "name": "Marco Maurelli", "url": "https://private-health-insurance-germany.com/about" },
       "dateModified": "2026-04-01"
     },
@@ -42,42 +39,41 @@ const schema = {
 ---
 
 <Layout
-  title="Barmenia Private Health Insurance Review 2026 - Private Health Insurance Germany"
+  title="Barmenia Private Health Insurance Review 2026"
   description="Independent review of Barmenia private health insurance in Germany. Pros, cons, tariffs, English support, and who Barmenia private health insurance is best for in 2026."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <main id="main">
-    <div class="review-wrap container">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <ol>
-          <li><a href="/">Home</a></li>
-          <li aria-hidden="true">&#8250;</li>
-          <li><a href="/top-insurers">Top Insurers</a></li>
-          <li aria-hidden="true">&#8250;</li>
-          <li aria-current="page">{insurer.name}</li>
-        </ol>
-      </nav>
-
-      <header class="review-header">
-        <span class="page-tag">Insurer Review</span>
-        <h1>{insurer.name} Private Health Insurance Review</h1>
-        <p class="review-tagline">{insurer.tagline}</p>
-        <div class="meta-row">
-          <span class="meta-item">By Marco Maurelli</span>
-          <span class="meta-item">Updated April 2026</span>
-          <span class="meta-item">5 min read</span>
+    <section class="review-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-hidden="true">&#8250;</li>
+            <li><a href="/top-insurers">Top Insurers</a></li>
+            <li aria-hidden="true">&#8250;</li>
+            <li aria-current="page">{insurer.name}</li>
+          </ol>
+        </nav>
+        <div class="review-hero-row">
+          <div class="review-logo"><img src="/logos/barmenia.svg" alt="Barmenia logo" width="140" height="56" /></div>
+          <div class="review-header">
+            <span class="page-tag">Insurer Review</span>
+            <h1>{insurer.name} Private Health Insurance Review</h1>
+            <p class="review-tagline">{insurer.tagline}</p>
+            <div class="meta-row">
+            <span class="meta-item">By Marco Maurelli</span>
+            <span class="meta-item">Updated April 2026</span>
+            <span class="meta-item">5 min read</span>
+            </div>
+          </div>
         </div>
-      </header>
+      </div>
+    </section>
+    <div class="review-wrap container">
 
       <div class="review-grid">
         <div class="review-main">
-          <div class="scores-card">
-            <div class="score-item"><span class="score-label">English support</span><span class="score-stars" set:html={insurer.englishSupport}></span></div>
-            <div class="score-item"><span class="score-label">Pricing</span><span class="score-stars" set:html={insurer.pricing}></span></div>
-            <div class="score-item"><span class="score-label">Coverage</span><span class="score-stars" set:html={insurer.coverage}></span></div>
-            <div class="score-item"><span class="score-label">Service</span><span class="score-stars" set:html={insurer.service}></span></div>
-          </div>
-
           <div class="review-body">
             <h2>Overview</h2>
             <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market. As a {insurer.type}, it brings distinct advantages in terms of how it balances policyholder interests with long-term financial sustainability.</p>
@@ -99,11 +95,6 @@ const schema = {
 
             <h2>Verdict</h2>
             <p>{insurer.verdict}</p>
-
-            <div class="cta-inline">
-              <p>Want a personalised {insurer.name} quote alongside other top insurers?</p>
-              <a href="/free-consultation" class="btn-primary">Get free broker comparison &#8594;</a>
-            </div>
           </div>
         </div>
 
@@ -120,20 +111,11 @@ const schema = {
               <a href="/free-consultation" class="sc-btn">Get a quote &#8594;</a>
             </div>
           </div>
-          <div class="sidebar-nav-card">
-            <p class="sidebar-label">Other reviews</p>
-            <ul>
-              <li><a href="/top-insurers/debeka">Debeka</a></li>
-              <li><a href="/top-insurers/allianz">Allianz</a></li>
-              <li><a href="/top-insurers/dkv">DKV</a></li>
-              <li><a href="/top-insurers/hallesche">Hallesche</a></li>
-              <li><a href="/top-insurers">All 10 insurers &#8594;</a></li>
-            </ul>
-          </div>
+          <ReviewOthers current="barmenia" />
         </aside>
       </div>
     </div>
-    <ConsultationCTA />
+    <ConsultationCTA phone={false} />
   </main>
 </Layout>
 

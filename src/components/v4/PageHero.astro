@@ -1,0 +1,41 @@
+---
+// Subpage hero: breadcrumbs (with BreadcrumbList schema), H1 (slot), lede, CTAs, optional photo.
+interface Crumb { name: string; href: string }
+interface Props {
+  crumbs: Crumb[]; tag?: string; lede?: string; img?: string; imgAlt?: string; facts?: string[];
+  primary?: { label: string; href: string }; secondary?: { label: string; href: string };
+}
+const {
+  crumbs, tag, lede, img, imgAlt = '', facts = [],
+  primary = { label: 'Get a free consultation', href: '/free-consultation' }, secondary,
+} = Astro.props;
+const site = 'https://private-health-insurance-germany.com';
+const all = [{ name: 'Home', href: '/' }, ...crumbs];
+const ld = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: all.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: site + (c.href === '/' ? '' : c.href) })),
+};
+---
+<section class="ph-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {all.map((c, i) => i < all.length - 1
+        ? <Fragment><a href={c.href}>{c.name}</a><span aria-hidden="true">/</span></Fragment>
+        : <span aria-current="page">{c.name}</span>)}
+    </nav>
+    <div class:list={['ph-grid', { noimg: !img }]}>
+      <div>
+        {tag && <span class="tag">{tag}</span>}
+        <h1><slot /></h1>
+        {lede && <p class="lede" set:html={lede} />}
+        {facts.length > 0 && <ul class="ph-facts">{facts.map((f) => <li set:html={f} />)}</ul>}
+        <div class="cta-row">
+          <a class="btn" href={primary.href}>{primary.label} <span aria-hidden="true">&rarr;</span></a>
+          {secondary && <a class="btn ghost" href={secondary.href}>{secondary.label}</a>}
+        </div>
+      </div>
+      {img && <div class="ph-img"><img src={img} alt={imgAlt} width="640" height="544" loading="eager" fetchpriority="high" /></div>}
+    </div>
+  </div>
+</section>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />

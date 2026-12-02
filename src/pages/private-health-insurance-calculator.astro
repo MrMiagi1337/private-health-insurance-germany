@@ -1,0 +1,89 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import CostCalculator from '../components/v4/CostCalculator.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: private health insurance germany calculator
+// Secondary: health insurance calculator germany
+// The calculator itself is the shared component used on the homepage. Its age factors are illustrative, not tariff data.
+const toc = [
+  { id: 'how-it-works', label: 'How the calculator works' },
+  { id: 'assumptions', label: 'What it assumes' },
+  { id: 'cannot-know', label: 'What it cannot know' },
+  { id: 'talk-to-a-broker', label: 'When to talk to a broker' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'How accurate is the private health insurance calculator?', a: 'It gives an indicative range, not a quote. The private range uses illustrative age factors and a mid-range plan. Your real price depends on your health answers, your deductible and the tariff you choose.' },
+  { q: 'Does the calculator use real tariffs from insurers?', a: 'No. It does not use any insurer\'s price list. The age factors are illustrative so you can see how entry age moves the cost. A broker gets real quotes for your age and health.' },
+  { q: 'Why does the calculator say private is not open to me?', a: 'Employees can only choose private health insurance above the income threshold, which is €84,150 a year in 2027. Self-employed people and freelancers can choose at any income. Use the Eligibility Check if you are unsure which group you are in.' },
+  { q: 'What does the employee share mean?', a: 'It is what you pay after your employer contribution. In public health insurance you pay half of the contribution rate. In private health insurance your employer pays half of the premium, up to €557.81 a month in 2027 for the health insurance part.' },
+  { q: 'Is long-term care insurance included?', a: 'No. Long-term care insurance is an extra cost in both public and private health insurance and is not part of the figures in the calculator.' },
+  { q: 'Is the calculator free to use?', a: 'Yes. The calculator and our whole service are free, and you are under no obligation.' },
+];
+---
+<LayoutV4
+  title="Private Health Insurance Germany Calculator (Free)"
+  description="Free private health insurance Germany calculator: compare public and private health insurance costs by age and income in seconds. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'Calculator', href: '/private-health-insurance-calculator' }]}
+    tag="Free tool"
+    lede="Use this private health insurance Germany calculator to compare public and private health insurance side by side. Set your age and income to see an <strong>estimated monthly cost</strong> for each. It is an estimate for orientation, not a quote."
+    facts={['Free to use', 'Figures for 2027', 'Public vs private side by side']}
+    img="/images/photos/pastel-man-laptop-pink.webp"
+    imgAlt="Man using a private health insurance calculator for Germany on his laptop"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Private health insurance Germany calculator</PageHero>
+
+  <CostCalculator />
+
+  <Article toc={toc}>
+    <h2 id="how-it-works">How the health insurance calculator for Germany works</h2>
+    <p>The calculator compares what you would pay each month in public and in private health insurance. You choose whether you are an employee or self-employed, then set your age and your gross income per year. The bars show your monthly cost in each system.</p>
+    <p>It does not ask for your name or email. Nothing is saved. For the bigger picture on what drives the price, read <a href="/private-health-insurance-cost">how much private health insurance costs in Germany</a>.</p>
+
+    <h2 id="assumptions">What the estimate assumes</h2>
+    <!-- FACTCHECK: homepage calculator logic. Public: employee 8.75% of income up to EUR 6,375/month (half of 17.5% = 14.6% + 2.9% avg additional rate, 2027); self-employed 17.5%, minimum base EUR 1,376.67/month. Private: base EUR 300 to 450/month total at age 32 for a mid-range plan, scaled by illustrative age factors (0.8 at 20 up to 2.4 at 60); employer pays half up to EUR 557.81 (2027). Confirm these are fine to show as "illustrative". -->
+    <ul>
+      <li><strong>Public health insurance.</strong> The calculator uses 17.5% of income: the general rate of 14.6% plus the average additional rate of 2.9% for 2027. Each fund sets its own additional rate. Employees pay half, employers pay half. The calculation stops at the contribution ceiling of <strong>€6,375 a month</strong> (€76,500 a year).</li>
+      <li><strong>Self-employed in public.</strong> You pay the full 17.5%. If your income is low, a minimum assessment base of <strong>€1,376.67 a month</strong> applies, which is about €241 a month for health insurance.</li>
+      <li><strong>Private health insurance.</strong> The calculator shows a range for a mid-range plan. It starts from a base range for a 32-year-old and multiplies it by an <strong>age factor</strong>: younger starters pay less, older starters pay more. The age factors are illustrative, not taken from any insurer's tariffs.</li>
+      <li><strong>Employer share.</strong> For employees, the employer pays half of the private premium, up to <strong>€557.81 a month</strong> in 2027 for the health insurance part. The calculator shows what is left for you.</li>
+      <li><strong>Who can choose.</strong> Employees need a regular gross salary above <strong>€84,150 a year</strong> in 2027. Below that, the calculator shows that private health insurance is not open yet. See the <a href="/private-health-insurance-salary-threshold">private health insurance salary threshold</a> for what counts.</li>
+    </ul>
+    <p>Long-term care insurance is an extra cost in both systems and is not included.</p>
+
+    <h2 id="cannot-know">What the calculator cannot know</h2>
+    <p>A tool with two sliders cannot see the things that move a private premium the most:</p>
+    <ul>
+      <li><strong>Your health.</strong> The insurer asks health questions when you apply. Past treatment, a chronic condition or an MRI follow-up can lead to a surcharge or an exclusion, or in some cases a decline.</li>
+      <li><strong>Your deductible.</strong> An annual deductible lowers the monthly premium, and the calculator does not model it.</li>
+      <li><strong>Your tariff.</strong> Basic, mid-range and top plans differ in what they reimburse, for example hospital rooms, dental work or visits to a specialist such as an orthopaedist or cardiologist.</li>
+      <li><strong>Your family.</strong> In private health insurance each child and partner needs their own policy. In public health insurance, children and spouses without income can often be covered for free. The calculator shows one person.</li>
+    </ul>
+
+    <h2 id="talk-to-a-broker">When to talk to a broker</h2>
+    <p>Use the calculator to get a feel for the numbers. Talk to a broker when you want real prices or a decision:</p>
+    <ul>
+      <li>You are close to the income threshold, or your salary may change soon.</li>
+      <li>You are self-employed and want to compare the public minimum with a private premium. See <a href="/health-insurance-freelancers-germany">health insurance for freelancers in Germany</a>.</li>
+      <li>You are 45 or older, or you have a health history to declare.</li>
+      <li>You have a partner or children to insure.</li>
+      <li>You are new to Germany and need the paperwork in English. See <a href="/health-insurance-expats-germany">health insurance for expats in Germany</a>.</li>
+    </ul>
+    <p>A <a href="/free-consultation">free consultation</a> gives you quotes for your age and health. The whole service is free, from advice to application. For the full comparison, read <a href="/private-vs-public-health-insurance-germany">private vs public health insurance in Germany</a>.</p>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+
+  <script is:inline>
+    /* Subpages have no scroll-reveal observer: show the calculator section straight away. */
+    document.querySelectorAll('.reveal').forEach(function (e) { e.classList.add('in'); });
+  </script>
+</LayoutV4>

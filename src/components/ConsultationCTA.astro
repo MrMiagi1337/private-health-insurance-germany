@@ -5,7 +5,7 @@ interface Props { title?: string; text?: string; button?: string; href?: string;
 const {
   title = 'Get a free consultation on private health insurance',
   text = 'Tell us your situation in five short steps. An independent, licensed broker calls you back, in English, at the time you choose. The advice is free for you.',
-  button = 'Get a free consultation', href = '/free-consultation', phone = true, inset = true,
+  button = 'Get a free consultation', href = '/free-consultation', phone = false, inset = true,
 } = Astro.props;
 ---
 <section class:list={['cc', { 'cc--inset': inset }]} aria-labelledby="cc-h">
@@ -16,7 +16,6 @@ const {
         <p>{text}</p>
         <div class="cc-actions">
           <a class="btn cc-btn" href={href}>{button}</a>
-          {phone && <a class="cc-phone" href="tel:+4971196981720">or call +49 711 96 98 17 20</a>}
         </div>
       </div>
       <div class="cc-adv"><Advisor layout="stack" size="sm" label="Your advisors" /></div>

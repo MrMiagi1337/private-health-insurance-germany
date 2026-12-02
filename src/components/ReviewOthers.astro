@@ -1,0 +1,15 @@
+---
+// "Other reviews" list for insurer review pages: the next three insurers (alphabetical, wrapping), never the current one.
+interface Props { current: string }
+const { current } = Astro.props;
+const all = [['allianz','Allianz'],['axa','AXA'],['barmenia','Barmenia'],['continentale','Continentale'],['debeka','Debeka'],['dkv','DKV'],['gothaer','Gothaer'],['hallesche','Hallesche'],['hansemerkur','HanseMerkur'],['signal-iduna','Signal Iduna']];
+const i = all.findIndex(([s]) => s === current);
+const others = [1,2,3,4].map(n => all[(i + n) % all.length]);
+---
+<div class="sidebar-nav-card">
+  <p class="sidebar-label">Other reviews</p>
+  <ul>
+    {others.map(([s, n]) => <li><a href={`/top-insurers/${s}`}>{n}</a></li>)}
+    <li><a href="/top-insurers">All 10 insurers &#8594;</a></li>
+  </ul>
+</div>

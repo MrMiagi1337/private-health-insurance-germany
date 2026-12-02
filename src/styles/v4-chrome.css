@@ -1,0 +1,38 @@
+/* v4 header and footer for pages that still use the legacy Layout. Same rules as in v4.css, nothing global. */
+:root{--teal:#0A4D4A;--teal-d:#073937;--teal-t:#E7F0EE;--yellow:#F5B700;--warm:#F7F4EE;--line:#E6E1D7;--ink:#10201E;--muted:#5A615F}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.topbar{background:var(--teal-d);color:#d9e6e3;font-size:13.5px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;height:38px;gap:16px}
+.topbar b{color:#fff;font-weight:700}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:36px;height:74px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:17px;line-height:1.05;letter-spacing:-.01em;color:var(--ink)}
+.logo small{display:block;font-size:12px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.nav ul{display:flex;gap:30px;list-style:none;margin:0 0 0 auto;padding:0}
+.nav ul a{text-decoration:none;font-weight:600;font-size:15.5px;color:var(--ink)}
+.nav ul a:hover{color:var(--teal)}
+.burger{display:none;margin-left:auto;background:none;border:0;width:40px;height:40px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:7px 8px;border-radius:2px}
+.mnav{display:none;flex-direction:column;gap:6px;padding:12px 24px 22px;border-top:1px solid var(--line)}
+.mnav a{text-decoration:none;font-weight:700;padding:10px 0;color:var(--ink)}
+.mnav.open{display:flex}
+.v4-footer{background:var(--warm);padding:72px 0 36px;font-size:15px;color:var(--ink)}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px}
+.foot h4{font-size:14px;font-weight:800;margin-bottom:12px}
+.foot ul{list-style:none;display:grid;gap:8px;margin:0;padding:0}
+.foot a{text-decoration:none;color:var(--muted)}
+.foot a:hover{color:var(--teal)}
+.foot p{color:var(--muted);margin-top:12px;max-width:320px}
+.legal{display:flex;justify-content:space-between;gap:20px;border-top:1px solid var(--line);margin-top:48px;padding-top:22px;color:var(--muted);font-size:13.5px}
+@media (max-width:1100px){.nav ul{display:none}}
+@media (max-width:860px){
+  .wrap{padding:0 20px}
+  .topbar .hide-m{display:none}
+  .topbar .wrap{justify-content:center}
+  .nav .wrap{height:64px;gap:12px}
+  .nav .btn{display:none}
+  .burger{display:block}
+  .foot{grid-template-columns:1fr 1fr}
+  .foot > div:first-child{grid-column:1/-1}
+  .legal{flex-direction:column}
+}

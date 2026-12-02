@@ -1,0 +1,142 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: health insurance germany (hub). Secondary: health insurance in germany,
+// how to get health insurance in germany, health insurance germany for foreigners (H2), public health insurance in germany (H2).
+// Figures 2027: Sozialversicherungs-Rechengrößenverordnung 2027 (Bundesrat 20 Nov 2026).
+const toc = [
+  { id: 'how-it-works', label: 'How health insurance in Germany works' },
+  { id: 'public-health-insurance-in-germany', label: 'Public health insurance in Germany' },
+  { id: 'private-health-insurance', label: 'Private health insurance' },
+  { id: 'who-needs-what', label: 'Who must be in which system' },
+  { id: 'how-to-get-health-insurance-in-germany', label: 'How to get health insurance in Germany' },
+  { id: 'health-insurance-germany-for-foreigners', label: 'Health insurance Germany for foreigners' },
+  { id: 'cost', label: 'What it costs' },
+  { id: 'next-steps', label: 'Where to go next' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'Is health insurance mandatory in Germany?', a: 'Yes. Everyone who lives in Germany must have health insurance, either public or private. Most employees are insured in public health insurance by law. Whether you may choose private health insurance depends on your job and income.' },
+  { q: 'How do I get health insurance in Germany as a new arrival?', a: 'If you start a job, your employer registers you with a public health insurance fund of your choice within a few days. If you are above the income threshold, self-employed or a student, you can often choose private health insurance instead. Without a job, arrange a policy early, because many visas and residence permits require proof of cover.' },
+  { q: 'What is the difference between public and private health insurance in Germany?', a: 'Public health insurance charges a percentage of your salary up to a ceiling and covers family members for free under conditions. Private health insurance charges a premium based on your age at entry, health, deductible and tariff, and every person is insured separately.' },
+  { q: 'What does health insurance cost in Germany?', a: 'In public health insurance the general rate is 14.6% of gross salary plus a fund-specific additional rate (2.9% on average in 2027), up to a ceiling of €6,375 a month. Employers pay half for employees. Private premiums depend on age, health, deductible and tariff, not on income.' },
+  { q: 'Can foreigners get private health insurance in Germany?', a: 'Yes. Your nationality does not matter. Employees need a salary above €84,150 a year in 2027. Freelancers, self-employed people and civil servants can choose private health insurance at any income.' },
+  { q: 'Do I have to pay for the broker?', a: 'No. The whole service is free for you: advice, comparison, application and paperwork. The insurer pays the broker, and your premium is the same as if you applied directly.' },
+];
+---
+<LayoutV4
+  title="Health Insurance Germany: Guide for Expats 2027"
+  description="Health insurance in Germany explained: public vs private, who needs which, how to get insured and what it costs. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Health insurance Germany', href: '/health-insurance-germany' }]}
+    tag="Updated for 2027"
+    lede="Health insurance in Germany is mandatory, and you choose between <strong>public and private health insurance</strong> only if you qualify. Here is how the system works, who must be in which part, how to get insured and what it costs."
+    facts={['Mandatory for everyone', 'Public or private', 'Free advice in English']}
+    img="/images/photos/pillar-expats-street.webp"
+    imgAlt="Young expat in Germany looking into health insurance in Germany"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Health insurance Germany: how it works and how to get it</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>Health insurance is mandatory in Germany. There are two systems: public and private.</li>
+        <li>Most employees are public by law. Above <strong>€84,150 a year</strong> (2027), and as a freelancer, self-employed person or civil servant, you can choose private.</li>
+        <li>Public premiums follow your salary. Private premiums follow your age at entry, deductible and tariff.</li>
+      </ul>
+    </div>
+
+    <h2 id="how-it-works">How health insurance in Germany works</h2>
+    <p>Everyone who lives in Germany needs health insurance. There is no state-run national health service. Instead, you are covered by one of two systems, and you pay for it through monthly contributions or premiums.</p>
+    <ul>
+      <li><strong>Public health insurance</strong> is run by non-profit funds such as TK or AOK. The law fixes the benefits, and the funds compete on service and a small additional rate.</li>
+      <li><strong>Private health insurance</strong> (PKV) is offered by private insurers. You choose a tariff, a deductible and the level of cover, and the benefits are fixed in your contract.</li>
+    </ul>
+    <p>Which one you end up in depends on how you work. The sections below walk through it step by step.</p>
+
+    <h2 id="public-health-insurance-in-germany">Public health insurance in Germany</h2>
+    <p>Public health insurance is the default for employees. Your contribution is a percentage of your gross salary, so it grows with your income until it hits a ceiling.</p>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>2027 figure</th><th class="n">Value</th></tr></thead>
+      <tbody>
+        <tr><td>General rate</td><td class="n">14.6%</td></tr>
+        <tr><td>Average additional rate (each fund sets its own)</td><td class="n">2.9%</td></tr>
+        <tr><td>Contribution ceiling</td><td class="n">€76,500 a year, €6,375 a month</td></tr>
+        <tr><td>Maximum contribution at the ceiling, employee and employer together</td><td class="n">about €1,116 a month</td></tr>
+        <tr><td>Employee half at the ceiling</td><td class="n">about €558 a month</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Source: German Social Insurance Calculation Values Ordinance 2027 (Sozialversicherungs-Rechengrößenverordnung 2027). Long-term care insurance is charged on top in both systems.</p>
+    <p>Employees and employers split the contribution. Children and a non-working spouse can be covered for free under conditions. Doctors, hospital care and most standard treatments are included, but you usually have little say in appointment times or room standard.</p>
+    <p>For a side-by-side look at both systems, read <a href="/private-vs-public-health-insurance-germany">private vs public health insurance in Germany</a>.</p>
+
+    <h2 id="private-health-insurance">Private health insurance in Germany</h2>
+    <p>Private health insurance works differently. You sign a contract with an insurer, and the premium is calculated from your age when you join, your health answers, the tariff level and the deductible you choose. Your income does not set the premium.</p>
+    <ul>
+      <li>Every person has their own contract. Children are insured separately and pay their own premium.</li>
+      <li>Employees get a contribution from the employer of up to <strong>€557.81 a month</strong> in 2027 for health insurance, plus a separate share for long-term care insurance.</li>
+      <li>Benefits are fixed in your contract, for example direct specialist access, shorter waits and more choice in hospital.</li>
+    </ul>
+    <p>The earlier you join, the lower the starting premium. See <a href="/private-health-insurance-cost">what private health insurance costs</a> and try the <a href="/private-health-insurance-calculator">private health insurance calculator</a> for an estimate.</p>
+
+    <h2 id="who-needs-what">Who must be in which system</h2>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>Your situation</th><th>What applies</th></tr></thead>
+      <tbody>
+        <tr><td>Employee, salary up to €84,150 a year (2027)</td><td>Public health insurance by law</td></tr>
+        <tr><td>Employee, salary above €84,150 a year (2027)</td><td>You can choose public or private</td></tr>
+        <tr><td>Freelancer or self-employed</td><td>Free choice at any income</td></tr>
+        <tr><td>Civil servant (<em>Beamter</em>)</td><td>Free choice, usually private for the part the state aid does not pay</td></tr>
+        <tr><td>Student</td><td>Public student insurance, or exemption at the start of studies and private</td></tr>
+      </tbody>
+    </table></div>
+    <p>The income limit for employees is called the <em>Jahresarbeitsentgeltgrenze</em>. Details are on our page about the <a href="/private-health-insurance-salary-threshold">private health insurance salary threshold</a>. You can also take the <a href="/private-health-insurance-eligibility">Eligibility Check</a> and see your options in under a minute.</p>
+
+    <h2 id="how-to-get-health-insurance-in-germany">How to get health insurance in Germany</h2>
+    <p>How you get insured depends on your situation when you arrive.</p>
+    <h3>As an employee</h3>
+    <p>Choose a public health insurance fund and tell your employer, who registers you. If your salary is above the threshold, you can instead take private health insurance from your first working day. A change from public to private later is possible too, see <a href="/switching-from-public-to-private-health-insurance">switching from public to private health insurance</a>.</p>
+    <h3>As a freelancer or self-employed person</h3>
+    <p>You decide yourself. In public insurance you pay the full rate on your own, with a minimum assessment base of €1,376.67 a month in 2027, which means roughly €241 a month at the minimum for health insurance without care. Private health insurance is often cheaper for younger freelancers. See <a href="/health-insurance-freelancers-germany">health insurance for freelancers in Germany</a>.</p>
+    <h3>As a student</h3>
+    <p>Most students start with public student insurance. At the start of your studies you can choose private health insurance instead, but the decision is hard to reverse. Read <a href="/health-insurance-students-germany">health insurance for students in Germany</a> first.</p>
+    <h3>As a new arrival without a job yet</h3>
+    <p>Arrange cover before or right after you arrive. Your first policy has to meet the requirements for your visa or residence permit. Our free consultation helps you pick a policy that fits and can be adjusted once you start working.</p>
+
+    <h2 id="health-insurance-germany-for-foreigners">Health insurance Germany for foreigners</h2>
+    <p>The rules are the same for foreigners and Germans. Your nationality does not matter, your work status does. The difference is practical: you may not speak German, you do not know the system and the paperwork is in German.</p>
+    <ul>
+      <li>Insurers and funds accept foreigners who live and work or study in Germany.</li>
+      <li>Policies and contracts are in German. We explain them in English and handle the paperwork.</li>
+      <li>Your first choice matters, because switching later is harder than it looks.</li>
+    </ul>
+    <p>Our page on <a href="/health-insurance-expats-germany">health insurance for expats in Germany</a> covers arrival, registration and what to arrange first.</p>
+
+    <h2 id="cost">What health insurance costs in Germany</h2>
+    <p>Public health insurance costs a share of your salary: <strong>14.6% plus the fund's additional rate</strong>, split with your employer if you are an employee. At the 2027 ceiling this is about €1,116 a month in total, about €558 of it paid by the employee.</p>
+    <p>Private health insurance costs a fixed premium that depends on age at entry, health, deductible and tariff. Our guide to <a href="/private-health-insurance-cost">private health insurance cost</a> shows how it breaks down. If you only care about the lowest price, see <a href="/cheapest-health-insurance-germany">cheapest health insurance in Germany</a>.</p>
+
+    <h2 id="next-steps">Where to go next</h2>
+    <ul>
+      <li><a href="/private-vs-public-health-insurance-germany">Private vs public health insurance in Germany</a>: the full comparison.</li>
+      <li><a href="/private-health-insurance-eligibility">Private health insurance eligibility</a>: check if you can choose.</li>
+      <li><a href="/private-health-insurance-salary-threshold">Salary threshold 2027</a>: the €84,150 limit explained.</li>
+      <li><a href="/switching-from-public-to-private-health-insurance">Switching from public to private</a>: steps and timing.</li>
+      <li><a href="/best-health-insurance-germany">Best health insurance in Germany</a> and <a href="/health-insurance-companies-germany">health insurance companies in Germany</a>.</li>
+      <li><a href="/health-insurance-expats-germany">Expats</a>, <a href="/health-insurance-students-germany">students</a> and <a href="/health-insurance-freelancers-germany">freelancers</a>: guides for your situation.</li>
+    </ul>
+    <div class="box">
+      <p><strong>Not sure what fits you?</strong> Book a <a href="/free-consultation">free consultation</a>. We look at your job, income and age, show you the options in plain English and handle the application. The whole service is free.</p>
+    </div>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

@@ -1,0 +1,90 @@
+---
+// Public vs private cost calculator (illustrative estimate). Used on / and /private-health-insurance-calculator. Styles: .calc-grid, .calc etc. in styles/v4.css (global).
+---
+<section class="sec" id="costs-calculator">
+  <div class="wrap calc-grid">
+    <div class="calc-intro reveal">
+      <span class="tag">Costs</span>
+      <h2 style="margin-top:16px">What would private health insurance <span class="acc">cost you?</span></h2>
+      <p style="color:var(--muted);margin-top:14px;font-size:18px;max-width:520px">Set your age and income and compare public and private side by side. It is an estimate, not a quote.</p>
+      <ul class="checks">
+        <li><span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#10201E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Public depends on your income</b><span class="s">A share of your salary, up to the contribution ceiling.</span></div></li>
+        <li><span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#10201E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Private depends on you</b><span class="s">Your age when you start, your health and the plan you pick.</span></div></li>
+      </ul>
+      <div class="ph"><img src="/images/photos/nb-couple-sofa.webp" alt="Couple comparing private health insurance costs on a laptop at home" loading="lazy"></div>
+    </div>
+    <div class="calc reveal" id="calc">
+      <h3>Public vs private</h3>
+      <p class="sub">Your monthly share, 2027.</p>
+      <div class="toggle" role="group" aria-label="Employment type">
+        <button type="button" data-m="emp" aria-pressed="true">Employee</button>
+        <button type="button" data-m="self" aria-pressed="false">Self-employed</button>
+      </div>
+      <div class="inc-row"><span class="label">Your age</span><span class="inc-val" id="agev">32</span></div>
+      <input type="range" id="age" min="20" max="60" step="1" value="32" aria-label="Your age">
+      <div class="ticks"><span>20</span><span>40</span><span>60</span></div>
+      <div class="inc-row inc-gap"><span class="label">Gross income per year</span><span class="inc-val" id="incv">&euro;85,000</span></div>
+      <input type="range" id="inc" min="20000" max="200000" step="1000" value="85000" aria-label="Gross income per year">
+      <div class="ticks"><span>&euro;20k</span><span>&euro;84.15k threshold</span><span>&euro;200k</span></div>
+      <div class="res" aria-live="polite">
+        <div class="closed" id="closed">Private health insurance is not open to employees under &euro;84,150 a year yet. Talk to us about what changes that: a raise, a job switch or self-employment.</div>
+        <div class="bar" id="bpub"><div class="n" id="pubn">Public</div><div class="track"><div class="fill pub" id="pubf"></div><span class="lbl" id="publ"></span></div></div>
+        <div class="bar" id="bpriv"><div class="n" id="privn">Private</div><div class="track"><div class="fill priv" id="privf"></div><span class="lbl" id="privl"></span></div></div>
+        <p class="note" id="note"></p>
+        <p class="age-hint" id="ageh">Over 45, private health insurance needs a careful look at long-term premiums. Talk to us before you decide.</p>
+      </div>
+      <p class="fine">Illustrative 2027 estimate, your quote depends on age, health and plan. Private range shown for a person of your age starting a mid-range plan now; employer share capped at &euro;557.81 a month. No savings are guaranteed.</p>
+    </div>
+  </div>
+</section>
+<script is:inline>
+(function(){
+  var inc=document.getElementById('inc'),incv=document.getElementById('incv'),mode='emp';
+  var $=function(i){return document.getElementById(i)};
+  var CEIL=6375,MAXPUB=1200,EMPCAP=557.81,age=$('age');
+  // Illustrative age factors relative to a 32-year-old entering a mid-range plan (premium rises with entry age).
+  var AF=[[20,.8],[25,.88],[30,.95],[32,1],[35,1.1],[40,1.3],[45,1.55],[50,1.85],[55,2.15],[60,2.4]];
+  function af(a){for(var i=1;i<AF.length;i++)if(a<=AF[i][0]){var p=AF[i-1],q=AF[i];return p[1]+(q[1]-p[1])*(a-p[0])/(q[0]-p[0])}return AF[AF.length-1][1]}
+  function share(full){return full-Math.min(full/2,EMPCAP)}
+  function eur(n){return '€'+Math.round(n).toLocaleString('en-US')}
+  // Bar length is proportional to the amount; the label moves outside when the bar is too short for it.
+  function bar(id,val,txt){
+    var f=$(id+'f'),l=$(id+'l'),pct=Math.min(val/MAXPUB,1)*100;
+    f.style.width=pct+'%';l.textContent=txt;
+    var w=f.parentNode.clientWidth*pct/100,fits=l.scrollWidth+28<=w;
+    l.classList.toggle('out',!fits);
+    l.style.left=fits?'14px':(w+12)+'px';
+  }
+  function calc(){
+    var y=+inc.value,m=y/12,a=+age.value,k=af(a);incv.textContent=eur(y);$('agev').textContent=a;
+    var pub,pl,ph,note,closed=false;
+    if(mode==='self'){
+      pub=Math.min(Math.max(m,1376.67),CEIL)*0.175;pl=300*k;ph=450*k;
+      $('pubn').innerHTML='Public<br>you pay all';$('privn').innerHTML='Private<br>you pay';
+      note='Public: 17.5% of income (14.6% general + 2.9% average additional rate for 2027), capped at the €6,375 monthly ceiling (2027).';
+    }else{
+      pub=Math.min(m,CEIL)*0.0875;pl=share(300*k);ph=share(450*k);
+      $('pubn').innerHTML='Public<br>employee share';$('privn').innerHTML='Private<br>employee share';
+      note='Private health insurance is open to employees earning over €84,150 a year. Your employer pays up to half of the premium.';
+      if(y<84150)closed=true;
+    }
+    $('closed').style.display=closed?'block':'none';
+    $('bpriv').style.display=closed?'none':'grid';
+    bar('pub',pub,eur(pub)+' /mo');
+    bar('priv',ph,eur(pl)+'–'+eur(ph)+' /mo');
+    $('note').textContent=note;
+    $('ageh').style.display=a>45&&!closed?'block':'none';
+    if(closed)$('note').textContent='Public: your share is 8.75% of income. '+'Private is not open yet at this income.';
+  }
+  inc.addEventListener('input',calc);age.addEventListener('input',calc);
+  window.addEventListener('resize',calc);
+  document.querySelectorAll('.toggle button').forEach(function(b){
+    b.addEventListener('click',function(){
+      mode=b.dataset.m;
+      document.querySelectorAll('.toggle button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+      calc();
+    });
+  });
+  calc();
+})();
+</script>

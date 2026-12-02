@@ -1,0 +1,19 @@
+/* Maps the legacy token names onto the v4 palette so every old section component renders teal + mustard. Loaded after global.css. */
+:root{
+  --brand-coral:#F5B700;
+  --accent:#0A4D4A; --accent-dk:#073937; --accent-tint:#E7F0EE; --accent-pill:#E7F0EE; --accent-light:#C5D9D5;
+  --navy:#073937; --navy-2:#0A4D4A;
+  --green:#0A4D4A;
+  --band:#F7F4EE; --band-form:#F7F4EE;
+  --text:#3A4543; --text-muted:#5A615F; --text-faint:#8A918F;
+  --border:#E6E1D7; --border-strong:#D5CFC2;
+  --font-display:'Figtree',system-ui,sans-serif; --font-sans:'Figtree',system-ui,sans-serif;
+  --font-mono:'Figtree',system-ui,sans-serif; --font-serif:'Figtree',system-ui,sans-serif;
+  --stretch-display:100%;
+  --radius-btn:8px; --radius-btn-sm:8px; --radius-card:16px; --radius-card-sm:12px; --radius-tile:16px;
+  --radius-input:10px; --radius-pill:999px; --radius-chip:6px; --radius-banner:16px;
+  --sh-2:0 2px 8px rgba(16,32,30,.08); --sh-3:0 18px 40px -14px rgba(16,32,30,.22);
+  --nav-h:74px;
+}
+body{font-family:'Figtree',system-ui,sans-serif;color:var(--text)}
+h1,h2,h3,h4{font-stretch:100%;letter-spacing:-.02em}

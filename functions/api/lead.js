@@ -26,6 +26,7 @@ export async function onRequest({ request, env }) {
   }
   if (!clean.name || clean.name.length < 2) return json(400, { ok: false, error: 'Invalid name' });
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean.email || '')) return json(400, { ok: false, error: 'Invalid email' });
+  if (!/^\+?[\d\s()\/-]{6,}$/.test(clean.phone || '') || clean.phone.replace(/\D/g, '').length < 6) return json(400, { ok: false, error: 'Invalid phone' });
   if (clean.consent !== true) return json(400, { ok: false, error: 'Consent required' });
   // Honeypot: pretend success, do not forward.
   if (clean.hp) return json(200, { ok: true });

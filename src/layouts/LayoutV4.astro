@@ -1,5 +1,6 @@
 ---
 import '../styles/v4.css';
+import '../styles/v4-page.css';
 
 interface Props {
   title: string;
@@ -12,7 +13,7 @@ interface Props {
 const {
   title,
   description = 'Private health insurance in Germany, explained in English. Check if you qualify, compare costs and talk to a licensed broker. Our whole service is free.',
-  canonicalUrl = Astro.url.href,
+  canonicalUrl = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/$/, '') || '/', Astro.site).href,
   ogImage = 'https://private-health-insurance-germany.com/og-default.png',
   noindex = false,
 } = Astro.props;

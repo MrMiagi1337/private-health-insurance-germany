@@ -1,8 +1,10 @@
 ---
-import Navbar from '../components/Navbar.astro';
-import Footer from '../components/Footer.astro';
+import V4Header from '../components/V4Header.astro';
+import V4Footer from '../components/V4Footer.astro';
 import '../styles/global.css';
 import '../styles/legacy-overrides.css';
+import '../styles/v4-bridge.css';
+import '../styles/v4-chrome.css';
 
 interface Props {
   title: string;
@@ -15,7 +17,7 @@ interface Props {
 const {
   title,
   description = 'Plain-English guide to private health insurance in Germany for expats. Compare public vs private health insurance, check eligibility, calculate costs, and find the right insurer.',
-  canonicalUrl = Astro.url.href,
+  canonicalUrl = new URL(Astro.url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/$/, '') || '/', Astro.site).href,
   ogImage = 'https://private-health-insurance-germany.com/og-default.png',
   noindex = false,
 } = Astro.props;
@@ -51,8 +53,8 @@ const fullTitle = title;
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..800&family=Hanken+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..800&family=Hanken+Grotesk:wght@400..700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" /></noscript>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" /></noscript>
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <script type="application/ld+json" is:inline>
@@ -80,8 +82,8 @@ const fullTitle = title;
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-  <Navbar />
+  <V4Header />
   <slot />
-  <Footer />
+  <V4Footer />
 </body>
 </html>

@@ -1,0 +1,16 @@
+---
+// FAQ accordion + FAQPage schema. Answers are plain text (the same text goes into the schema).
+interface Props { items: { q: string; a: string }[]; title?: string }
+const { items, title = 'Frequently asked questions' } = Astro.props;
+const ld = {
+  '@context': 'https://schema.org', '@type': 'FAQPage',
+  mainEntity: items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })),
+};
+---
+<section class="faq-sec" id="faq">
+  <div class="wrap faq-grid">
+    <div><h2>{title}</h2></div>
+    <div>{items.map((i, n) => <details open={n === 0}><summary>{i.q}</summary><p>{i.a}</p></details>)}</div>
+  </div>
+</section>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />

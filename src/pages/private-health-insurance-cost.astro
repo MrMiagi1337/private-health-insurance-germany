@@ -1,0 +1,118 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: how much does private health insurance cost (Germany)
+// Secondary: cost of private health insurance germany, how much does health insurance cost in germany
+// Rates and thresholds: 2027 figures (Sozialversicherungs-Rechengrößenverordnung 2027). Private premium figures are indicative ranges only.
+const toc = [
+  { id: 'what-drives-the-cost', label: 'What drives the cost' },
+  { id: 'example-costs-by-age', label: 'Example costs by age' },
+  { id: 'employer-contribution', label: 'Employer contribution' },
+  { id: 'costs-in-old-age', label: 'Costs in old age' },
+  { id: 'private-vs-public-cost', label: 'Private vs public cost' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'How much does private health insurance cost in Germany per month?', a: 'It depends mainly on your age when you start, your health and the plan you pick, not on your income. As a rough guide, a mid-range plan for someone in their early 30s is in the low-to-mid hundreds of euros a month in total, before your employer pays its share. A broker can give you real quotes for your age and health.' },
+  { q: 'Does my income change what I pay for private health insurance?', a: 'No. Private premiums are priced on your age at entry, your health, the deductible and the tariff. Your salary only matters for being allowed in (employees need more than €84,150 in 2027) and for how much your employer contributes.' },
+  { q: 'How much does my employer pay towards private health insurance?', a: 'Your employer pays half of your premium, up to a cap. In 2027 the cap is €557.81 a month for the health insurance part. A separate employer share applies to long-term care insurance.' },
+  { q: 'How much does public health insurance cost compared with private?', a: 'Public health insurance costs a share of your income: the general rate of 14.6% plus an average additional rate of 2.9% in 2027, split between you and your employer, up to the contribution ceiling of €6,375 a month. At the ceiling that is about €1,116 a month in total, of which you pay about €558.' },
+  { q: 'Is private health insurance cheaper for children and partners?', a: 'Usually not. In private health insurance every child and partner needs their own policy and premium. In public health insurance, children and spouses without their own income can often be covered for free through family insurance.' },
+  { q: 'Will my premium go up as I get older?', a: 'Premiums can rise over the years as medical costs rise. Private insurers build up age reserves from part of your premium, and the statutory 10% surcharge between age 21 and 60 adds to them, to keep later increases lower. A broker can show you how each plan has developed.' },
+];
+---
+<LayoutV4
+  title="Private Health Insurance Cost Germany: Examples by Age"
+  description="How much does private health insurance cost in Germany? Example monthly costs by age, the employer share and public vs private. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'Cost', href: '/private-health-insurance-cost' }]}
+    tag="Updated for 2027"
+    lede="The cost of private health insurance in Germany depends on your age, your health, your deductible and your plan, <strong>not on your income</strong>. Here is what drives the price, example costs by age, what your employer pays and how it compares with public health insurance."
+    facts={['Priced on age, not income', 'Employer pays up to €557.81 a month', 'Figures for 2027']}
+    img="/images/photos/row-woman-coworking.webp"
+    imgAlt="Woman working out how much private health insurance costs in Germany"
+    secondary={{ label: 'Try the cost calculator', href: '/private-health-insurance-calculator' }}
+  >How much does private health insurance cost in Germany?</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>Private premiums depend on <strong>entry age, health, deductible and tariff</strong>. Your salary does not set the price.</li>
+        <li>Employees get an employer contribution of up to <strong>€557.81 a month</strong> in 2027 towards the health insurance part.</li>
+        <li>Public health insurance costs <strong>17.5% of income</strong> (14.6% general rate plus a 2.9% average additional rate in 2027), up to a ceiling of €6,375 a month.</li>
+      </ul>
+    </div>
+
+    <h2 id="what-drives-the-cost">What drives the cost of private health insurance</h2>
+    <p>Public health insurance charges a share of your salary. Private health insurance works the other way round: the insurer prices the risk of you personally, so two colleagues with very different salaries can pay the same premium. Four things set your price:</p>
+    <ul>
+      <li><strong>Age when you start.</strong> The younger you join, the lower the starting premium. Part of every premium builds age reserves, which are meant to keep increases smaller later in life.</li>
+      <li><strong>Health.</strong> You answer health questions when you apply. Depending on the answers the insurer can accept you at the standard rate, add a surcharge, exclude a condition or decline.</li>
+      <li><strong>Deductible.</strong> An annual deductible (<em>Selbstbehalt</em>) means you pay the first part of your medical bills yourself. In return the monthly premium is lower. A higher deductible lowers it more.</li>
+      <li><strong>Tariff.</strong> Basic plans cover the essentials. Mid-range and top plans add things like a single room in hospital, better dental cover and fewer limits on what is reimbursed.</li>
+    </ul>
+    <p>Long-term care insurance (<em>Pflegeversicherung</em>) is an extra cost in both private and public health insurance. The figures on this page are for health insurance only, unless stated otherwise.</p>
+
+    <h2 id="example-costs-by-age">How much does private health insurance cost? Example costs by age</h2>
+    <p>The table shows <strong>indicative</strong> monthly premiums for a mid-range comprehensive plan, before any employer contribution. They are ranges for illustration, not quotes. Your price depends on your health answers, your deductible and the tariff.</p>
+    <!-- FACTCHECK: indicative monthly total premium ranges by entry age (25/30/35/40/50) for a mid-range comprehensive private plan, health part only, before employer share. Derived from the homepage calculator (EUR 300-450 at age 32, scaled by illustrative age factors). Check against current 2027 tariff data (no named insurers) and adjust ranges. -->
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>Age when you start</th><th class="n">Total premium per month</th><th class="n">Your share as an employee</th></tr></thead>
+      <tbody>
+        <tr><td>25</td><td class="n">€260 to €400</td><td class="n">€130 to €200</td></tr>
+        <tr><td>30</td><td class="n">€290 to €430</td><td class="n">€145 to €215</td></tr>
+        <tr><td>35</td><td class="n">€330 to €500</td><td class="n">€165 to €250</td></tr>
+        <tr><td>40</td><td class="n">€390 to €590</td><td class="n">€195 to €295</td></tr>
+        <tr><td>50</td><td class="n">€560 to €830</td><td class="n">€280 to €415</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Indicative ranges for illustration, health insurance only, long-term care not included. The employee share assumes your employer pays half of the premium, which is below its cap at these premiums.</p>
+    <p>Starting later costs more, and each year of delay adds to the price. If you are over 45, private health insurance needs a careful look at the long-term premiums before you decide. Our <a href="/private-health-insurance-calculator">private health insurance calculator for Germany</a> shows the same picture for your age and income, and a broker can turn it into real quotes.</p>
+
+    <h2 id="employer-contribution">Employer contribution to private health insurance</h2>
+    <p>If you are an employee, your employer pays half of your private premium, up to a cap. The cap is what the employer would pay for public health insurance at the contribution ceiling.</p>
+    <!-- FACTCHECK: 2027 employer cap EUR 557.81/month for the health part (half of 14.6% + 2.9% avg additional rate on EUR 6,375). Confirm final 2027 figure and that care insurance share is separate. -->
+    <ul>
+      <li><strong>Premium €400 a month:</strong> your employer pays €200, you pay €200.</li>
+      <li><strong>Premium €1,200 a month:</strong> half would be €600, but the cap is €557.81. Your employer pays €557.81 and you pay the rest.</li>
+    </ul>
+    <p>Employers also pay a share of your long-term care insurance, in addition to the health insurance cap. Self-employed people and freelancers get no employer contribution in either system. See <a href="/health-insurance-freelancers-germany">health insurance for freelancers in Germany</a> for what that means in practice.</p>
+
+    <h2 id="costs-in-old-age">Costs in old age and how to keep them down</h2>
+    <p>Private premiums are not fixed for life. They can rise as medical costs rise, and in retirement your employer share ends. These are the tools that keep the cost down:</p>
+    <ul>
+      <li><strong>Age reserves.</strong> Every private insurer builds reserves from part of your premium. They are used to dampen premium increases in later years.</li>
+      <li><strong>The statutory 10% surcharge.</strong> On most comprehensive tariffs, a legal surcharge of 10% is added to your premium from age 21 to 60. It builds extra age reserves that are used to reduce your premium from age 65.</li>
+      <li><strong>The deductible.</strong> A higher deductible lowers your premium now. Many people choose a higher one while they are young and rarely use a doctor, and a lower one later.</li>
+      <li><strong>Premium-relief tariffs.</strong> An optional add-on (<em>Beitragsentlastungstarif</em>) costs a little more today and lowers your premium from retirement age.</li>
+      <li><strong>A legal safety net.</strong> If premiums become hard to pay, insurers must offer a basic tariff (<em>Basistarif</em>) whose premium is capped at the maximum public health insurance contribution.</li>
+    </ul>
+    <!-- FACTCHECK: (a) 10% surcharge age 21-60 is used to reduce premiums from age 65; (b) Beitragsentlastungstarif description; (c) Basistarif cap = maximum public contribution; (d) pensioners receive a pension-fund contribution towards private premium. Verify wording against current law. -->
+    <p>Pensioners usually receive a contribution from the pension insurance towards their private premium. Because old-age costs matter most when you start late, a broker should show you how a plan has developed over the years, not only its starting price.</p>
+
+    <h2 id="private-vs-public-cost">Cost of private vs public health insurance</h2>
+    <p>In public health insurance the cost is <strong>17.5% of your income</strong> (14.6% general rate plus an average additional rate of 2.9% for 2027, each fund sets its own), up to the ceiling of €6,375 a month. Employee and employer split it. At the ceiling that is about <strong>€1,116 a month in total, and about €558 for you</strong>.</p>
+    <!-- FACTCHECK: 2027 public figures: 17.5% = 14.6% + 2.9% average additional rate; ceiling EUR 6,375/month; max total about EUR 1,116, employee half about EUR 558; employee share 8.75% (used in rows 1-2 below). Private column reuses the age-35 range from the table above. -->
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>Situation, per month</th><th class="n">Public health insurance</th><th class="n">Private health insurance, age 35</th></tr></thead>
+      <tbody>
+        <tr><td>Employee earning €6,375 a month or more</td><td class="n">about €558 (employee share)</td><td class="n">about €165 to €250 (employee share)</td></tr>
+        <tr><td>Self-employed earning €6,375 a month or more</td><td class="n">about €1,116 (full rate)</td><td class="n">about €330 to €500 (full premium)</td></tr>
+        <tr><td>Self-employed at the minimum assessment base of €1,376.67</td><td class="n">about €241 (full rate)</td><td class="n">about €330 to €500 (full premium)</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Health insurance only, long-term care not included. Private figures are indicative ranges, see the table above. Public figures use the 2027 rates and ceiling.</p>
+    <p>The comparison changes with income and age, so the right answer differs from person to person. Public health insurance also covers children and spouses without income for free, while in private health insurance each child and partner pays a premium. Not everyone is allowed to choose, so check the <a href="/private-health-insurance-salary-threshold">private health insurance salary threshold</a> first.</p>
+    <p>The full comparison of cover, flexibility and long-term costs is in <a href="/private-vs-public-health-insurance-germany">private vs public health insurance in Germany</a>. If price is your main question, read <a href="/cheapest-health-insurance-germany">the cheapest health insurance in Germany</a>. Our whole service is free, and the <a href="/free-consultation">free consultation</a> gives you real quotes instead of ranges. For the bigger picture, start at <a href="/health-insurance-germany">health insurance in Germany</a>.</p>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

@@ -2,12 +2,14 @@
   "advisors": [
     {
       "name": "Bettina Ostermann",
+      "photo": "/images/photos/advisor-bettina-ostermann.webp",
       "role": "Senior insurance advisor, IHK-licensed broker (§ 34d GewO)",
       "profile": "https://www.linkedin.com/in/bettina-ostermann-45879937/",
       "recommendations": "https://www.linkedin.com/in/bettina-ostermann-45879937/details/recommendations/"
     },
     {
       "name": "Michael Kammerer",
+      "photo": "/images/photos/advisor-michael-kammerer.webp",
       "role": "Senior insurance advisor, IHK-licensed broker (§ 34d GewO)",
       "profile": "https://www.linkedin.com/in/michael-kammerer-8b059b264/",
       "recommendations": "https://www.linkedin.com/in/michael-kammerer-8b059b264/details/recommendations/"

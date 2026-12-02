@@ -1,11 +1,12 @@
 ---
 import Layout from '../layouts/LayoutV4.astro';
+import CostCalculator from '../components/v4/CostCalculator.astro';
 ---
 <Layout
   title="Private Health Insurance Germany: Free Advice for Expats"
   description="Private health insurance in Germany, explained in English. Check if you qualify, compare costs and talk to a licensed broker. Our whole service is free."
 >
-  <script type="application/ld+json" is:inline set:html={JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is your service really free?","acceptedAnswer":{"@type":"Answer","text":"Yes, all of it: the consultation, the comparison, the application and the paperwork. You pay nothing extra and you are under no obligation."}},{"@type":"Question","name":"Can I get private health insurance as an employee?","acceptedAnswer":{"@type":"Answer","text":"Private health insurance is open to employees earning over €77,400 a year (2026). From 2027 the threshold is expected to rise to €84,150 (not final yet). Below that, public insurance is generally required."}},{"@type":"Question","name":"Can freelancers choose private health insurance?","acceptedAnswer":{"@type":"Answer","text":"Yes. Freelancers and self-employed people can choose private from day one. We compare it with the public option for your case."}},{"@type":"Question","name":"Do I need to speak German?","acceptedAnswer":{"@type":"Answer","text":"No. Your broker speaks English and handles the paperwork with the insurer."}}]})} />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is your service really free?","acceptedAnswer":{"@type":"Answer","text":"Yes, all of it: the consultation, the comparison, the application and the paperwork. You pay nothing extra and you are under no obligation."}},{"@type":"Question","name":"Can I get private health insurance as an employee?","acceptedAnswer":{"@type":"Answer","text":"Private health insurance is open to employees earning over €84,150 a year (2027). Below that, public insurance is generally required."}},{"@type":"Question","name":"Can freelancers choose private health insurance?","acceptedAnswer":{"@type":"Answer","text":"Yes. Freelancers and self-employed people can choose private from day one. We compare it with the public option for your case."}},{"@type":"Question","name":"Do I need to speak German?","acceptedAnswer":{"@type":"Answer","text":"No. Your broker speaks English and handles the paperwork with the insurer."}}]})} />
   <main id="top">
 <section class="hero">
   <div class="wrap hero-grid">
@@ -52,8 +53,8 @@ import Layout from '../layouts/LayoutV4.astro';
             </div>
           </div>
           <div class="estep" data-s="2" hidden>
-            <h3 tabindex="-1">Is your gross yearly income above &euro;77,400?</h3>
-            <p class="q-sub">That is the 2026 threshold for employees.</p>
+            <h3 tabindex="-1">Is your gross yearly income above &euro;84,150?</h3>
+            <p class="q-sub">That is the 2027 threshold for employees.</p>
             <div class="opts">
               <button type="button" class="opt" data-a="yes">Yes</button>
               <button type="button" class="opt" data-a="no">No</button>
@@ -71,6 +72,22 @@ import Layout from '../layouts/LayoutV4.astro';
   </div>
 </section>
 
+<section class="ins-band" aria-labelledby="ins-band-t">
+  <div class="wrap"><p class="ins-band-t" id="ins-band-t">We compare private health insurance from leading German insurers, including</p></div>
+  <div class="ins-marq"><ul class="ins-track"><li><img src="/logos/insurers/allianz.png" alt="Allianz private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/hansemerkur.png" alt="HanseMerkur private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/hallesche.png" alt="Hallesche private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/arag.png" alt="ARAG private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/gothaer.png" alt="Gothaer private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/barmenia.png" alt="Barmenia private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/axa.png" alt="AXA private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/dkv.png" alt="DKV private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/signal-iduna.png" alt="Signal Iduna private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/debeka.png" alt="Debeka private health insurance logo" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/nurnberger.png" alt="Nürnberger private health insurance logo" height="36" loading="lazy" decoding="async"></li></ul><ul class="ins-track" aria-hidden="true"><li><img src="/logos/insurers/allianz.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/hansemerkur.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/hallesche.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/arag.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/gothaer.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/barmenia.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/axa.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/dkv.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/signal-iduna.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/debeka.png" alt="" height="36" loading="lazy" decoding="async"></li><li><img src="/logos/insurers/nurnberger.png" alt="" height="36" loading="lazy" decoding="async"></li></ul></div>
+</section>
+<style>
+  .ins-band{padding:36px 0 40px;border-bottom:1px solid rgba(0,0,0,.06)}
+  .ins-band-t{text-align:center;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#5b6b6b;margin:0 0 22px}
+  .ins-marq{display:flex;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+  .ins-track{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:56px;padding-right:56px;flex:none;animation:ins-scroll 45s linear infinite}
+  .ins-track img{height:36px;width:auto;max-width:150px;object-fit:contain;filter:grayscale(1);opacity:.7;transition:filter .2s,opacity .2s}
+  .ins-track img:hover{filter:none;opacity:1}
+  .ins-marq:hover .ins-track{animation-play-state:paused}
+  @keyframes ins-scroll{to{transform:translateX(-100%)}}
+  @media (prefers-reduced-motion:reduce){.ins-track{animation:none;flex-wrap:wrap;justify-content:center}.ins-track[aria-hidden]{display:none}}
+</style>
+
 <section class="sec warm" id="who">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -79,7 +96,7 @@ import Layout from '../layouts/LayoutV4.astro';
     </div>
     <div class="who-grid">
       <a class="row wide reveal" href="/free-consultation"><div class="ph"><img src="/images/photos/pillar-expats-street.webp" alt="Expats walking through a German city" loading="lazy"></div><div><h3>Expats new to Germany</h3><p>Not sure how the German system works? We explain public and private health insurance in plain English first, then you decide.</p></div><span class="ar" aria-hidden="true">&rarr;</span></a>
-      <a class="row reveal" href="/free-consultation"><div class="ph" style="background:#F6D9DC"><img src="/images/photos/pastel-man-laptop-pink.webp" alt="Employee with a laptop" loading="lazy"></div><div><h3>Employees</h3><p>Open above &euro;77,400 a year. Your employer pays up to half.</p></div><span class="ar" aria-hidden="true">&rarr;</span></a>
+      <a class="row reveal" href="/free-consultation"><div class="ph" style="background:#F6D9DC"><img src="/images/photos/pastel-man-laptop-pink.webp" alt="Employee with a laptop" loading="lazy"></div><div><h3>Employees</h3><p>Open above &euro;84,150 a year. Your employer pays up to half.</p></div><span class="ar" aria-hidden="true">&rarr;</span></a>
       <a class="row reveal" href="/free-consultation"><div class="ph"><img src="/images/photos/pastel-man-mint.webp" alt="Freelancer checking his phone" loading="lazy"></div><div><h3>Freelancers and self-employed</h3><p>You can choose private from day one, at any income.</p></div><span class="ar" aria-hidden="true">&rarr;</span></a>
       <a class="row reveal" href="/free-consultation"><div class="ph"><img src="/images/photos/pastel-student-blue.webp" alt="Student holding a notebook" loading="lazy"></div><div><h3>Students</h3><p>One choice at the start of your studies. We check yours.</p></div><span class="ar" aria-hidden="true">&rarr;</span></a>
       <a class="row reveal" href="/free-consultation"><div class="ph"><img src="/images/photos/pillar-family-park.webp" alt="Family walking in a park" loading="lazy"></div><div><h3>Families</h3><p>Children and partners change the maths. We show both sides.</p></div><span class="ar" aria-hidden="true">&rarr;</span></a>
@@ -87,49 +104,14 @@ import Layout from '../layouts/LayoutV4.astro';
   </div>
 </section>
 
-<section class="sec" id="costs-calculator">
-  <div class="wrap calc-grid">
-    <div class="calc-intro reveal">
-      <span class="tag">Costs</span>
-      <h2 style="margin-top:16px">What would private health insurance <span class="acc">cost you?</span></h2>
-      <p style="color:var(--muted);margin-top:14px;font-size:18px;max-width:520px">Set your age and income and compare public and private side by side. It is an estimate, not a quote.</p>
-      <ul class="checks">
-        <li><span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#10201E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Public depends on your income</b><span class="s">A share of your salary, up to the contribution ceiling.</span></div></li>
-        <li><span class="ck"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#10201E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Private depends on you</b><span class="s">Your age when you start, your health and the plan you pick.</span></div></li>
-      </ul>
-      <div class="ph"><img src="/images/photos/nb-couple-sofa.webp" alt="Couple comparing private health insurance costs on a laptop at home" loading="lazy"></div>
-    </div>
-    <div class="calc reveal" id="calc">
-      <h3>Public vs private</h3>
-      <p class="sub">Your monthly share, 2026.</p>
-      <div class="toggle" role="group" aria-label="Employment type">
-        <button type="button" data-m="emp" aria-pressed="true">Employee</button>
-        <button type="button" data-m="self" aria-pressed="false">Self-employed</button>
-      </div>
-      <div class="inc-row"><span class="label">Your age</span><span class="inc-val" id="agev">32</span></div>
-      <input type="range" id="age" min="20" max="60" step="1" value="32" aria-label="Your age">
-      <div class="ticks"><span>20</span><span>40</span><span>60</span></div>
-      <div class="inc-row inc-gap"><span class="label">Gross income per year</span><span class="inc-val" id="incv">&euro;85,000</span></div>
-      <input type="range" id="inc" min="20000" max="200000" step="1000" value="85000" aria-label="Gross income per year">
-      <div class="ticks"><span>&euro;20k</span><span>&euro;77.4k threshold</span><span>&euro;200k</span></div>
-      <div class="res" aria-live="polite">
-        <div class="closed" id="closed">Private health insurance is not open to employees under &euro;77,400 a year yet. Talk to us about what changes that: a raise, a job switch or self-employment.</div>
-        <div class="bar" id="bpub"><div class="n" id="pubn">Public</div><div class="track"><div class="fill pub" id="pubf"></div><span class="lbl" id="publ"></span></div></div>
-        <div class="bar" id="bpriv"><div class="n" id="privn">Private</div><div class="track"><div class="fill priv" id="privf"></div><span class="lbl" id="privl"></span></div></div>
-        <p class="note" id="note"></p>
-        <p class="age-hint" id="ageh">Over 45, private health insurance needs a careful look at long-term premiums. Talk to us before you decide.</p>
-      </div>
-      <p class="fine">Illustrative 2026 estimate, your quote depends on age, health and plan. Private range shown for a healthy person of your age starting a mid-range plan now; employer share capped at &euro;508.59 a month. No savings are guaranteed.</p>
-    </div>
-  </div>
-</section>
+<CostCalculator />
 
 <section class="sec warm" id="costs-numbers">
   <div class="wrap">
     <div class="sec-head reveal"><h2>Three numbers that <span class="acc">decide it</span></h2></div>
     <div class="nums reveal">
-      <div class="num"><span class="k">Income threshold 2026</span><div class="big">&euro;<span class="cu" data-to="77400">77,400</span></div><p>Employees earning more than this a year can choose private health insurance. From 2027 the threshold is expected to rise to &euro;84,150 (not final yet).</p></div>
-      <div class="num"><span class="k">Contribution ceiling 2026</span><div class="big">&euro;<span class="cu" data-to="5812.50" data-dec="2">5,812.50</span></div><p>Monthly income up to which public health insurance charges contributions.</p></div>
+      <div class="num"><span class="k">Income threshold 2027</span><div class="big">&euro;<span class="cu" data-to="84150">84,150</span></div><p>Employees earning more than this a year can choose private health insurance.</p></div>
+      <div class="num"><span class="k">Contribution ceiling 2027</span><div class="big">&euro;<span class="cu" data-to="6375">6,375</span></div><p>Monthly income up to which public health insurance charges contributions.</p></div>
       <div class="num"><span class="k">What you pay us</span><div class="big">&euro;0</div><p>For our whole service: advice, comparison, application and paperwork.</p></div>
     </div>
   </div>
@@ -145,6 +127,63 @@ import Layout from '../layouts/LayoutV4.astro';
     </div>
   </div>
 </section>
+
+<section class="sec vs" id="with-a-broker" aria-labelledby="vs-t">
+  <div class="wrap">
+    <div class="vs-head reveal">
+      <span class="tag">With or without a broker</span>
+      <h2 id="vs-t">Private health insurance <span class="acc">with a broker or on your own</span></h2>
+      <p>We compare private health insurance from leading German insurers, explain every detail in English and stay with you after you sign. Our whole service is free.</p>
+    </div>
+    <div class="vs-wrap reveal">
+      <table class="vs-t">
+        <thead><tr><th scope="col">Topic</th><th scope="col" class="us">With us</th><th scope="col">On your own</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Comparison</th><td class="us">We compare plans from leading German insurers</td><td>Compare policies and fine print yourself</td></tr>
+          <tr><th scope="row">Advice</th><td class="us">A licensed broker checks what fits your income, job and family</td><td>Decide alone which plan fits</td></tr>
+          <tr><th scope="row">Language</th><td class="us">Everything explained in English</td><td>Read German contracts and letters</td></tr>
+          <tr><th scope="row">Health questions</th><td class="us">We go through the health questionnaire with you</td><td>Fill it in alone. Wrong answers can put your cover at risk</td></tr>
+          <tr><th scope="row">Paperwork</th><td class="us">Application and insurer contact handled for you</td><td>Forms, letters and calls in German</td></tr>
+          <tr><th scope="row">Claims and changes</th><td class="us">Help with claims and when your life changes</td><td>Contact the insurer yourself</td></tr>
+          <tr><th scope="row">Cost</th><td class="us">&euro;0 for our whole service</td><td>&euro;0, but all the work is yours</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="vs-cta reveal"><a class="btn" href="/free-consultation">Book a free consultation</a></div>
+  </div>
+</section>
+<style>
+  .vs{background:var(--teal-d);color:#fff}
+  .vs-head{text-align:center;margin-bottom:48px}
+  .vs-head .tag{background:rgba(255,255,255,.12);color:var(--yellow)}
+  .vs-head h2{color:#fff;margin-top:16px}
+  .vs-head h2 .acc{color:var(--yellow)}
+  .vs-head p{color:#cfe0dc;margin-top:14px;font-size:18px}
+  .vs-wrap{border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.12)}
+  .vs-t{width:100%;border-collapse:collapse;font-size:16px;text-align:left}
+  .vs-t th,.vs-t td{padding:16px 22px;border-top:1px solid rgba(255,255,255,.1);vertical-align:middle}
+  .vs-t thead th{border-top:0;font-weight:800;background:var(--teal);color:#fff}
+  .vs-t thead th.us{background:var(--yellow);color:var(--ink)}
+  .vs-t tbody th{font-weight:700;color:#fff;width:22%}
+  .vs-t td{color:#cfe0dc;width:39%}
+  .vs-t td.us{background:#fff;color:var(--ink);border-top-color:var(--line);font-weight:600;padding-left:56px;position:relative}
+  .vs-t td.us::before{content:"";position:absolute;left:20px;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5' fill='none' stroke='%2310201E' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/14px no-repeat}
+  .vs-cta{text-align:center;margin-top:40px}
+  .vs-cta .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+  .vs-cta .btn:hover{background:#fff;border-color:#fff}
+  @media (max-width:720px){
+    .vs-t thead{display:none}
+    .vs-t,.vs-t tbody,.vs-t tr,.vs-t th,.vs-t td{display:block;width:100%}
+    .vs-t tr{border-top:1px solid rgba(255,255,255,.12)}
+    .vs-t tr:first-child{border-top:0}
+    .vs-t tbody th{background:var(--teal);border-top:0;padding:12px 18px;width:100%}
+    .vs-t td,.vs-t td.us{width:100%}
+    .vs-t td{border-top:0;padding:12px 18px;position:relative}
+    .vs-t td.us{padding-left:52px}
+    .vs-t td.us::before{left:18px}
+    .vs-t td:not(.us)::before{content:"On your own: ";font-weight:700;color:#fff}
+  }
+</style>
 
 <section class="sec warm" id="insurers">
   <div class="wrap">
@@ -247,7 +286,7 @@ import Layout from '../layouts/LayoutV4.astro';
     <div class="reveal"><h2>Quick <span class="acc">answers</span></h2><p style="color:var(--muted);margin-top:14px">Something else on your mind? Ask it in the <a href="/free-consultation" style="font-weight:800;color:var(--ink)">free consultation form</a>.</p></div>
     <div class="reveal">
       <details open><summary>Is your service really free?</summary><p>Yes, all of it: the consultation, the comparison, the application and the paperwork. You pay nothing extra and you are under no obligation.</p></details>
-      <details><summary>Can I get private health insurance as an employee?</summary><p>Private health insurance is open to employees earning over &euro;77,400 a year (2026). From 2027 the threshold is expected to rise to &euro;84,150 (not final yet). Below that, public insurance is generally required.</p></details>
+      <details><summary>Can I get private health insurance as an employee?</summary><p>Private health insurance is open to employees earning over &euro;84,150 a year (2027). Below that, public insurance is generally required.</p></details>
       <details><summary>Can freelancers choose private health insurance?</summary><p>Yes. Freelancers and self-employed people can choose private from day one. We compare it with the public option for your case.</p></details>
       <details><summary>Do I need to speak German?</summary><p>No. Your broker speaks English and handles the paperwork with the insurer.</p></details>
     </div>
@@ -270,61 +309,15 @@ import Layout from '../layouts/LayoutV4.astro';
   <script is:inline>
 
 (function(){
-  var inc=document.getElementById('inc'),incv=document.getElementById('incv'),mode='emp';
   var $=function(i){return document.getElementById(i)};
-  var CEIL=5812.5,MAXPUB=1100,EMPCAP=508.59,age=$('age');
-  // Illustrative age factors relative to a 32-year-old entering a mid-range plan (premium rises with entry age).
-  var AF=[[20,.8],[25,.88],[30,.95],[32,1],[35,1.1],[40,1.3],[45,1.55],[50,1.85],[55,2.15],[60,2.4]];
-  function af(a){for(var i=1;i<AF.length;i++)if(a<=AF[i][0]){var p=AF[i-1],q=AF[i];return p[1]+(q[1]-p[1])*(a-p[0])/(q[0]-p[0])}return AF[AF.length-1][1]}
-  function share(full){return full-Math.min(full/2,EMPCAP)}
-  function eur(n){return '€'+Math.round(n).toLocaleString('en-US')}
-  // Bar length is proportional to the amount; the label moves outside when the bar is too short for it.
-  function bar(id,val,txt){
-    var f=$(id+'f'),l=$(id+'l'),pct=Math.min(val/MAXPUB,1)*100;
-    f.style.width=pct+'%';l.textContent=txt;
-    var w=f.parentNode.clientWidth*pct/100,fits=l.scrollWidth+28<=w;
-    l.classList.toggle('out',!fits);
-    l.style.left=fits?'14px':(w+12)+'px';
-  }
-  function calc(){
-    var y=+inc.value,m=y/12,a=+age.value,k=af(a);incv.textContent=eur(y);$('agev').textContent=a;
-    var pub,pl,ph,note,closed=false;
-    if(mode==='self'){
-      pub=Math.min(Math.max(m,1318.33),CEIL)*0.175;pl=300*k;ph=450*k;
-      $('pubn').innerHTML='Public<br>you pay all';$('privn').innerHTML='Private<br>you pay';
-      note='Public: 17.5% of income (14.6% general + 2.9% average additional), capped at the €5,812.50 monthly ceiling.';
-    }else{
-      pub=Math.min(m,CEIL)*0.0875;pl=share(300*k);ph=share(450*k);
-      $('pubn').innerHTML='Public<br>employee share';$('privn').innerHTML='Private<br>employee share';
-      note='Private health insurance is open to employees earning over €77,400 a year. Your employer pays up to half of the premium.';
-      if(y<77400)closed=true;
-    }
-    $('closed').style.display=closed?'block':'none';
-    $('bpriv').style.display=closed?'none':'grid';
-    bar('pub',pub,eur(pub)+' /mo');
-    bar('priv',ph,eur(pl)+'–'+eur(ph)+' /mo');
-    $('note').textContent=note;
-    $('ageh').style.display=a>45&&!closed?'block':'none';
-    if(closed)$('note').textContent='Public: your share is 8.75% of income. '+'Private is not open yet at this income.';
-  }
-  inc.addEventListener('input',calc);age.addEventListener('input',calc);
-  window.addEventListener('resize',calc);
-  document.querySelectorAll('.toggle button').forEach(function(b){
-    b.addEventListener('click',function(){
-      mode=b.dataset.m;
-      document.querySelectorAll('.toggle button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
-      calc();
-    });
-  });
-  calc();
   /* Eligibility Check */
   (function(){
     var root=$('elig'),steps={},back=$('elig-back'),again=$('elig-again'),stepL=$('elig-step');
     root.querySelectorAll('.estep').forEach(function(e){steps[e.dataset.s]=e});
     var R={
-      'emp-yes':['Private health insurance is open to you.','Above \u20ac77,400 a year (2026 threshold) you can leave public insurance. Your employer pays up to half of the premium.'],
-      'emp-no':['Not yet: you stay in public insurance for now.','Private health insurance opens for employees above \u20ac77,400 a year (2026). A broker can tell you if a raise or a job change would change that.'],
-      'emp-unsure':["Let's check it together.",'The 2026 threshold is \u20ac77,400 gross a year, bonuses can count. A broker can check your contract with you.'],
+      'emp-yes':['Private health insurance is open to you.','Above \u20ac84,150 a year (2027 threshold) you can leave public insurance. Your employer pays up to half of the premium.'],
+      'emp-no':['Not yet: you stay in public insurance for now.','Private health insurance opens for employees above \u20ac84,150 a year (2027). A broker can tell you if a raise or a job change would change that.'],
+      'emp-unsure':["Let's check it together.",'The 2027 threshold is \u20ac84,150 gross a year, bonuses can count. A broker can check your contract with you.'],
       'self':['Private health insurance is open to you, from day one.','Self-employed people and freelancers can choose private health insurance at any income. The question is whether it fits your plans.'],
       'stu':['You can choose, once.','At the start of your studies you can opt out of public student insurance. That decision holds for your whole studies, so it is worth checking first.']
     };

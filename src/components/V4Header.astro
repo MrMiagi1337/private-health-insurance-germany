@@ -1,0 +1,32 @@
+---
+const logo = `<svg width="36" height="36" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="9" fill="#F5B700"/><path d="M8 24V10h8a4.5 4.5 0 010 9H8" fill="none" stroke="#0A4D4A" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 24h6" stroke="#0A4D4A" stroke-width="3.2" stroke-linecap="round"/></svg>`;
+---
+<div class="topbar"><div class="wrap">
+  <span><b>Our whole service is free.</b> <span class="hide-m">Advice, comparison, application and paperwork.</span></span>
+  <span class="hide-m">Licensed brokers &sect; 34d GewO &middot; Advice in English</span>
+</div></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Private Health Insurance Germany"><Fragment set:html={logo} /><span>Private Health Insurance<small>Germany</small></span></a>
+    <ul>
+      <li><a href="/#who">Who it's for</a></li>
+      <li><a href="/#costs-calculator">Costs</a></li>
+      <li><a href="/#insurers">How it works</a></li>
+      <li><a href="/guide">Guides</a></li>
+    </ul>
+    <a class="btn sm" href="/free-consultation">Free consultation</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
+  </div>
+  <nav class="mnav" id="mnav">
+    <a href="/#who">Who it's for</a><a href="/#costs-calculator">Costs</a><a href="/#insurers">How it works</a><a href="/guide">Guides</a>
+    <a class="btn" href="/free-consultation">Free consultation</a>
+  </nav>
+</header>
+<script is:inline>
+  (function(){
+    var bg=document.querySelector('.burger'),mn=document.getElementById('mnav');
+    if(!bg||!mn)return;
+    bg.addEventListener('click',function(){var o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+    mn.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mn.classList.remove('open')})});
+  })();
+</script>

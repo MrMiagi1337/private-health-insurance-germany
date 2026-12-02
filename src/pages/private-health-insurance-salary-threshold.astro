@@ -1,0 +1,119 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: private health insurance germany salary (income threshold, JAEG 2027)
+// Figures: Sozialversicherungs-Rechengrößenverordnung 2027 (Bundesrat 20 Nov 2026). JAEG 84,150 / special JAEG 72,900 / BBG 76,500.
+const toc = [
+  { id: 'threshold-2027', label: 'The salary threshold in 2027' },
+  { id: 'what-counts', label: 'What counts as salary' },
+  { id: 'when-you-can-switch', label: 'When you can switch' },
+  { id: 'threshold-rise', label: 'The 2027 rise: if you are already private' },
+  { id: 'below-threshold', label: 'If your salary drops below it' },
+  { id: 'no-threshold', label: 'Who has no salary threshold' },
+  { id: 'history', label: 'Threshold by year' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'What salary do you need for private health insurance in Germany?', a: 'In 2027 employees need a regular gross salary above €84,150 a year (€7,012.50 a month). In 2026 the threshold was €77,400. Self-employed people, freelancers and civil servants can choose private health insurance at any income.' },
+  { q: 'Do bonuses count towards the income threshold?', a: 'Payments you receive regularly and are entitled to, such as a contractual 13th month salary or holiday pay, count. Overtime pay and one-off or purely variable bonuses generally do not. Your employer checks this when you start and at the end of every year.' },
+  { q: 'Can I switch to private health insurance as soon as I start a new job?', a: 'Yes, if your new contract puts your expected regular annual salary above the threshold from the start. You are then free to choose private health insurance from your first working day.' },
+  { q: 'What happens if I am already private and the threshold rises above my salary?', a: 'You would become compulsorily insured in public health insurance on 1 January. You can apply to your public health insurance fund for an exemption within three months and stay private. The exemption cannot be withdrawn later.' },
+  { q: 'What happens if my salary falls below the threshold later?', a: 'Under 55 you generally become compulsorily insured in public health insurance again. From 55 you usually stay private if you were not publicly insured in the last five years. Part-time work and parental leave have their own rules, so check your case with a broker.' },
+  { q: 'What is the difference between the income threshold and the contribution ceiling?', a: 'The income threshold (€84,150 in 2027) decides whether an employee may leave public health insurance. The contribution ceiling (€76,500 a year, €6,375 a month in 2027) is the maximum income on which public health insurance contributions are charged.' },
+];
+---
+<LayoutV4
+  title="Private Health Insurance Germany Salary Threshold 2027"
+  description="Private health insurance in Germany: the salary threshold for employees is €84,150 in 2027. What counts, when you can switch. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'Salary threshold', href: '/private-health-insurance-salary-threshold' }]}
+    tag="Updated for 2027"
+    lede="To get private health insurance in Germany as an employee, your salary has to be above the income threshold: <strong>€84,150 gross a year in 2027</strong>. Here is what counts as salary, when you can switch and what the 2027 rise means if you are already private."
+    facts={['€84,150 a year', '€7,012.50 a month', 'Valid from 1 January 2027']}
+    img="/images/photos/gpt-woman-desk.webp"
+    imgAlt="Employee checking her salary against the private health insurance threshold in Germany"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Private health insurance Germany: the salary threshold</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>Employees can choose private health insurance if their regular gross salary is above <strong>€84,150 a year</strong> (2027).</li>
+        <li>Self-employed people, freelancers and civil servants have no salary threshold.</li>
+        <li>Already private and earning between €77,400 and €84,150? Apply for an exemption within three months of 1 January 2027 to stay private.</li>
+      </ul>
+    </div>
+
+    <h2 id="threshold-2027">The private health insurance salary threshold in 2027</h2>
+    <p>In Germany, employees are insured in public health insurance by law until their salary passes a limit. In German this limit is called the <em>Jahresarbeitsentgeltgrenze</em> (JAEG) or <em>Versicherungspflichtgrenze</em>. In English you will see it as the income threshold or salary threshold for private health insurance.</p>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>2027 figure</th><th class="n">Per year</th><th class="n">Per month</th></tr></thead>
+      <tbody>
+        <tr><td>Income threshold (JAEG) for employees</td><td class="n">€84,150</td><td class="n">€7,012.50</td></tr>
+        <tr><td>Special threshold for employees already privately insured on 31 December 2002</td><td class="n">€72,900</td><td class="n">€6,075</td></tr>
+        <tr><td>Contribution ceiling for public health insurance</td><td class="n">€76,500</td><td class="n">€6,375</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Source: German Social Insurance Calculation Values Ordinance 2027 (Sozialversicherungs-Rechengrößenverordnung 2027).</p>
+    <p>The threshold is set again every year and follows average wage growth. For 2027 it rises by €6,750, the biggest jump in years.</p>
+
+    <h2 id="what-counts">What counts as salary for the threshold</h2>
+    <p>What matters is your <strong>regular gross annual salary</strong>: the pay you can expect for the next twelve months under your contract. Your employer checks it when you start and again at the end of each year.</p>
+    <ul>
+      <li><strong>Counts:</strong> your fixed monthly salary, a contractual 13th or 14th month salary, holiday pay and other payments you are entitled to every year.</li>
+      <li><strong>Does not count:</strong> overtime pay, one-off bonuses and purely variable bonuses with no guarantee, and family-related payments such as child allowances.</li>
+    </ul>
+    <p>A salary of €7,100 a month with no extras is €85,200 a year, so it is above the 2027 threshold. A salary of €6,500 a month plus a guaranteed 13th month salary is €84,500 a year, which is also above it.</p>
+
+    <h2 id="when-you-can-switch">When you can switch to private health insurance</h2>
+    <h3>Starting a new job</h3>
+    <p>If your new contract puts your expected annual salary above the threshold from day one, you are free to choose private health insurance from your first working day. This is the usual case for expats who come to Germany with a job offer. See <a href="/switching-from-public-to-private-health-insurance">switching from public to private health insurance</a> for the steps.</p>
+    <h3>A raise in your current job</h3>
+    <p>If a raise takes you over the threshold during the year, you can leave public health insurance at the end of that calendar year, as long as your salary is also above the threshold for the following year. With a raise in 2026, your salary has to be above €84,150 for 2027 to switch on 1 January 2027.</p>
+    <p>Your employer pays half of your private premium, up to the same amount it would pay for public health insurance. In 2027 the cap is <strong>€557.81 a month</strong> for health insurance, plus a separate share for long-term care insurance. See <a href="/private-health-insurance-cost">what private health insurance costs</a> for example premiums.</p>
+
+    <h2 id="threshold-rise">The 2027 rise: if you are already private</h2>
+    <p>Because the threshold rises from €77,400 to €84,150, some employees who are privately insured today fall below it on 1 January 2027. If your regular salary is between these two figures, you would become compulsorily insured in public health insurance from 1 January 2027.</p>
+    <div class="box">
+      <p><strong>You can stay private.</strong> Apply to a public health insurance fund for an exemption (<em>Befreiung von der Versicherungspflicht</em>) within <strong>three months</strong>, so by 31 March 2027. The exemption applies from 1 January and cannot be withdrawn later. Talk to us before you apply: we check whether staying private is right for you.</p>
+    </div>
+
+    <h2 id="below-threshold">If your salary drops below the threshold later</h2>
+    <p>If your regular salary falls below the threshold, for example after moving to part-time, you generally become compulsorily insured in public health insurance again. There are exceptions:</p>
+    <ul>
+      <li><strong>Age 55 and over:</strong> you usually stay private if you were not publicly insured at any point in the last five years.</li>
+      <li><strong>Part-time and parental leave:</strong> in some cases you can apply for an exemption and keep your private health insurance.</li>
+    </ul>
+    <p>Before you switch, check that your income is likely to stay above the threshold. Our <a href="/private-vs-public-health-insurance-germany">private vs public health insurance comparison</a> covers the long-term view.</p>
+
+    <h2 id="no-threshold">Who has no salary threshold</h2>
+    <ul>
+      <li><strong>Self-employed people and freelancers</strong> can choose private health insurance at any income. See <a href="/health-insurance-freelancers-germany">health insurance for freelancers in Germany</a>.</li>
+      <li><strong>Civil servants</strong> (<em>Beamte</em>) receive state aid towards their medical bills and usually take private health insurance for the rest.</li>
+      <li><strong>Students</strong> can be exempted from public student insurance at the start of their studies, regardless of income.</li>
+    </ul>
+    <p>Not sure which group you belong to? The <a href="/private-health-insurance-eligibility">Eligibility Check</a> tells you in under a minute.</p>
+
+    <h2 id="history">Private health insurance income threshold by year</h2>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>Year</th><th class="n">Per year</th><th class="n">Per month</th></tr></thead>
+      <tbody>
+        <tr><td>2027</td><td class="n">€84,150</td><td class="n">€7,012.50</td></tr>
+        <tr><td>2026</td><td class="n">€77,400</td><td class="n">€6,450</td></tr>
+        <tr><td>2025</td><td class="n">€73,800</td><td class="n">€6,150</td></tr>
+        <tr><td>2024</td><td class="n">€69,300</td><td class="n">€5,775</td></tr>
+        <tr><td>2023</td><td class="n">€66,600</td><td class="n">€5,550</td></tr>
+      </tbody>
+    </table></div>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

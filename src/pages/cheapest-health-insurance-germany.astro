@@ -1,0 +1,121 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: cheapest health insurance germany. Secondary: cheap private health insurance germany, cheapest private health insurance germany.
+// Figures 2027: Sozialversicherungs-Rechengrößenverordnung 2027 (Bundesrat 20 Nov 2026).
+const toc = [
+  { id: 'public', label: 'Cheapest public health insurance' },
+  { id: 'private', label: 'Cheap private health insurance' },
+  { id: 'what-sets-price', label: 'What sets the private premium' },
+  { id: 'not-always-best', label: 'Why cheapest is not always best' },
+  { id: 'lower-costs', label: 'How to lower your costs' },
+  { id: 'who-can-choose', label: 'Who can choose private' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'What is the cheapest health insurance in Germany?', a: 'It depends on your situation. In public health insurance, all funds charge the same general rate of 14.6%, so the cheapest fund is the one with the lowest additional rate. In private health insurance the price depends on your age, deductible, tariff level and health answers, and for many younger people a private tariff costs less than public.' },
+  { q: 'Do public health insurance funds differ in price?', a: 'Only slightly. The general rate of 14.6% is the same everywhere. Each fund sets its own additional rate, which averages 2.9% in 2027. Many charge more, so compare the additional rate and the extra benefits.' },
+  { q: 'Can I get the cheapest private health insurance in Germany with a high deductible?', a: 'A higher deductible lowers the monthly premium, but you pay the first part of each year\'s bills yourself. It suits people who rarely need a doctor and can cover the deductible from savings.' },
+  { q: 'Is cheap private health insurance a risk in old age?', a: 'It can be. The cheapest tariffs often have fewer benefits and weaker premium stability, so premiums can rise faster later. Compare the benefits and how premiums have developed, not just the first premium.' },
+  { q: 'Does my salary change the price of private health insurance?', a: 'No. Private premiums depend on your age when you join, your health, the deductible and the tariff. Your income only decides whether you are allowed to choose private health insurance as an employee.' },
+  { q: 'Is the broker free?', a: 'Yes. The whole service is free for you: advice, comparison, application and paperwork. The insurer pays the broker, and your premium is the same as if you applied directly.' },
+];
+---
+<LayoutV4
+  title="Cheapest Health Insurance Germany: How to Pay Less"
+  description="Cheapest health insurance Germany: public funds differ only in the additional rate, private depends on age and deductible. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'Cheapest health insurance Germany', href: '/cheapest-health-insurance-germany' }]}
+    tag="Updated for 2027"
+    lede="The cheapest health insurance in Germany depends on which system you are in. In public health insurance only the <strong>additional rate</strong> differs. In private health insurance the price follows your age, deductible and tariff. Here is what really moves the price."
+    facts={['General rate 14.6%', 'Additional rate varies by fund', 'Private: age and deductible']}
+    img="/images/photos/nb-man-sofa.webp"
+    imgAlt="Young man comparing the cheapest health insurance in Germany on his laptop"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Cheapest health insurance Germany: what really sets the price</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>Public: the general rate of 14.6% is the same at every fund. Only the additional rate differs (2.9% on average in 2027).</li>
+        <li>Private: the premium depends on age at entry, health, deductible and tariff, not on income.</li>
+        <li>The cheapest option is not always the best. Check premium stability and what the deductible costs you.</li>
+      </ul>
+    </div>
+
+    <h2 id="public">Cheapest public health insurance in Germany</h2>
+    <p>If you are in public health insurance, there is only one real price lever: the fund's additional rate. The general rate of <strong>14.6%</strong> (14.0% for the reduced rate without sick pay) is set by law and is the same everywhere. Each fund adds its own rate on top. In 2027 the average is <strong>2.9%</strong>, and many funds charge more.</p>
+    <p>Employees and employers split the contribution, so you pay half of the total. Each fund sets its own additional rate, so funds such as TK or AOK can differ by more than one percentage point. On a €5,000 monthly salary, one point is €25 a month for your half. Contributions stop growing at the ceiling of €76,500 a year (€6,375 a month).</p>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>2027 public health insurance</th><th class="n">Value</th></tr></thead>
+      <tbody>
+        <tr><td>General rate</td><td class="n">14.6%</td></tr>
+        <tr><td>Average additional rate</td><td class="n">2.9%</td></tr>
+        <tr><td>Maximum contribution at the ceiling, in total</td><td class="n">about €1,116 a month</td></tr>
+        <tr><td>Employee half at the ceiling</td><td class="n">about €558 a month</td></tr>
+        <tr><td>Self-employed, minimum assessment base</td><td class="n">€1,376.67 a month</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Source: German Social Insurance Calculation Values Ordinance 2027 (Sozialversicherungs-Rechengrößenverordnung 2027). Long-term care insurance is charged on top.</p>
+    <p>Self-employed people in public insurance pay the full rate alone. At the minimum base this is roughly €241 a month for health insurance without care. The bigger your income, the closer you get to the ceiling, and that is where private health insurance often becomes cheaper. See <a href="/health-insurance-germany">health insurance in Germany</a> for the full overview.</p>
+
+    <h2 id="private">Cheap private health insurance in Germany</h2>
+    <p>Cheap private health insurance in Germany exists, especially for people who join young. Unlike public insurance, the premium does not rise with your salary. It is fixed when you join and based on your age, your health answers, the tariff level and the deductible.</p>
+    <!-- FACTCHECK: indicative entry range (EUR 150 to 300 a month) for a 30-year-old on a basic to mid-level tariff with deductible; verify against current tariff data, no insurer named -->
+    <p>As an indication only, a 30-year-old on a basic to mid-level tariff often pays in the range of €150 to €300 a month for health insurance, depending on deductible and tariff. Your exact figure depends on your answers. For a breakdown, see <a href="/private-health-insurance-cost">private health insurance cost in Germany</a> or run the numbers in the <a href="/private-health-insurance-calculator">private health insurance calculator</a>.</p>
+    <p>The cheapest private health insurance in Germany for you is not the cheapest tariff on a list. It is the tariff that gives the benefits you need at the lowest premium you can keep for decades.</p>
+
+    <h2 id="what-sets-price">What sets the private health insurance premium</h2>
+    <ul>
+      <li><strong>Age at entry:</strong> the younger you join, the lower the starting premium. Each year of waiting costs you.</li>
+      <li><strong>Health questions:</strong> past treatments and diagnoses can add a surcharge or lead to an exclusion. Answer honestly and fully.</li>
+      <li><strong>Deductible:</strong> a higher yearly deductible lowers the monthly premium, because you pay the first part of your bills yourself.</li>
+      <li><strong>Tariff level:</strong> basic tariffs cost less but cover less, for example fewer choices in hospital or lower refunds for glasses and dental.</li>
+      <li><strong>Employer share:</strong> as an employee you get up to €557.81 a month in 2027 towards the health part, plus a separate share for long-term care.</li>
+    </ul>
+
+    <h2 id="not-always-best">Why the cheapest health insurance is not always the best</h2>
+    <p>A low first premium can hide costs later. Check these before you sign.</p>
+    <div class="box">
+      <p><strong>Premium stability.</strong> Private premiums can rise over the years. Tariffs with a thin buffer can rise faster, which hurts most in old age. Ask how a tariff's premium has changed in the past, not only what it costs today.</p>
+    </div>
+    <ul>
+      <li><strong>Deductible risk:</strong> a high deductible saves money in a quiet year but costs you in a year with an orthopaedist, a cardiologist or an MRI. Pick a deductible you can pay from savings without stress.</li>
+      <li><strong>Benefit gaps:</strong> some cheap tariffs limit specialist access or refunds. Read what is excluded.</li>
+      <li><strong>Switching later:</strong> moving between private tariffs, or back to public, is harder than it looks. Choose with a long view.</li>
+    </ul>
+    <p>Our <a href="/private-vs-public-health-insurance-germany">comparison of private and public health insurance in Germany</a> shows the trade-offs in detail.</p>
+
+    <h2 id="lower-costs">How to lower your health insurance costs</h2>
+    <h3>In public health insurance</h3>
+    <ul>
+      <li>Compare the additional rate of the funds you can join and pick a low one with the services you use.</li>
+      <li>Check whether you can use the family cover for a spouse or children at no extra cost.</li>
+      <li>If you are self-employed, check whether private health insurance would cost less than the public rate.</li>
+    </ul>
+    <h3>In private health insurance</h3>
+    <ul>
+      <li>Join early. The entry age is the biggest factor.</li>
+      <li>Choose a deductible you can afford, not the highest one on offer.</li>
+      <li>Pick a tariff level that matches what you actually use.</li>
+      <li>Compare several insurers on the same benefits, not on price alone. A broker does this for you at no cost.</li>
+      <li>Use the employer contribution if you are an employee.</li>
+    </ul>
+
+    <h2 id="who-can-choose">Who can choose private health insurance</h2>
+    <p>Employees need a regular gross salary above <strong>€84,150 a year</strong> in 2027. Freelancers, self-employed people and civil servants have no income threshold. Details are on our page about the <a href="/private-health-insurance-salary-threshold">private health insurance salary threshold</a>, or take the <a href="/private-health-insurance-eligibility">Eligibility Check</a>.</p>
+    <div class="box">
+      <p><strong>Want the real number for your age and job?</strong> Book a <a href="/free-consultation">free consultation</a>. We compare tariffs for you and show what each one would cost and cover. The whole service is free.</p>
+    </div>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

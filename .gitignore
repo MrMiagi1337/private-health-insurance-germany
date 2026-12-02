@@ -11,3 +11,4 @@ dist/
 # private working material (reference measurements, specs, strategy) lives outside the repo
 design-ref/
 docs/
+dev.log

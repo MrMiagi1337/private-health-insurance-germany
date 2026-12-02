@@ -1,0 +1,16 @@
+---
+// CTA bento shown at the end of every subpage. No phone numbers.
+interface Props { title?: string }
+const { title = 'Your next step' } = Astro.props;
+---
+<section class="bento" aria-labelledby="bento-h">
+  <div class="wrap">
+    <h2 id="bento-h" style="margin-bottom:28px">{title}</h2>
+    <div class="bento-grid">
+      <a class="bento-tile main" href="/free-consultation"><h3>Get a free consultation</h3><p>Tell us your situation in a few short steps. A licensed broker calls you back in English and compares your options.</p><span class="go">Free consultation &rarr;</span></a>
+      <a class="bento-tile" href="/private-health-insurance-eligibility"><h3>Eligibility Check</h3><p>Find out in under a minute if private health insurance is open to you.</p><span class="go">Check eligibility &rarr;</span></a>
+      <a class="bento-tile" href="/private-health-insurance-calculator"><h3>Cost calculator</h3><p>See what private and public health insurance would cost you each month.</p><span class="go">Calculate costs &rarr;</span></a>
+    </div>
+    <p class="bento-note">The whole service is free: advice, comparison, application and paperwork.</p>
+  </div>
+</section>

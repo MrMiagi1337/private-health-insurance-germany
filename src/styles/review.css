@@ -1,19 +1,6 @@
 /* Insurer review pages (/top-insurers/*). Shared; replaces the per-page style blocks. */
-.review-wrap { padding-top: 8px; padding-bottom: 72px; }
-.review-wrap .breadcrumb ol { display: flex; align-items: center; gap: 6px; list-style: none; flex-wrap: wrap; margin: 8px 0 24px; font-size: 14px; color: var(--text-muted); }
-.review-wrap .breadcrumb a { color: var(--text-muted); }
-.review-wrap .breadcrumb a:hover { color: var(--navy); text-decoration: underline; }
-.review-wrap .breadcrumb [aria-current="page"] { color: var(--navy); font-weight: 600; }
-.review-header { margin-bottom: 32px; max-width: 760px; }
-.review-wrap .page-tag { display: inline-block; margin-bottom: 14px; font-family: var(--font-mono); font-size: 12.5px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
-.review-wrap h1 { margin-bottom: 14px; }
-.review-tagline { font-size: 19px; line-height: 29px; color: var(--text); margin-bottom: 16px; }
-.meta-row { display: flex; gap: 4px 20px; flex-wrap: wrap; font-family: var(--font-mono); font-size: 12.5px; color: var(--text-muted); }
+.review-wrap { padding-top: 56px; padding-bottom: 0; }
 .review-grid { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 56px; align-items: start; }
-.scores-card { background: var(--band); border: 1px solid var(--border); border-radius: var(--radius-card); padding: 18px 22px; margin-bottom: 36px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.score-item { display: flex; flex-direction: column; gap: 4px; }
-.score-label { font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .04em; text-transform: uppercase; color: var(--text-muted); }
-.score-stars { font-size: 17px; letter-spacing: 1px; color: var(--navy); }
 .review-body { font-size: 17.5px; line-height: 29px; }
 .review-body h2 { font-size: 28px; line-height: 34px; margin: 44px 0 14px; }
 .review-body h2:first-child { margin-top: 0; }
@@ -23,13 +10,11 @@
 .review-body table { width: 100%; border-collapse: collapse; margin: 20px 0 28px; font-size: 15px; line-height: 22px; display: block; overflow-x: auto; }
 .review-body th { text-align: left; font-family: var(--font-mono); font-size: 12px; font-weight: 500; letter-spacing: .04em; text-transform: uppercase; color: var(--text-muted); padding: 10px 14px; border-bottom: 2px solid var(--navy); }
 .review-body td { padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
-.cta-inline { background: var(--band); border: 1px solid var(--border-strong); border-radius: var(--radius-card); padding: 20px 22px; margin-top: 40px; display: flex; align-items: center; justify-content: space-between; gap: 14px 24px; flex-wrap: wrap; }
-.cta-inline p { margin: 0; flex: 1 1 260px; font-weight: 600; color: var(--navy); }
 .review-wrap .btn-primary, .review-wrap .sc-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 20px; background: var(--accent); color: #fff; font-weight: 700; font-size: 15px; border-radius: var(--radius-btn); }
 .review-wrap .btn-primary::after { display: none; }
 .review-wrap .btn-primary:hover, .review-wrap .sc-btn:hover { background: var(--accent-dk); }
 .review-sidebar { position: sticky; top: calc(var(--nav-h) + 24px); display: grid; gap: 20px; }
-.sidebar-card, .sidebar-nav-card { background: var(--surface); border: 1px solid var(--border-strong); border-radius: var(--radius-card); }
+.sidebar-card, .sidebar-nav-card { background: var(--surface); border: 1px solid var(--border-strong); border-radius: 20px; box-shadow: 0 10px 30px -18px rgba(16,32,30,.25); }
 .sc-top { display: none; }
 .sc-body, .sidebar-nav-card { padding: 20px; }
 .sc-eyebrow, .sidebar-label { font-family: var(--font-mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px; }
@@ -42,6 +27,37 @@
 .sidebar-nav-card a:hover { color: var(--accent); text-decoration: underline; }
 @media (max-width: 899px) {
   .review-grid { grid-template-columns: 1fr; gap: 32px; }
-  .review-sidebar { position: static; order: 2; }
-  .scores-card { grid-template-columns: repeat(2, 1fr); }
+  .review-sidebar { display: contents; }
+  .review-sidebar .sidebar-card { order: -1; }
+  .review-sidebar .sidebar-nav-card { order: 2; }
+  }
+
+/* Hero band, same dark teal as the hub */
+.review-hero { background: #073937; color: #fff; padding: 20px 0 52px; }
+.review-hero .breadcrumb ol { display: flex; align-items: center; gap: 6px; list-style: none; flex-wrap: wrap; margin: 0 0 32px; padding: 0; font-size: 14px; color: rgba(255,255,255,.7); }
+.review-hero .breadcrumb a { color: rgba(255,255,255,.7); }
+.review-hero .breadcrumb a:hover { color: #fff; text-decoration: underline; }
+.review-hero .breadcrumb [aria-current="page"] { color: #fff; font-weight: 600; }
+.review-hero-row { display: flex; gap: 40px; align-items: center; }
+.review-logo { flex: 0 0 auto; width: 184px; height: 112px; background: #fff; border-radius: 20px; display: flex; align-items: center; justify-content: center; padding: 20px 24px; box-shadow: 0 18px 40px -20px rgba(0,0,0,.5); }
+.review-logo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.review-header { max-width: 760px; }
+.review-hero .page-tag { display: inline-block; margin-bottom: 14px; padding: 5px 14px; border-radius: 999px; border: 1px solid rgba(245,183,0,.5); background: rgba(245,183,0,.12); font-size: 12.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #F5B700; }
+.review-hero h1 { color: #fff; margin: 0 0 14px; }
+.review-tagline { font-size: 19px; line-height: 29px; color: rgba(255,255,255,.86); margin: 0 0 16px; }
+.meta-row { display: flex; gap: 4px 20px; flex-wrap: wrap; font-size: 13.5px; color: rgba(255,255,255,.65); }
+@media (max-width: 899px) {
+  .review-hero { padding-bottom: 36px; }
+  .review-hero-row { flex-direction: column; align-items: flex-start; gap: 22px; }
+  .review-logo { width: 150px; height: 88px; padding: 14px 18px; }
+  .review-wrap { padding-top: 36px; }
+}
+
+@media (max-width: 640px) {
+  .review-body table, .review-body tbody { display: block; overflow: visible; }
+  .review-body thead { display: none; }
+  .review-body tr { display: block; background: var(--surface, #fff); border: 1px solid var(--border-strong); border-radius: 16px; padding: 14px 16px; margin-bottom: 12px; }
+  .review-body td { display: block; padding: 2px 0; border: 0; }
+  .review-body td:first-child { font-size: 17px; }
+  .review-body td:nth-child(2) { font-size: 12.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
 }

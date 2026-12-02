@@ -1,2 +1,4 @@
-# Cloudflare Pages redirects
-/quiz  /eligibility-check  301
+# Cloudflare Pages redirects (301). Old URLs -> new keyword slugs (site-structure.md v2).
+/quiz  /private-health-insurance-eligibility  301
+/calculator  /private-health-insurance-calculator  301
+/guide/costs-and-contributions  /private-health-insurance-cost  301

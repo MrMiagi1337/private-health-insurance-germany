@@ -8,16 +8,16 @@ interface Props {
 }
 const {
   eyebrow = 'Know your numbers',
-  title = 'The 2026 income threshold, in three numbers.',
+  title = 'The 2027 income threshold, in three numbers.',
   text = 'Employees can choose private health insurance once their income passes the annual threshold. Here is where it stands.',
   rows = [
-    { pill: 'EUR 77,400 / year', text: 'Annual income threshold 2026' },
-    { pill: 'EUR 6,450 / month', text: 'The same threshold per month' },
-    { pill: 'EUR 84,150', text: 'Expected for 2027, not final yet' },
+    { pill: 'EUR 84,150 / year', text: 'Annual income threshold 2027' },
+    { pill: 'EUR 7,012.50 / month', text: 'The same threshold per month' },
+    { pill: 'EUR 77,400', text: 'Threshold in 2026, for comparison' },
   ],
   cta = 'Check my eligibility', href = '/eligibility-check',
   image = '/images/photos/gpt-woman-desk.jpg', alt = 'Woman checking the income threshold on her laptop',
-  badgeTop = 'From 2027', badgeMain = 'EUR 84,150', badgeBottom = 'expected', /* 2027 forecast, not final law (Marco 2026-10-17); the 2026 figure stays in the rows */
+  badgeTop = 'From 2027', badgeMain = 'EUR 84,150', badgeBottom = 'final', /* 2027 figure, final (Bundesrat 20 Nov 2026) (Marco 2026-10-17); the 2026 figure stays in the rows */
 } = Astro.props;
 ---
 <div class="kfp">
