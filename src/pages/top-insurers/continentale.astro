@@ -6,15 +6,15 @@ import ReviewOthers from '../../components/ReviewOthers.astro';
 
 const insurer = {
   name: "Continentale",
-  tagline: "Dortmund-based mutual insurer with some of the most flexible tariff structures in the German private health insurance market.",
-  founded: "1874",
+  tagline: "Dortmund-based mutual insurer with three full-cover tariffs: PREMIUM, COMFORT and SELECT.",
+  founded: "1926",
   hq: "Dortmund",
   type: "Mutual insurer",
-  pros: ["Highly flexible and modular tariff design", "Mutual structure with long-term premium stability focus", "Strong network in North Rhine-Westphalia region", "Good value across all age segments", "Solid dental and rehabilitation benefits"],
-  cons: ["Limited English-language service", "Less well-known outside Germany", "Digital tools lag behind Allianz and DKV", "Some tariff options complex to compare without a broker"],
-  tariffs: [{"name": "Continentale Premium", "level": "Premium", "desc": "Single room, free hospital and specialist choice, top dental and rehabilitation"}, {"name": "Continentale Select", "level": "Mid-range", "desc": "Flexible modules, two-bed room, strong outpatient, deductible options"}, {"name": "Continentale Best", "level": "Entry", "desc": "Entry tariff with higher deductible, cost-effective for younger applicants"}],
-  bestFor: "Applicants who want to customize their policy carefully. Good for NRW-based professionals and families.",
-  verdict: "Continentale is the broker's favourite for clients who want to fine-tune their coverage. Its modular design means you pay for what you actually need rather than a pre-packaged bundle. Without a broker, comparing Continentale tariffs is genuinely difficult. With broker guidance, it can offer excellent value for the right applicant profile.",
+  pros: ["Mutual insurer since its founding in 1926", "Clear choice of three full-cover tariffs", "SELECT caps your annual cost-sharing at 300, 600 or 1,000 euros", "PREMIUM pays outpatient care even above the standard fee-schedule maximum"],
+  cons: ["No English-language service is mentioned on its German private health insurance pages", "COMFORT charges a 20 euro co-payment per service", "Some tariff options are complex to compare without a broker"],
+  tariffs: [{"name": "PREMIUM + SP1", "level": "Premium", "desc": "Single room and chief physician, 100% outpatient even above the fee-schedule maximum, annual cost-sharing capped at 500 euros"}, {"name": "COMFORT + SP2", "level": "Mid-range", "desc": "Two-bed room and chief physician, 100% outpatient up to the fee-schedule maximum, 20 euro co-payment per service"}, {"name": "SELECT + SP2", "level": "Deductible option", "desc": "Cost-sharing capped at 300, 600 or 1,000 euros a year; preventive care, vaccinations and dental cleaning are exempt"}],
+  bestFor: "Applicants who want a mutual insurer and a clear choice between three full-cover levels.",
+  verdict: "Continentale keeps its full-cover range simple: PREMIUM for top cover, COMFORT for a two-bed room with chief physician, and SELECT if you want capped annual cost-sharing. As a mutual insurer founded in 1926, it has no external shareholders. With a broker's help, you can pick the level that fits your profile.",
 };
 
 const schema = {
@@ -24,7 +24,7 @@ const schema = {
       "@type": "Article",
       "headline": "Continentale Private Health Insurance Review 2026",
       "author": { "@type": "Person", "name": "Marco Maurelli", "url": "https://private-health-insurance-germany.com/about" },
-      "dateModified": "2026-04-01"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "BreadcrumbList",
@@ -40,7 +40,7 @@ const schema = {
 
 <Layout
   title="Continentale Private Health Insurance Review 2026"
-  description="Independent review of Continentale private health insurance in Germany. Pros, cons, tariffs, English support, and who Continentale private health insurance is best for in 2026."
+  description="Continentale private health insurance review: tariffs, pros, cons and who it suits. Get free, independent broker advice for 2026."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <main id="main">
@@ -63,7 +63,7 @@ const schema = {
             <p class="review-tagline">{insurer.tagline}</p>
             <div class="meta-row">
             <span class="meta-item">By Marco Maurelli</span>
-            <span class="meta-item">Updated April 2026</span>
+            <span class="meta-item">Updated December 2026</span>
             <span class="meta-item">5 min read</span>
             </div>
           </div>
@@ -76,7 +76,7 @@ const schema = {
         <div class="review-main">
           <div class="review-body">
             <h2>Overview</h2>
-            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market. As a {insurer.type}, it brings distinct advantages in terms of how it balances policyholder interests with long-term financial sustainability.</p>
+            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market.</p>
 
             <h2>Pros</h2>
             <ul>{insurer.pros.map(pro => <li>{pro}</li>)}</ul>

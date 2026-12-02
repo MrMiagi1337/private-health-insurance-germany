@@ -7,80 +7,80 @@ const insurersUnsorted = [
     slug: 'debeka',
     logo: '/logos/debeka.svg',
     tagline: 'Best for civil servants and families',
-    highlight: 'One of the largest private health insurers. Known for long-term premium stability and Beihilfe tariffs.',
-    tags: ['Civil servants', 'Families', 'Stable premiums'],
+    highlight: 'One of the largest private health insurers, with over 2.5 million people in full cover. Known for Beihilfe tariffs for civil servants.',
+    tags: ['Civil servants', 'Families', 'Mutual'],
   },
   {
     name: 'Allianz',
     slug: 'allianz',
     logo: '/logos/allianz.svg',
-    tagline: 'Premium coverage, global network',
-    highlight: 'A widely known insurer with English-language support and digital claims processing.',
-    tags: ['English support', 'Global coverage', 'Digital-first'],
+    tagline: 'Large brand, part of a global group',
+    highlight: 'A widely known insurer and part of one of the largest financial services groups in the world.',
+    tags: ['Well-known brand', 'Global group'],
   },
   {
     name: 'DKV',
     slug: 'dkv',
     logo: '/logos/dkv.svg',
     tagline: 'Broad tariff range, part of ERGO Group',
-    highlight: 'Widest range of tariffs covering every profile. Strong reputation and a broad network.',
-    tags: ['All profiles', 'Tariff variety', 'Broad network'],
+    highlight: 'Founded in 1927 and part of ERGO. Full-cover tariffs from BestMed Basis to PremiumMed.',
+    tags: ['All profiles', 'ERGO Group'],
   },
   {
     name: 'HanseMerkur',
     slug: 'hansemerkur',
     logo: '/logos/hansemerkur.svg',
-    tagline: 'Flexible plans, great for new expats',
-    highlight: 'Known for expat-friendly onboarding, good English customer service, and competitive entry pricing.',
-    tags: ['Expats', 'English support', 'Flexible plans'],
+    tagline: 'Wide tariff range, Hamburg-based',
+    highlight: 'Full-cover tariffs from Smart Fit to Best Fit, plus travel and supplementary health insurance.',
+    tags: ['Young professionals', 'Tariff range'],
   },
   {
     name: 'Signal Iduna',
     slug: 'signal-iduna',
     logo: '/logos/signal-iduna.svg',
-    tagline: 'Competitive rates, solid coverage',
-    highlight: 'Strong mid-market option with transparent pricing, broad network coverage, and reliable customer service.',
-    tags: ['Competitive pricing', 'Broad network'],
+    tagline: 'Mutual insurer, three clear tariff levels',
+    highlight: 'Mutual insurer with the privat-SI line: START-SI, KOMFORT-SI and EXKLUSIV-SI.',
+    tags: ['Mutual', 'Simple tariffs'],
   },
   {
     name: 'AXA',
     slug: 'axa',
     logo: '/logos/axa.svg',
-    tagline: 'International-friendly, digital-first',
-    highlight: 'A fit for frequent travelers and professionals with international ties. Digital-first service.',
-    tags: ['International', 'Digital tools', 'Travel cover'],
+    tagline: 'Global brand, three clear tariff levels',
+    highlight: 'A fit for professionals with international ties who want a global brand and three clear tariff levels.',
+    tags: ['International', 'Simple tariff levels'],
   },
   {
     name: 'Barmenia',
     slug: 'barmenia',
     logo: '/logos/barmenia.svg',
-    tagline: 'Balanced coverage and cost',
-    highlight: 'Good mid-range tariffs with a long track record. Reasonable premiums for employees under 35.',
-    tags: ['Mid-range', 'Under 35', 'Stable history'],
+    tagline: 'Long-established, einsA tariff line',
+    highlight: 'Long-established insurer, part of BarmeniaGothaer since 2024. Current full-cover line: einsA.',
+    tags: ['Established', 'BarmeniaGothaer'],
   },
   {
     name: 'Hallesche',
     slug: 'hallesche',
     logo: '/logos/hallesche.svg',
-    tagline: 'Known for dental cover and stable premiums',
-    highlight: 'Well regarded for dental cover and a long record of stable premiums. Popular with brokers who think long-term.',
-    tags: ['Dental cover', 'Stable premiums'],
+    tagline: 'Mutual insurer, NK.select tariff family',
+    highlight: 'Stuttgart-based mutual insurer. NK.select S, L and XL with a flexible switch option.',
+    tags: ['Mutual', 'Flexible tariffs'],
   },
   {
     name: 'Gothaer',
     slug: 'gothaer',
     logo: '/logos/gothaer.svg',
     tagline: 'Reliable, long-established insurer',
-    highlight: 'Founded in 1820. Solid financials, good tariff flexibility, and strong regional service network.',
-    tags: ['Established', 'Flexible tariffs'],
+    highlight: 'Founded in 1820, part of BarmeniaGothaer since 2024. Includes MediHealth Prime for international professionals.',
+    tags: ['Established', 'Expat tariff'],
   },
   {
     name: 'Continentale',
     slug: 'continentale',
     logo: '/logos/continentale.svg',
-    tagline: 'Strong for civil servants and employees',
-    highlight: 'Competitive Beihilfe-supplement tariffs and good value plans for public sector employees.',
-    tags: ['Civil servants', 'Beihilfe', 'Good value'],
+    tagline: 'Mutual insurer with three clear tariffs',
+    highlight: 'Dortmund-based mutual insurer founded in 1926. Full-cover tariffs PREMIUM, COMFORT and SELECT.',
+    tags: ['Mutual', 'Employees', 'Deductible options'],
   },
 ];
 
@@ -102,7 +102,7 @@ const schema = {
 
 <Layout
   title="Best Private Health Insurance Germany 2026: 10 Insurers"
-  description="Independent comparison of the 10 best private health insurance companies in Germany for expats: coverage, costs, English support, and who each suits."
+  description="Independent comparison of the 10 best private health insurance companies in Germany for expats: coverage, costs, and who each suits."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
 
@@ -121,7 +121,7 @@ const schema = {
         </nav>
           <span class="page-kicker">Independent Review · 2026</span>
           <h1>Private Health Insurers in Germany: 10 Reviewed</h1>
-          <p class="page-lead">Ten insurers that expats ask about most, listed alphabetically. Each review covers tariffs, English support and who the insurer suits. Written by licensed brokers.</p>
+          <p class="page-lead">Ten insurers that expats ask about most, listed alphabetically. Each review covers tariffs and who the insurer suits. Written by licensed brokers.</p>
           <div class="meta-row">
             <span class="meta-item">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
@@ -129,7 +129,7 @@ const schema = {
             </span>
             <span class="meta-item">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-              Updated April 2026
+              Updated December 2026
             </span>
             <span class="meta-item">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>

@@ -6,30 +6,24 @@ import ReviewOthers from '../../components/ReviewOthers.astro';
 
 const insurer = {
   name: 'Allianz',
-  tagline: "One of Germany's best-known insurers. Premium coverage, English-language support, and a strong digital experience.",
+  tagline: "One of Germany's best-known insurers, part of one of the largest financial services groups in the world.",
   founded: '1890',
   hq: 'Munich',
   type: 'Stock insurer',
   pros: [
-    'English-language support available for international clients',
     'Premium tariffs with genuinely comprehensive coverage',
-    'Strong digital app and online claims processing',
-    'Global cover: important for expats who travel or return home',
     'High name recognition: easy to deal with abroad',
   ],
   cons: [
-    'Among the most expensive private health insurance providers',
-    'Historically above-average premium increases',
-    'Not the best value for budget-conscious applicants',
     'Some tariffs have complex conditions worth reading carefully',
+    'Benefits differ between the Plus and Best variants, so compare them carefully',
   ],
   tariffs: [
-    { name: 'BestMed', level: 'Premium', desc: 'Comprehensive private hospital, 100% outpatient, extensive dental, no deductible' },
-    { name: 'MediSelect', level: 'Mid-range', desc: 'Solid all-round coverage with optional deductible to lower premium' },
-    { name: 'AktiMed', level: 'Entry', desc: 'Entry-level tariff with higher co-pays, good for younger applicants' },
+    { name: 'MeinGesundheitsschutz Plus', level: 'Full cover', desc: 'Part of the full-cover tariff line Allianz launched in May 2024' },
+    { name: 'MeinGesundheitsschutz Best', level: 'Full cover', desc: 'Second variant of the same line. Benefits differ by variant, so we compare both for your profile' },
   ],
-  bestFor: 'Expats who want English-language support, frequent travellers, high earners who prioritize comprehensive coverage over cost.',
-  verdict: "Allianz is the natural choice for expats who want to deal with their insurer in English and expect a smooth, modern experience. Its coverage is hard to fault, but this quality comes at a price. Allianz premiums are typically 15-25% above the market average and have historically risen faster than competitors like Debeka or Hallesche. If budget is secondary to coverage and service, Allianz deserves serious consideration.",
+  bestFor: 'High earners who prioritize comprehensive coverage and a well-known brand over the lowest premium.',
+  verdict: "Allianz is a natural candidate for expats who want a large, well-known insurer. Its full-cover line, MeinGesundheitsschutz, comes in two variants, Plus and Best. If coverage matters more to you than finding the lowest premium, Allianz deserves serious consideration.",
 };
 
 const schema = {
@@ -39,7 +33,7 @@ const schema = {
       "@type": "Article",
       "headline": "Allianz Private Health Insurance Review 2026",
       "author": { "@type": "Person", "name": "Marco Maurelli", "url": "https://private-health-insurance-germany.com/about" },
-      "dateModified": "2026-04-01"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "BreadcrumbList",
@@ -55,7 +49,7 @@ const schema = {
 
 <Layout
   title="Allianz Private Health Insurance Review 2026"
-  description="Independent review of Allianz private health insurance in Germany. Pros, cons, tariffs, English support, and who Allianz private health insurance is best for in 2026."
+  description="Allianz private health insurance review: tariffs, pros, cons and who it suits. Get free, independent broker advice for 2026."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <main id="main">
@@ -78,7 +72,7 @@ const schema = {
             <p class="review-tagline">{insurer.tagline}</p>
             <div class="meta-row">
               <span class="meta-item">By Marco Maurelli</span>
-              <span class="meta-item">Updated April 2026</span>
+              <span class="meta-item">Updated December 2026</span>
               <span class="meta-item">5 min read</span>
             </div>
       </div>
@@ -91,8 +85,7 @@ const schema = {
         <div class="review-main">
           <div class="review-body">
             <h2>Overview</h2>
-            <p>Founded in {insurer.founded} in {insurer.hq}, Allianz is a widely recognised insurance brand and one of the largest financial services groups in the world. Its private health insurance division serves hundreds of thousands of privately insured individuals in Germany, with a particular focus on high-income professionals and expats.</p>
-            <p>Allianz's size means its English-speaking support teams, digital infrastructure, and international reimbursement capabilities are unmatched among German private health insurance providers. If you need to file a claim from abroad or deal with a multilingual insurer, Allianz is the market leader.</p>
+            <p>Founded in Berlin in {insurer.founded} and headquartered in {insurer.hq} since 1949, Allianz is a widely recognised insurance brand and one of the largest financial services groups in the world. Its German private health insurer is Allianz Private Krankenversicherungs-AG.</p>
 
             <h2>Pros</h2>
             <ul>{insurer.pros.map(pro => <li>{pro}</li>)}</ul>

@@ -6,15 +6,15 @@ import ReviewOthers from '../../components/ReviewOthers.astro';
 
 const insurer = {
   name: "Hallesche",
-  tagline: "Specialist private health insurer with a clear focus on dental coverage and historically low premium increases.",
-  founded: "1933",
+  tagline: "Stuttgart-based mutual insurer with the NK.select tariff family: S, L and XL.",
+  founded: "1934",
   hq: "Stuttgart",
   type: "Mutual insurer",
-  pros: ["Strong dental coverage in many tariffs", "Historically very low premium increases", "Mutual structure with no shareholder pressure", "Good outpatient mental health coverage"],
-  cons: ["Limited English customer service", "Smaller brand, less known outside Germany", "Digital tools lag behind Allianz and DKV", "Some tariffs are region-centric in hospital networks"],
-  tariffs: [{"name": "NK Plus", "level": "Premium", "desc": "Full single room, Chefarzt, 100% dental, comprehensive mental health coverage"}, {"name": "NK Select", "level": "Mid-range", "desc": "Two-bed room, 80% dental, strong outpatient, deductible options"}, {"name": "NK Start", "level": "Entry", "desc": "Higher deductible entry tariff, good dental even at entry level"}],
-  bestFor: "Anyone who values strong dental coverage, long-term cost stability, and is comfortable managing in German.",
-  verdict: "Hallesche is worth a look if dental cover matters to you. Its tariffs put a clear focus on dental, and it has a record of restrained premium increases, which brokers who think long-term value. If dental costs are a concern and you plan to stay in Germany for many years, Hallesche deserves a spot on your shortlist.",
+  pros: ["Mutual structure with no shareholder pressure", "Clear tariff family: NK.select S, L and XL", "Every NK.select tariff available with a 600, 1,200 or 3,000 euro deductible", "NK.select FLEX option lets you switch level and deductible within the family"],
+  cons: ["Lower deductibles mean higher premiums, so the right setup needs careful comparison"],
+  tariffs: [{"name": "NK.select XL", "level": "Premium", "desc": "Hallesche's top cover, with maximum choice and first-class benefits"}, {"name": "NK.select L", "level": "Mid-range", "desc": "Comfortable cover at a consistently high level"}, {"name": "NK.select S", "level": "Entry", "desc": "A solid foundation for your health cover"}],
+  bestFor: "Applicants who want a mutual insurer and a clear tariff family with room to change level later.",
+  verdict: "Hallesche keeps its main full-cover offer in one family: NK.select S, L and XL. Each comes with a choice of deductible, and the FLEX option lets you change level or deductible within the family later. As a mutual insurer founded in 1934, it has no external shareholders. If you plan to stay in Germany for many years, Hallesche deserves a spot on your shortlist.",
 };
 
 const schema = {
@@ -24,7 +24,7 @@ const schema = {
       "@type": "Article",
       "headline": "Hallesche Private Health Insurance Review 2026",
       "author": { "@type": "Person", "name": "Marco Maurelli", "url": "https://private-health-insurance-germany.com/about" },
-      "dateModified": "2026-04-01"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "BreadcrumbList",
@@ -40,7 +40,7 @@ const schema = {
 
 <Layout
   title="Hallesche Private Health Insurance Review 2026"
-  description="Independent review of Hallesche private health insurance in Germany. Pros, cons, tariffs, English support, and who Hallesche private health insurance is best for in 2026."
+  description="Hallesche private health insurance review: tariffs, pros, cons and who it suits. Get free, independent broker advice for 2026."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <main id="main">
@@ -63,7 +63,7 @@ const schema = {
             <p class="review-tagline">{insurer.tagline}</p>
             <div class="meta-row">
             <span class="meta-item">By Marco Maurelli</span>
-            <span class="meta-item">Updated April 2026</span>
+            <span class="meta-item">Updated December 2026</span>
             <span class="meta-item">5 min read</span>
             </div>
           </div>
@@ -76,7 +76,7 @@ const schema = {
         <div class="review-main">
           <div class="review-body">
             <h2>Overview</h2>
-            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market. As a {insurer.type}, it brings distinct advantages in terms of how it balances policyholder interests with long-term financial sustainability.</p>
+            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market.</p>
 
             <h2>Pros</h2>
             <ul>{insurer.pros.map(pro => <li>{pro}</li>)}</ul>

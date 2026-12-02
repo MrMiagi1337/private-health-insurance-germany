@@ -6,15 +6,15 @@ import ReviewOthers from '../../components/ReviewOthers.astro';
 
 const insurer = {
   name: "AXA",
-  tagline: "Global insurance brand with strong English support and flexible modular tariffs popular with international professionals.",
-  founded: "1838",
+  tagline: "Global insurance group whose German health insurer, AXA Krankenversicherung AG, is based in Cologne.",
+  founded: "1839",
   hq: "Paris (Germany: Cologne)",
   type: "Stock insurer",
-  pros: ["Strong English-language support for expats", "Modular tariff design, customize your coverage", "Global brand, easy to deal with from abroad", "Good mental health and psychotherapy coverage", "Fast digital claims processing"],
-  cons: ["Stock insurer, premium increases can be driven by profitability", "More expensive than mid-tier German mutual insurers", "Modular structure can get complex to compare", "Not always available through all independent brokers"],
-  tariffs: [{"name": "Premium365", "level": "Premium", "desc": "Single room, unlimited specialist access, premium dental, global cover"}, {"name": "MedFlex", "level": "Mid-range", "desc": "Flexible module-based coverage, good outpatient, optional dental add-on"}, {"name": "StartMed", "level": "Entry", "desc": "Deductible-based entry tariff suitable for younger professionals"}],
-  bestFor: "International professionals, frequent travellers, expats who want English-speaking customer service and modular flexibility.",
-  verdict: "AXA occupies a similar niche to Allianz among expat-friendly private health insurance providers. Its English support is strong, its global reach is genuine, and its modular design lets you build a policy that fits your lifestyle. AXA premiums sit in the upper range, and as a stock insurer, profitability can influence pricing. Worth considering if you want Allianz-level service at a slightly lower price.",
+  pros: ["Part of a global insurance group headquartered in Paris", "Clear three-level tariff structure: S, M and L", "Internationally known brand"],
+  cons: ["Benefits differ a lot between S, M and L, so compare levels carefully", "No English-language service is mentioned on AXA's German private health insurance pages"],
+  tariffs: [{"name": "L (Premiumschutz)", "level": "Premium", "desc": "AXA's top level, 'premium protection'"}, {"name": "M (Gut versichert)", "level": "Mid-range", "desc": "Middle level, 'well insured'"}, {"name": "S (Grundschutz)", "level": "Entry", "desc": "Entry level, 'basic protection'"}],
+  bestFor: "International professionals who want a globally known insurer with a simple three-level tariff choice.",
+  verdict: "AXA is a familiar name for many expats, and its German health insurer, based in Cologne, keeps the choice simple with three levels: S, M and L. The right level depends on how much cover you want. Worth considering if you prefer a global brand and a clear tariff structure.",
 };
 
 const schema = {
@@ -24,7 +24,7 @@ const schema = {
       "@type": "Article",
       "headline": "AXA Private Health Insurance Review 2026",
       "author": { "@type": "Person", "name": "Marco Maurelli", "url": "https://private-health-insurance-germany.com/about" },
-      "dateModified": "2026-04-01"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "BreadcrumbList",
@@ -40,7 +40,7 @@ const schema = {
 
 <Layout
   title="AXA Private Health Insurance Review 2026"
-  description="Independent review of AXA private health insurance in Germany. Pros, cons, tariffs, English support, and who AXA private health insurance is best for in 2026."
+  description="AXA private health insurance review: tariffs, pros, cons and who it suits. Get free, independent broker advice for 2026."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <main id="main">
@@ -63,7 +63,7 @@ const schema = {
             <p class="review-tagline">{insurer.tagline}</p>
             <div class="meta-row">
             <span class="meta-item">By Marco Maurelli</span>
-            <span class="meta-item">Updated April 2026</span>
+            <span class="meta-item">Updated December 2026</span>
             <span class="meta-item">5 min read</span>
             </div>
           </div>
@@ -76,7 +76,7 @@ const schema = {
         <div class="review-main">
           <div class="review-body">
             <h2>Overview</h2>
-            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market. As a {insurer.type}, it brings distinct advantages in terms of how it balances policyholder interests with long-term financial sustainability.</p>
+            <p>AXA's German business traces back to Colonia, founded in Cologne in 1839. The AXA group is headquartered in Paris, and its German private health insurer, AXA Krankenversicherung AG, is based in Cologne.</p>
 
             <h2>Pros</h2>
             <ul>{insurer.pros.map(pro => <li>{pro}</li>)}</ul>

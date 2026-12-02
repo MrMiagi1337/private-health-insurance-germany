@@ -11,24 +11,18 @@ const insurer = {
   type: 'Mutual insurer',
   pros: [
     'One of the largest private health insurers, with a long track record',
-    'Among the lowest premium increases historically',
-    'Excellent Beihilfe-supplement tariffs for civil servants',
-    'Strong dental and hospital coverage',
-    'Very competitive family pricing',
+    'Beihilfe tariffs for civil servants that adjust when your Beihilfe rate changes',
+    'Over 5 million insured, over 2.5 million of them with full private cover',
   ],
   cons: [
-    'Limited English-language customer support',
-    'More conservative coverage options than some competitors',
-    'Digital tools less advanced than newer insurers',
-    'Some tariffs are only available through direct agents, not all brokers',
+    'Many tariffs are built around Beihilfe, so the offer for employees is less of a focus',
   ],
   tariffs: [
-    { name: 'TOP', level: 'Premium', desc: 'Full private hospital room, 100% outpatient, comprehensive dental' },
-    { name: 'KombiMed', level: 'Mid-range', desc: 'Good all-round coverage at competitive price point' },
-    { name: 'Sicherheitslinie', level: 'Entry', desc: 'Lower premium, higher deductible, basic-plus coverage' },
+    { name: 'Beihilfe tariffs', level: 'Civil servants', desc: 'Cover for the share Beihilfe does not pay; adjusts when your Beihilfe rate changes' },
+    { name: 'Full cover', level: 'Employees and self-employed', desc: 'Full private cover for employees and self-employed people. Ask us which current Debeka tariff fits your profile' },
   ],
-  bestFor: 'Civil servants (Beamte), employees prioritizing financial stability and low premium increases, families.',
-  verdict: 'Debeka is the benchmark against which other private health insurers are often measured. Its financial strength, history of stable premiums, and breadth of tariffs make it the default recommendation for many brokers. The main limitation for expats is the limited English support. If you can manage German-language correspondence, Debeka is difficult to beat on long-term value.',
+  bestFor: 'Civil servants (Beamte) and their families, plus employees who want a large mutual insurer.',
+  verdict: 'Debeka is one of the largest private health insurers in Germany, with over 2.5 million people in full private cover. As a mutual insurer founded in 1905, it works for its members rather than shareholders. It is especially strong with civil servants, whose Beihilfe tariffs adjust when their Beihilfe rate changes. If you are a civil servant, Debeka belongs on your shortlist.',
 };
 
 const schema = {
@@ -38,7 +32,7 @@ const schema = {
       "@type": "Article",
       "headline": "Debeka Private Health Insurance Review 2026",
       "author": { "@type": "Person", "name": "Marco Maurelli", "url": "https://private-health-insurance-germany.com/about" },
-      "dateModified": "2026-04-01"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "BreadcrumbList",
@@ -54,7 +48,7 @@ const schema = {
 
 <Layout
   title="Debeka Private Health Insurance Review 2026"
-  description="Independent review of Debeka private health insurance in Germany. Pros, cons, tariffs, pricing, English support, and who Debeka private health insurance is best for in 2026."
+  description="Debeka private health insurance review: tariffs, pros, cons and who it suits. Get free, independent broker advice for 2026."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <main id="main">
@@ -77,7 +71,7 @@ const schema = {
             <p class="review-tagline">{insurer.tagline}</p>
             <div class="meta-row">
             <span class="meta-item">By Marco Maurelli</span>
-            <span class="meta-item">Updated April 2026</span>
+            <span class="meta-item">Updated December 2026</span>
             <span class="meta-item">5 min read</span>
             </div>
           </div>
@@ -90,7 +84,7 @@ const schema = {
         <div class="review-main">
           <div class="review-body">
             <h2>Overview</h2>
-            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is one of Germany's largest private health insurers. As a {insurer.type}, it operates for the benefit of its members rather than external shareholders, which is often cited as a reason for its historically restrained premium increases.</p>
+            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is one of Germany's largest private health insurers. As a {insurer.type}, it operates for the benefit of its members rather than external shareholders.</p>
             <p>Debeka has a particularly strong presence among civil servants, government employees, and military personnel, though its products are available to all eligible applicants.</p>
 
             <h2>Pros</h2>

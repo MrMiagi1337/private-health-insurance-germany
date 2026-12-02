@@ -6,15 +6,15 @@ import ReviewOthers from '../../components/ReviewOthers.astro';
 
 const insurer = {
   name: "HanseMerkur",
-  tagline: "Hamburg-based mutual insurer with competitive pricing and a loyal customer base among young professionals.",
+  tagline: "Hamburg-based insurer with a full-cover range from Smart Fit to Best Fit.",
   founded: "1875",
   hq: "Hamburg",
-  type: "Mutual insurer",
-  pros: ["Consistently among the most competitive premium pricing", "Mutual structure aligned with policyholder interests", "Good digital infrastructure and fast claims processing", "Strong in travel insurance and supplementary health products", "Stable premium history compared to stock insurers"],
-  cons: ["Limited English-language support", "Less well-known internationally than Allianz or DKV", "Some tariffs have stricter underwriting criteria", "Smaller hospital network in some regions"],
-  tariffs: [{"name": "HM Premium", "level": "Premium", "desc": "Single room, Chefarzt treatment, 100% outpatient, top dental"}, {"name": "HM Komfort", "level": "Mid-range", "desc": "Two-bed room, deductible options, comprehensive outpatient"}, {"name": "HM Smart", "level": "Entry", "desc": "Budget-friendly with deductible, ideal for younger applicants"}],
-  bestFor: "Young professionals and recent graduates, cost-conscious applicants who still want solid coverage, freelancers with tight budgets.",
-  verdict: "HanseMerkur is a standout on price. For applicants entering private health insurance young, it offers premium quality at a genuinely competitive rate. The mutual structure means no shareholder pressure to cut corners on service. The main limitation for expats is the limited English support. For those comfortable managing German-language correspondence, HanseMerkur is one of the best-value private health insurance providers in the market.",
+  type: "Stock company (HanseMerkur mutual group)",
+  pros: ["Advanced Fit and Best Fit have no annual deductible and a guaranteed premium refund", "Best Fit reimburses above the standard fee-schedule maximum rates", "Also offers travel and supplementary health insurance"],
+  cons: ["Smart Fit comes with a 500 or 1,000 euro deductible", "Several Fit variants, so compare benefits carefully"],
+  tariffs: [{"name": "Best Fit", "level": "Premium", "desc": "No annual deductible, reimburses above fee-schedule maximum rates, guaranteed premium refund"}, {"name": "Advanced Fit", "level": "Mid-range", "desc": "No annual deductible, guaranteed premium refund"}, {"name": "Smart Fit", "level": "Entry", "desc": "Lower-cost entry tariff with a 500 or 1,000 euro deductible and performance-based premium refund"}],
+  bestFor: "Young employees and recent graduates, cost-conscious applicants looking at Smart Fit, and anyone who wants a guaranteed premium refund.",
+  verdict: "HanseMerkur covers the full range for employees, from the lower-cost Smart Fit to Best Fit, which reimburses above the standard fee-schedule maximum rates. Advanced Fit and Best Fit come without an annual deductible and with a guaranteed premium refund. For applicants entering private health insurance young, HanseMerkur is worth comparing.",
 };
 
 const schema = {
@@ -24,7 +24,7 @@ const schema = {
       "@type": "Article",
       "headline": "HanseMerkur Private Health Insurance Review 2026",
       "author": { "@type": "Person", "name": "Marco Maurelli", "url": "https://private-health-insurance-germany.com/about" },
-      "dateModified": "2026-04-01"
+      "dateModified": "2026-12-02"
     },
     {
       "@type": "BreadcrumbList",
@@ -40,7 +40,7 @@ const schema = {
 
 <Layout
   title="HanseMerkur Private Health Insurance Review 2026"
-  description="Independent review of HanseMerkur private health insurance in Germany. Pros, cons, tariffs, English support, and who HanseMerkur private health insurance is best for in 2026."
+  description="HanseMerkur private health insurance review: tariffs, pros, cons and who it suits. Get free, independent broker advice for 2026."
 >
   <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
   <main id="main">
@@ -63,7 +63,7 @@ const schema = {
             <p class="review-tagline">{insurer.tagline}</p>
             <div class="meta-row">
             <span class="meta-item">By Marco Maurelli</span>
-            <span class="meta-item">Updated April 2026</span>
+            <span class="meta-item">Updated December 2026</span>
             <span class="meta-item">5 min read</span>
             </div>
           </div>
@@ -76,7 +76,7 @@ const schema = {
         <div class="review-main">
           <div class="review-body">
             <h2>Overview</h2>
-            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market. As a {insurer.type}, it brings distinct advantages in terms of how it balances policyholder interests with long-term financial sustainability.</p>
+            <p>Founded in {insurer.founded} and headquartered in {insurer.hq}, {insurer.name} is a well-established name in the German private health insurance market.</p>
 
             <h2>Pros</h2>
             <ul>{insurer.pros.map(pro => <li>{pro}</li>)}</ul>
