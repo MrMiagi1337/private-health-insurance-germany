@@ -1,6 +1,7 @@
 ---
 import LayoutV4 from '../layouts/LayoutV4.astro';
 import PageHero from '../components/v4/PageHero.astro';
+import LeadFlow from '../components/v4/LeadFlow.astro';
 import Article from '../components/v4/Article.astro';
 import Faq from '../components/v4/Faq.astro';
 import CtaBento from '../components/v4/CtaBento.astro';
@@ -34,6 +35,7 @@ const faq = [
   description="Private health insurance for employees in Germany: who can switch, how the employer pays half, when to switch and what changes at 55. Free advice in English."
 >
   <PageHero
+    prefillStatus="employee"
     crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'For employees', href: '/private-health-insurance-employees-germany' }]}
     tag="Updated for 2027"
     lede="<strong>Private health insurance for employees</strong> in Germany is open to you if you earn above <strong>€84,150 gross a year</strong> in 2027. Your employer pays half of the premium, up to €557.81 a month. Here is how it works and when to switch."
@@ -110,6 +112,8 @@ const faq = [
       <p><strong>Not sure if private health insurance fits you?</strong> We look at your salary, plans and family situation and tell you honestly if private or public is better. The consultation is <a href="/free-consultation">free</a> and in English.</p>
     </div>
   </Article>
+
+  <section class="sec warm"><div class="wrap" style="max-width:760px"><h2 style="margin-bottom:20px">Get your free consultation</h2><LeadFlow source="phig-employees" status="employee" /></div></section>
 
   <Faq items={faq} />
   <CtaBento />

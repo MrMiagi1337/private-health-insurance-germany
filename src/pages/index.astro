@@ -49,22 +49,23 @@ import CostCalculator from '../components/v4/CostCalculator.astro';
             <div class="opts">
               <button type="button" class="opt" data-a="emp">Employee</button>
               <button type="button" class="opt" data-a="self">Self-employed or freelancer</button>
+              <button type="button" class="opt" data-a="civ">Civil servant</button>
               <button type="button" class="opt" data-a="stu">Student</button>
             </div>
           </div>
           <div class="estep" data-s="2" hidden>
-            <h3 tabindex="-1">Is your gross yearly income above &euro;84,150?</h3>
-            <p class="q-sub">That is the 2027 threshold for employees.</p>
+            <h3 tabindex="-1">What is your gross salary per year?</h3>
+            <p class="q-sub">&euro;84,150 is the 2027 threshold for employees.</p>
             <div class="opts">
-              <button type="button" class="opt" data-a="yes">Yes</button>
-              <button type="button" class="opt" data-a="no">No</button>
-              <button type="button" class="opt" data-a="unsure">Not sure</button>
+              <button type="button" class="opt" data-a="above">Above &euro;84,150</button>
+              <button type="button" class="opt" data-a="mid">&euro;70,000 to &euro;84,150</button>
+              <button type="button" class="opt" data-a="below">Below &euro;70,000</button>
             </div>
           </div>
           <div class="estep" data-s="r" hidden aria-live="polite">
             <h3 id="res-h" tabindex="-1"></h3>
             <p class="res-text" id="res-p"></p>
-            <div class="res-actions"><a class="btn" href="/free-consultation">Get a free consultation <span aria-hidden="true">&rarr;</span></a><a class="l" href="#costs-calculator">See what it would cost</a></div>
+            <div class="res-actions"><a class="btn" id="res-cta" href="/free-consultation">Get a free consultation <span aria-hidden="true">&rarr;</span></a><a class="l" id="res-alt" href="#costs-calculator">See what it would cost</a></div>
           </div>
         </div>
       </div>
@@ -319,25 +320,40 @@ import CostCalculator from '../components/v4/CostCalculator.astro';
     var root=$('elig'),steps={},back=$('elig-back'),again=$('elig-again'),stepL=$('elig-step');
     root.querySelectorAll('.estep').forEach(function(e){steps[e.dataset.s]=e});
     var R={
-      'emp-yes':['Private health insurance is open to you.','Above \u20ac84,150 a year (2027 threshold) you can leave public insurance. Your employer pays up to half of the premium.'],
-      'emp-no':['Not yet: you stay in public insurance for now.','Private health insurance opens for employees above \u20ac84,150 a year (2027). A broker can tell you if a raise or a job change would change that.'],
-      'emp-unsure':["Let's check it together.",'The 2027 threshold is \u20ac84,150 gross a year, bonuses can count. A broker can check your contract with you.'],
+      'emp-above':['Private health insurance is open to you.','Above \u20ac84,150 a year (2027 threshold) you can leave public insurance. Your employer pays up to half of the premium.'],
+      'emp-mid':['You are close. Let us check your contract.','The 2027 threshold is \u20ac84,150 gross a year. Between \u20ac70,000 and \u20ac84,150, bonuses or a raise can make the difference. A broker can check your case with you.'],
+      'emp-below':['Not open to you yet: you stay in public insurance for now.','Employees need a salary above \u20ac84,150 in 2027 to choose private health insurance. Below that, public health insurance is the right choice for now.'],
       'self':['Private health insurance is open to you, from day one.','Self-employed people and freelancers can choose private health insurance at any income. The question is whether it fits your plans.'],
+      'civ':['Private health insurance is open to you.','Civil servants can choose private health insurance at any income, and the state pays part of your medical costs. A broker can show you what that means for you.'],
       'stu':['You can choose, once.','At the start of your studies you can opt out of public student insurance. That decision holds for your whole studies, so it is worth checking first.']
     };
+    var st='',inc='';
+    var PARAM={emp:'employee',self:'self-employed',civ:'civil-servant',stu:'student'};
     function show(k,focus){
       Object.keys(steps).forEach(function(x){steps[x].hidden=(x!==k)});
       back.hidden=(k==='1');again.hidden=(k!=='r');
-      stepL.innerHTML=k==='r'?'Your result':'Question '+k+' of 2';
+      stepL.innerHTML=k==='r'?'Your result':'Question '+k+' of '+(st==='emp'?2:1);
       if(focus){var h=steps[k].querySelector('h2,h3');if(h)h.focus({preventScroll:true})}
     }
-    function result(key){var r=R[key];$('res-h').textContent=r[0];$('res-p').textContent=r[1];show('r',true)}
+    function result(key){
+      var r=R[key],cta=$('res-cta'),alt=$('res-alt');
+      $('res-h').textContent=r[0];$('res-p').textContent=r[1];
+      if(key==='emp-below'){
+        cta.href='/private-health-insurance-salary-threshold';cta.innerHTML='See the salary threshold <span aria-hidden="true">&rarr;</span>';
+        alt.href='/private-health-insurance-calculator';alt.textContent='Try the cost calculator';
+      }else{
+        cta.href='/free-consultation?status='+PARAM[st]+(inc?'&income='+inc:'');cta.innerHTML='Get a free consultation <span aria-hidden="true">&rarr;</span>';
+        alt.href='#costs-calculator';alt.textContent='See what it would cost';
+      }
+      show('r',true)
+    }
     root.querySelectorAll('.opt').forEach(function(b){
       b.addEventListener('click',function(){
         var a=b.dataset.a;
-        if(a==='emp')show('2',true);
-        else if(a==='self'||a==='stu')result(a);
-        else result('emp-'+a);
+        if(b.closest('.estep').dataset.s==='1'){
+          st=a;inc='';
+          if(a==='emp')show('2',true);else result(a);
+        }else{inc=a;result('emp-'+a)}
       });
     });
     back.addEventListener('click',function(){show('1',true)});

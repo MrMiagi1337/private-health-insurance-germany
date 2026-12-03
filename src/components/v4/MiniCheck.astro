@@ -1,0 +1,39 @@
+---
+// Compact inline check: question 1 of the funnel. Links to /free-consultation?status=... or, if a LeadFlow (#leadflow) is on the same page, jumps into it.
+interface Props { source?: string; title?: string; }
+const { source = 'phig-minicheck', title = 'Can you go private? Check in 20 seconds.' } = Astro.props;
+const opts = [
+  ['employee', 'Employee'], ['self-employed', 'Self-employed or freelancer'], ['civil-servant', 'Civil servant'], ['student', 'Student'], ['other', 'Other'],
+];
+---
+<aside class="mc" data-minicheck data-source={source} aria-label="Quick eligibility check">
+  <h3>{title}</h3>
+  <p class="mc-s">What is your situation? Free and without obligation.</p>
+  <div class="mc-opts">
+    {opts.map(([v, l]) => <a class="mc-opt" href={`/free-consultation?status=${v}&src=${source}`} data-v={v}>{l}</a>)}
+  </div>
+</aside>
+<style>
+  .mc{background:var(--teal-t);border-radius:18px;padding:24px 22px;margin:32px 0}
+  .mc h3{font-size:22px}
+  .mc-s{color:var(--muted);margin-top:6px;font-size:16px}
+  .mc-opts{display:grid;gap:10px;margin-top:16px}
+  .mc-opt{display:flex;align-items:center;min-height:54px;padding:12px 18px;background:#fff;border:2px solid transparent;border-radius:12px;font-weight:700;text-decoration:none;color:var(--ink)}
+  .mc-opt:hover,.mc-opt:focus-visible{border-color:var(--teal);outline:none}
+  @media(min-width:720px){.mc-opts{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}}
+</style>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-minicheck]').forEach((mc) => {
+    mc.querySelectorAll<HTMLAnchorElement>('.mc-opt').forEach((a) => a.addEventListener('click', (e) => {
+      const w = window as any; w.dataLayer = w.dataLayer || [];
+      w.dataLayer.push({ event: 'minicheck_click', status: a.dataset.v, source: mc.dataset.source });
+      const lf = document.getElementById('leadflow');
+      if (lf) {
+        e.preventDefault();
+        const u = new URL(location.href); u.searchParams.set('status', a.dataset.v!); history.replaceState(null, '', u);
+        lf.querySelector<HTMLButtonElement>(`.lf-step[data-s="status"] .lf-opt[data-v="${a.dataset.v}"]`)?.click();
+        lf.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }));
+  });
+</script>

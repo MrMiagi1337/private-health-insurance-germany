@@ -1,6 +1,7 @@
 ---
 import LayoutV4 from '../layouts/LayoutV4.astro';
 import PageHero from '../components/v4/PageHero.astro';
+import LeadFlow from '../components/v4/LeadFlow.astro';
 import Article from '../components/v4/Article.astro';
 import Faq from '../components/v4/Faq.astro';
 import CtaBento from '../components/v4/CtaBento.astro';
@@ -34,6 +35,7 @@ const faq = [
   description="Health insurance for students in Germany: public student cover, private options, the 3-month exemption and over-30 rules. Free advice in English."
 >
   <PageHero
+    prefillStatus="student"
     crumbs={[{ name: 'Health insurance for students', href: '/health-insurance-students-germany' }]}
     tag="Students in Germany"
     lede="<strong>Health insurance for students in Germany</strong> is compulsory. Most students use public student insurance, and some choose private health insurance. You have just three months after enrolment to decide, so here is what to know first."
@@ -104,6 +106,8 @@ const faq = [
     <p>Language course students and applicants waiting for a place are not enrolled students, so they cannot use public student insurance. In many cases they need private health insurance or another policy that the visa office accepts. <!-- FACTCHECK: preparatory courses (Studienkolleg) treated like enrolled students by public funds, language-course-only students not; confirm current rules --> Students at a preparatory college (<em>Studienkolleg</em>) are often treated like enrolled students, but check this with your fund.</p>
     <p>Once you are enrolled, you can usually move to student insurance, or use the exemption within the three-month window. <a href="/free-consultation">Get a free consultation</a> and we explain which route fits your course and visa.</p>
   </Article>
+
+  <section class="sec warm"><div class="wrap" style="max-width:760px"><h2 style="margin-bottom:20px">Get your free consultation</h2><LeadFlow source="phig-students" status="student" /></div></section>
 
   <Faq items={faq} />
   <CtaBento />

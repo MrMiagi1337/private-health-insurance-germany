@@ -2,13 +2,14 @@
 // Subpage hero: breadcrumbs (with BreadcrumbList schema), H1 (slot), lede, CTAs, optional photo.
 interface Crumb { name: string; href: string }
 interface Props {
-  crumbs: Crumb[]; tag?: string; lede?: string; img?: string; imgAlt?: string; facts?: string[];
+  crumbs: Crumb[]; tag?: string; lede?: string; img?: string; imgAlt?: string; facts?: string[]; prefillStatus?: 'employee' | 'self-employed' | 'civil-servant' | 'student' | 'other';
   primary?: { label: string; href: string }; secondary?: { label: string; href: string };
 }
 const {
   crumbs, tag, lede, img, imgAlt = '', facts = [],
-  primary = { label: 'Get a free consultation', href: '/free-consultation' }, secondary,
+  primary = { label: 'Get a free consultation', href: '/free-consultation' }, secondary, prefillStatus,
 } = Astro.props;
+const primaryHref = prefillStatus && primary.href === '/free-consultation' ? `/free-consultation?status=${prefillStatus}` : primary.href;
 const site = 'https://private-health-insurance-germany.com';
 const all = [{ name: 'Home', href: '/' }, ...crumbs];
 const ld = {
@@ -30,7 +31,7 @@ const ld = {
         {lede && <p class="lede" set:html={lede} />}
         {facts.length > 0 && <ul class="ph-facts">{facts.map((f) => <li set:html={f} />)}</ul>}
         <div class="cta-row">
-          <a class="btn" href={primary.href}>{primary.label} <span aria-hidden="true">&rarr;</span></a>
+          <a class="btn" href={primaryHref}>{primary.label} <span aria-hidden="true">&rarr;</span></a>
           {secondary && <a class="btn ghost" href={secondary.href}>{secondary.label}</a>}
         </div>
       </div>

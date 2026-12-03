@@ -1,0 +1,126 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+import LeadFlow from '../components/v4/LeadFlow.astro';
+import MiniCheck from '../components/v4/MiniCheck.astro';
+
+// Primary keyword: best health insurance in germany
+// Secondaries: best private insurance germany, top health insurance companies in germany, compare health insurance germany
+// Rules: no star ratings, no premiums, no ranking numbers. Angle: "best depends on you".
+const toc = [
+  { id: 'best-depends-on-you', label: 'Why "best" depends on you' },
+  { id: 'how-we-compare', label: 'How we compare insurers' },
+  { id: 'best-by-situation', label: 'Best health insurance by situation' },
+  { id: 'private-or-public', label: 'Best private or best public?' },
+  { id: 'compare-health-insurance', label: 'How to compare health insurance in Germany' },
+  { id: 'shortlist', label: 'Your personal shortlist' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'What is the best health insurance in Germany?', a: 'There is no single best health insurance in Germany. The best choice depends on your job, income, age, family and plans. A tariff that suits a single employee can be a poor fit for a family or a freelancer. A free comparison against your own profile gives you the real answer.' },
+  { q: 'Which is the best private health insurance in Germany for expats?', a: 'The best private health insurance for an expat is the one with strong benefits, stable premiums, English-language service and acceptance of your health history. Several insurers meet these criteria. A broker compares them for your situation and shows you a shortlist of three.' },
+  { q: 'Are there rankings or star ratings of German health insurers?', a: 'We do not publish star ratings or number-one rankings. A ranking ignores your age, job and health history, so it can point you to the wrong insurer. We compare tariffs against the criteria that matter to you instead.' },
+  { q: 'Who can choose private health insurance?', a: 'Employees can choose it when their regular gross salary is above €84,150 a year (2027). Self-employed people, freelancers and civil servants can choose it at any income. Check your case with the eligibility check.' },
+  { q: 'Is the best health insurance also the cheapest?', a: 'Not usually. The lowest premium often comes with fewer benefits or a high deductible. A better measure is what you get for the premium and how stable it is over many years. If price is your priority, we show you the cheapest options that still cover what you need.' },
+  { q: 'How do I compare health insurance in Germany?', a: 'Compare tariffs on benefits (hospital room, chief physician, dental, sick pay), the insurer\'s financial strength, premium stability over time, English-language service and how the insurer treats pre-existing conditions. Doing this yourself takes weeks. A broker does it in one conversation.' },
+  { q: 'Does it cost anything to get a shortlist?', a: 'No. The comparison and the consultation are free for you. Insurers pay the broker when you take out a policy, and your premium is the same as if you applied directly.' },
+];
+---
+<LayoutV4
+  title="Best Health Insurance in Germany: Find Yours (2027)"
+  description="The best health insurance in Germany depends on you. See how to compare insurers and get a free personal shortlist of 3, in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Health insurance in Germany', href: '/health-insurance-germany' }, { name: 'Best health insurance', href: '/best-health-insurance-germany' }]}
+    tag="Free personal shortlist"
+    lede="The <strong>best health insurance in Germany</strong> is the one that fits your job, income, family and plans. We show you how to compare insurers, and you can get a <strong>personal shortlist of 3 insurers, free</strong>, from licensed brokers who speak English."
+    facts={['Free for you', 'Licensed brokers', 'In English']}
+    img="/images/photos/hero-woman-cafe.webp"
+    imgAlt="Woman in a cafe comparing the best health insurance options in Germany on her phone"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Best health insurance in Germany: what to compare</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>There is no single best health insurance in Germany. The best one depends on you.</li>
+        <li>Compare insurers on financial strength, premium stability, benefits, English service and how they treat your health history.</li>
+        <li>Skip rankings and star ratings. Get a personal shortlist of 3 insurers, free.</li>
+      </ul>
+    </div>
+
+    <h2 id="best-depends-on-you">Why the best health insurance in Germany depends on you</h2>
+    <p>Search for the best health insurance in Germany and you find lists with one name in first place. The problem: a list cannot know who you are. A 28-year-old software developer, a freelance designer, a couple expecting their first child and a manager on a long assignment need very different things from their insurer.</p>
+    <p>What looks best on paper can still be wrong for you. A tariff with a low premium may have a high deductible. A tariff with every extra may be more cover than you will ever use. And the insurer that accepts your colleague may treat your health history differently.</p>
+    <p>That is why we do not rank insurers. We help you answer one question: which insurers are the best fit for <em>my</em> situation? You can start with the quick check below and see where you stand in about a minute.</p>
+
+    <MiniCheck source="phig-best-health-insurance-germany" />
+
+    <h2 id="how-we-compare">How we compare health insurers</h2>
+    <p>Whether you call it the best private insurance in Germany or simply the best health insurance, we look at the same criteria. Each one matters for a different reason.</p>
+    <ul>
+      <li><strong>Financial strength.</strong> You may keep the same insurer for decades. We look at the size and stability of the insurer and of the group behind it.</li>
+      <li><strong>Premium stability.</strong> Private premiums change over time. A tariff that stays steady over many years can be worth more than one that starts low and rises quickly.</li>
+      <li><strong>Benefits that you notice.</strong> Single room and chief physician in hospital, dental and dentures, glasses, alternative practitioners and the freedom to choose your doctor.</li>
+      <li><strong>Sick pay.</strong> Self-employed people in particular need to check how daily sickness pay works and when it starts.</li>
+      <li><strong>English-language service.</strong> Claims, letters and questions are easier when the insurer can handle English, or when your broker does it for you.</li>
+      <li><strong>Acceptance and pre-existing conditions.</strong> Insurers assess your health history differently. Some accept you with a surcharge, some exclude certain conditions and some decline. This single point can decide which insurer is open to you.</li>
+      <li><strong>Tariff flexibility.</strong> Can you adjust the deductible or change tariff inside the same insurer later, for example when you start a family?</li>
+    </ul>
+    <p>Our <a href="/health-insurance-germany">guide to health insurance in Germany</a> explains the basics of the system if you are new to it.</p>
+
+    <h2 id="best-by-situation">Best health insurance by situation</h2>
+    <p>The best choice changes with your life situation. Here is what usually matters most in each case, in words and without a ranking.</p>
+    <h3>Employees</h3>
+    <p>If you are an employee earning above the income threshold of <strong>€84,150 a year in 2027</strong>, you can choose private health insurance. Your employer pays half of your premium, up to a cap of <strong>€557.81 a month</strong> for health insurance in 2027. For you, premium stability and a tariff that can adapt over the years matter most. See <a href="/private-health-insurance-employees-germany">private health insurance for employees</a> and the <a href="/private-health-insurance-salary-threshold">salary threshold explained</a>.</p>
+    <h3>Self-employed and freelancers</h3>
+    <p>You can choose private health insurance at any income, and nobody pays half for you. Sick pay, a sensible deductible and a premium you can carry in a slow year are the key points. Read more in <a href="/health-insurance-freelancers-germany">health insurance for freelancers</a>.</p>
+    <h3>Families</h3>
+    <p>Children are insured with their own premium in private health insurance, so family planning belongs in the comparison from day one. Look for tariffs that allow easy additions and for maternity and child benefits. Our <a href="/family-health-insurance-germany">family health insurance guide</a> covers the details.</p>
+    <h3>Young professionals</h3>
+    <p>If you are early in your career, the entry age sets a long-term path for your premium. Insurers with flexible tariffs let you start with a lean setup and add benefits later. Starting private also means your health history is assessed once, while you are young.</p>
+    <h3>Expats and new arrivals</h3>
+    <p>You need English-language support, clear paperwork and a plan that fits a first job in Germany and a possible move later. See <a href="/health-insurance-expats-germany">health insurance for expats in Germany</a>.</p>
+    <h3>Students</h3>
+    <p>Students have their own rules and options. Read <a href="/health-insurance-students-germany">health insurance for students</a> before you decide.</p>
+
+    <h2 id="private-or-public">The best private or the best public health insurance?</h2>
+    <p>Before you compare insurers, decide which system you are comparing in. Public health insurance sets contributions as a share of income and covers your family under one roof in many cases. Private health insurance sets your premium from your age, health and chosen benefits. Not everyone can choose. Our <a href="/private-vs-public-health-insurance-germany">private vs public health insurance comparison</a> lays out the long-term differences, and the <a href="/private-health-insurance-eligibility">eligibility check</a> tells you which options are open to you.</p>
+    <p>Already public and thinking about a change? See <a href="/switching-from-public-to-private-health-insurance">switching from public to private health insurance</a> before you cancel anything.</p>
+
+    <h2 id="compare-health-insurance">How to compare health insurance in Germany, step by step</h2>
+    <ol>
+      <li><strong>Confirm your options.</strong> Employee, self-employed, student or civil servant: this decides whether private health insurance is open to you.</li>
+      <li><strong>Set your priorities.</strong> Is it a stable premium, top benefits, a lower start price or English service? You cannot maximise everything at once.</li>
+      <li><strong>Check your health history.</strong> Note past diagnoses and treatments. They affect which insurers accept you and on what terms.</li>
+      <li><strong>Compare tariffs inside each insurer.</strong> Most insurers offer several tariff levels. The name of the insurer tells you less than the tariff does.</li>
+      <li><strong>Read the conditions, not only the summary.</strong> Waiting periods, deductibles and limits on dental or therapy are where tariffs differ.</li>
+      <li><strong>Plan for the long run.</strong> Think about family, career changes and a possible move abroad.</li>
+    </ol>
+    <p>If cost is your main question, our guides on <a href="/private-health-insurance-cost">private health insurance cost</a>, the <a href="/private-health-insurance-calculator">calculator</a> and <a href="/cheapest-health-insurance-germany">cheapest health insurance in Germany</a> go deeper. For a look at the companies themselves, see <a href="/health-insurance-companies-germany">health insurance companies in Germany</a>.</p>
+
+    <!-- FACTCHECK: "each application and decline is recorded" (HIS register) - confirm wording with Michael. -->
+    <h3>Common mistakes when choosing</h3>
+    <ul>
+      <li><strong>Choosing on the starting premium alone.</strong> A low price today can mean fewer benefits or a high deductible, and premiums can change over the years.</li>
+      <li><strong>Applying to several insurers at once.</strong> Each application and each decline is recorded, which can make later applications harder.</li>
+      <li><strong>Leaving out health history.</strong> Incomplete answers can cause problems with a claim later. Be complete and let a broker advise on the order of steps.</li>
+      <li><strong>Ignoring the long run.</strong> Plan for a family, a career change or a move before you sign, not after.</li>
+    </ul>
+
+    <h2 id="shortlist">Get your personal shortlist of 3 insurers, free</h2>
+    <p>The fastest way to find the best health insurance in Germany for you is to let a licensed broker compare for you. We ask a few questions about your situation, check which insurers would accept you and send you a shortlist of three, with the reasons why. You decide what happens next. There is no cost and no obligation, and you pay the same premium as if you applied directly.</p>
+    <p>Ready? Fill in the short form below, or <a href="/free-consultation">book a free consultation</a>.</p>
+    <!-- FACTCHECK: "children are insured with their own premium in private health insurance" is standard; confirm wording with Michael before go-live. -->
+    <!-- FACTCHECK: employer subsidy cap EUR 557.81/month 2027 taken from brief; verify against Rechengroessen 2027 before launch. -->
+  </Article>
+
+  <LeadFlow source="phig-best-health-insurance-germany" />
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

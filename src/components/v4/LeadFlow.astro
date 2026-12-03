@@ -1,0 +1,240 @@
+---
+// One lead funnel for the whole site. Usage: <LeadFlow source="phig-<slug>" status="employee|self-employed|civil-servant|student|other" />
+// Reads ?status=&income=&age=&gclid=&utm_* from the URL. Posts to /api/lead, redirects to /thank-you?g=A|B|C.
+// Tier data goes into the existing `recommendedPath` field: "status=...; income=...; age=...; tier=A; gclid=..."
+interface Props { source?: string; status?: 'employee' | 'self-employed' | 'civil-servant' | 'student' | 'other'; }
+const { source = 'phig-free-consultation', status = '' } = Astro.props;
+---
+<section class="lf" id="leadflow" data-source={source} data-status={status} aria-label="Free consultation request">
+  <div class="lf-top">
+    <div class="lf-prog" aria-hidden="true"><i id="lf-bar"></i></div>
+    <div class="lf-meta"><span id="lf-count">Step 1 of 4</span><button type="button" class="lf-back" id="lf-back" hidden>&larr; Back</button></div>
+  </div>
+
+  <div class="lf-step" data-s="status">
+    <h2 tabindex="-1">What is your situation?</h2>
+    <div class="lf-opts">
+      <button type="button" class="lf-opt" data-v="employee">Employee</button>
+      <button type="button" class="lf-opt" data-v="self-employed">Self-employed or freelancer</button>
+      <button type="button" class="lf-opt" data-v="civil-servant">Civil servant</button>
+      <button type="button" class="lf-opt" data-v="student">Student</button>
+      <button type="button" class="lf-opt" data-v="other">Other</button>
+    </div>
+  </div>
+
+  <div class="lf-step" data-s="income" hidden>
+    <h2 tabindex="-1">What is your gross salary per year?</h2>
+    <p class="lf-sub">Employees can choose private health insurance above &euro;84,150 a year (2027).</p>
+    <div class="lf-opts">
+      <button type="button" class="lf-opt" data-v="above">Above &euro;84,150</button>
+      <button type="button" class="lf-opt" data-v="mid">&euro;70,000 to &euro;84,150</button>
+      <button type="button" class="lf-opt" data-v="below">Below &euro;70,000</button>
+    </div>
+  </div>
+
+  <div class="lf-step" data-s="age" hidden>
+    <h2 tabindex="-1">How old are you?</h2>
+    <p class="lf-sub">Your age sets which plans and premiums are realistic.</p>
+    <div class="lf-opts">
+      <button type="button" class="lf-opt" data-v="u30">Under 30</button>
+      <button type="button" class="lf-opt" data-v="30-39">30 to 39</button>
+      <button type="button" class="lf-opt" data-v="40-45">40 to 45</button>
+      <button type="button" class="lf-opt" data-v="46-54">46 to 54</button>
+      <button type="button" class="lf-opt" data-v="55p">55+</button>
+    </div>
+  </div>
+
+  <div class="lf-step" data-s="contact" hidden>
+    <h2 tabindex="-1">Where should we call you back?</h2>
+    <p class="lf-sub">Your advisors call you themselves, in English.</p>
+    <form novalidate id="lf-form">
+      <label class="lf-f"><span>Full name</span><input name="name" autocomplete="name" required /><em data-err="name" hidden></em></label>
+      <label class="lf-f"><span>Email</span><input name="email" type="email" autocomplete="email" required /><em data-err="email" hidden></em></label>
+      <label class="lf-f"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required /><em data-err="phone" hidden></em></label>
+      <label class="lf-f"><span>Preferred callback time</span>
+        <select name="timing"><option value="Any time">Any time</option><option value="Morning (9 to 12)">Morning (9 to 12)</option><option value="Afternoon (12 to 17)">Afternoon (12 to 17)</option><option value="Evening (17 to 19)">Evening (17 to 19)</option></select>
+      </label>
+      <div class="lf-hp" aria-hidden="true"><label>Company<input type="text" name="company" tabindex="-1" autocomplete="off" /></label></div>
+      <label class="lf-chk"><input type="checkbox" name="consent" /><span>I agree that my advisors may contact me about my enquiry. See the <a href="/privacy">privacy policy</a>.</span></label>
+      <em class="lf-cerr" data-err="consent" hidden></em>
+      <button type="submit" class="btn yel lf-go" id="lf-submit">Get my free consultation <span aria-hidden="true">&rarr;</span></button>
+      <p class="lf-ferr" id="lf-ferr" role="alert" hidden></p>
+    </form>
+    <p class="lf-trust">Free and without obligation. Your advisors call you back themselves.</p>
+  </div>
+
+  <div class="lf-step" data-s="no" hidden aria-live="polite">
+    <h2 tabindex="-1">Private health insurance is not open to you yet</h2>
+    <p class="lf-sub">Employees need a salary above &euro;84,150 in 2027 to choose private health insurance. Below that, public health insurance is the right choice for now.</p>
+    <div class="lf-no-links">
+      <a class="btn" href="/private-health-insurance-salary-threshold">See the salary threshold <span aria-hidden="true">&rarr;</span></a>
+      <a class="btn ghost" href="/private-health-insurance-calculator">Try the cost calculator</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .lf{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 18px 24px;box-shadow:0 24px 50px -28px rgba(16,32,30,.35);width:100%}
+  @media(min-width:600px){.lf{padding:32px 32px 30px}}
+  .lf-prog{height:6px;border-radius:99px;background:var(--teal-t);overflow:hidden}
+  .lf-prog i{display:block;height:100%;width:25%;background:var(--teal);border-radius:99px;transition:width .3s}
+  .lf-meta{display:flex;justify-content:space-between;align-items:center;margin:10px 0 18px;font-size:14px;font-weight:700;color:var(--muted);min-height:30px}
+  .lf-back{background:none;border:0;font:inherit;font-weight:700;color:var(--teal);cursor:pointer;padding:6px 0}
+  .lf h2{font-size:clamp(22px,2.6vw,28px);line-height:1.2;letter-spacing:-.02em}
+  .lf h2:focus{outline:none}
+  .lf-sub{color:var(--muted);margin-top:8px;font-size:16px}
+  .lf-opts{display:grid;gap:10px;margin-top:18px}
+  .lf-opt{min-height:58px;padding:14px 18px;text-align:left;font:inherit;font-weight:700;font-size:17px;color:var(--ink);background:var(--warm);border:2px solid var(--line);border-radius:12px;cursor:pointer;transition:border-color .15s,background .15s}
+  .lf-opt:hover,.lf-opt:focus-visible{border-color:var(--teal);background:var(--teal-t);outline:none}
+  form{display:grid;gap:14px;margin-top:18px}
+  .lf-f{display:grid;gap:6px;font-weight:700;font-size:15px}
+  .lf-f input,.lf-f select{font:inherit;font-size:17px;font-weight:500;min-height:54px;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+  .lf-f input:focus,.lf-f select:focus{outline:none;border-color:var(--teal)}
+  .lf-f input[aria-invalid="true"]{border-color:#B3261E}
+  .lf em,.lf-ferr{font-style:normal;font-size:14px;font-weight:600;color:#B3261E}
+  .lf-ferr{padding:12px 14px;border:2px solid #B3261E;border-radius:10px}
+  .lf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  .lf-chk{display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:var(--muted);cursor:pointer}
+  .lf-chk input{width:24px;height:24px;flex:none;margin-top:1px;accent-color:var(--teal)}
+  .lf-chk a{color:var(--teal);font-weight:700;text-decoration:underline}
+  .lf-go{width:100%;justify-content:center;min-height:58px;font-size:18px}
+  .lf-go[disabled]{opacity:.6;cursor:progress}
+  .lf-trust{margin-top:14px;font-size:14.5px;color:var(--muted);text-align:center}
+  .lf-no-links{display:grid;gap:12px;margin-top:20px}
+  .lf-no-links .btn{justify-content:center}
+  @media(min-width:600px){.lf-no-links{grid-template-columns:1fr 1fr}}
+</style>
+
+<script>
+  const w = window as any;
+  w.dataLayer = w.dataLayer || [];
+  const push = (o: Record<string, unknown>) => w.dataLayer.push(o);
+  const root = document.getElementById('leadflow') as HTMLElement | null;
+  if (root) {
+    const q = new URLSearchParams(location.search);
+    const S = (n: string) => root.querySelector<HTMLElement>(`[data-s="${n}"]`)!;
+    const STATUS_LABEL: Record<string, string> = { employee: 'Employee', 'self-employed': 'Self-employed', 'civil-servant': 'Civil servant', student: 'Student', other: 'Other' };
+    const INCOME = ['above', 'mid', 'below'], AGE = ['u30', '30-39', '40-45', '46-54', '55p'];
+    const INCOME_LABEL: Record<string, string> = { above: 'above-84150', mid: '70000-84150', below: 'below-70000' };
+    const pick = (v: string | null | undefined, list: string[]) => (v && list.includes(v) ? v : '');
+    const src = root.dataset.source || 'phig-free-consultation';
+    const st: { status: string; income: string; age: string } = {
+      status: pick(q.get('status') || root.dataset.status, Object.keys(STATUS_LABEL)),
+      income: pick(q.get('income'), INCOME),
+      age: pick(q.get('age'), AGE),
+    };
+    if (st.status !== 'employee') st.income = '';
+    const history: string[] = [];
+    let started = false, cur = '';
+    const bar = document.getElementById('lf-bar')!, count = document.getElementById('lf-count')!, back = document.getElementById('lf-back') as HTMLButtonElement;
+
+    const steps = () => (st.status === 'employee' ? ['status', 'income', 'age', 'contact'] : ['status', 'age', 'contact']);
+    const nextStep = () => {
+      if (!st.status) return 'status';
+      if (st.status === 'employee' && !st.income) return 'income';
+      if (st.status === 'employee' && st.income === 'below') return 'no';
+      if (!st.age) return 'age';
+      return 'contact';
+    };
+    const tier = () => {
+      const eligible = st.status === 'self-employed' || st.status === 'civil-servant' || (st.status === 'employee' && st.income === 'above');
+      const young = ['u30', '30-39', '40-45'].includes(st.age);
+      if (eligible) return young ? 'A' : 'B';
+      if ((st.status === 'employee' && st.income === 'mid') || st.status === 'student') return 'B';
+      return 'C';
+    };
+    const show = (name: string, user: boolean) => {
+      cur = name;
+      root.querySelectorAll<HTMLElement>('.lf-step').forEach((e) => (e.hidden = e.dataset.s !== name));
+      const list = steps();
+      const idx = Math.max(list.indexOf(name), 0) + 1;
+      const isNo = name === 'no';
+      count.textContent = isNo ? 'Your result' : `Step ${idx} of ${list.length}`;
+      (bar as HTMLElement).style.width = (isNo ? 100 : (idx / list.length) * 100) + '%';
+      back.hidden = history.length === 0;
+      if (user) {
+        S(name).querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
+        if (isNo) push({ event: 'not_eligible', status: st.status, income: st.income, source: src });
+        else push({ event: 'form_step', step: idx, step_name: name, source: src });
+      }
+    };
+    const go = (name: string, user = true) => { if (cur) history.push(cur); show(name, user); };
+    const start = () => { if (!started) { started = true; push({ event: 'form_start', source: src }); } };
+    root.addEventListener('click', start, { once: true });
+    root.addEventListener('focusin', start, { once: true });
+
+    root.querySelectorAll<HTMLButtonElement>('.lf-opt').forEach((b) => b.addEventListener('click', () => {
+      const step = (b.closest('.lf-step') as HTMLElement).dataset.s!;
+      const v = b.dataset.v!;
+      if (step === 'status') { st.status = v; if (v !== 'employee') st.income = ''; }
+      if (step === 'income') st.income = v;
+      if (step === 'age') st.age = v;
+      go(nextStep());
+    }));
+    back.addEventListener('click', () => {
+      const prev = history.pop();
+      if (!prev) return;
+      if (prev === 'status') { st.status = ''; st.income = ''; }
+      if (prev === 'income') st.income = '';
+      if (prev === 'age') st.age = '';
+      show(prev, true);
+    });
+
+    // Attribution
+    const P = 'phig_attr2';
+    let attr: Record<string, string> = {};
+    try { attr = JSON.parse(sessionStorage.getItem(P) || '{}'); } catch {}
+    if (!attr.landingPage) {
+      attr = { landingPage: location.href, referrer: document.referrer || '' };
+      ['gclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach((k) => { attr[k] = q.get(k) || ''; });
+      try { sessionStorage.setItem(P, JSON.stringify(attr)); } catch {}
+    }
+    ['gclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].forEach((k) => { const v = q.get(k); if (v) attr[k] = v; });
+
+    // Form
+    const form = document.getElementById('lf-form') as HTMLFormElement;
+    const el = (n: string) => form.elements.namedItem(n) as HTMLInputElement;
+    const ts = Date.now();
+    const setErr = (n: string, msg: string) => {
+      const e = form.parentElement!.querySelector<HTMLElement>(`[data-err="${n}"]`);
+      if (e) { e.textContent = msg; e.hidden = !msg; }
+      el(n)?.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    };
+    const btn = document.getElementById('lf-submit') as HTMLButtonElement, ferr = document.getElementById('lf-ferr')!;
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault(); ferr.hidden = true;
+      const name = el('name').value.trim(), email = el('email').value.trim(), phone = el('phone').value.trim(), consent = el('consent').checked;
+      const okN = name.length >= 2, okE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email), okP = /^\+?[\d\s()\/-]{6,}$/.test(phone) && phone.replace(/\D/g, '').length >= 6;
+      setErr('name', okN ? '' : 'Please enter your full name.');
+      setErr('email', okE ? '' : 'Please enter a valid email address.');
+      setErr('phone', okP ? '' : 'Please enter your phone number so we can call you back.');
+      setErr('consent', consent ? '' : 'Please confirm your consent to continue.');
+      if (!okN || !okE || !okP || !consent) { form.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus(); return; }
+      const t = tier();
+      const path = [`status=${st.status}`, st.income && `income=${INCOME_LABEL[st.income]}`, `age=${st.age}`, `tier=${t}`, attr.gclid && `gclid=${attr.gclid}`].filter(Boolean).join('; ');
+      const payload = {
+        source: src, name, email, phone, status: STATUS_LABEL[st.status], consent,
+        timing: el('timing').value, recommendedPath: path,
+        hp: el('company').value, ts,
+        pageUrl: location.href, landingPage: attr.landingPage, referrer: attr.referrer, gclid: attr.gclid || '',
+        utmSource: attr.utm_source || '', utmMedium: attr.utm_medium || '', utmCampaign: attr.utm_campaign || '',
+        utm_source: attr.utm_source || '', utm_medium: attr.utm_medium || '', utm_campaign: attr.utm_campaign || '',
+        utm_term: attr.utm_term || '', utm_content: attr.utm_content || '',
+      };
+      btn.disabled = true;
+      try {
+        const res = await fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
+        if (!res.ok) throw new Error(String(res.status));
+        push({ event: 'lead_submit', status: st.status, income: st.income || 'n/a', age: st.age, tier: t, source: src });
+        setTimeout(() => { location.href = `/thank-you?g=${t}`; }, 250);
+      } catch {
+        ferr.textContent = 'Sorry, we could not send your request. Your details are still here, please try again in a moment.';
+        ferr.hidden = false; btn.disabled = false;
+      }
+    });
+
+    // Initial state (prefill skips answered steps)
+    show(nextStep(), false);
+    if (nextStep() === 'no') push({ event: 'not_eligible', status: st.status, income: st.income, source: src });
+  }
+</script>

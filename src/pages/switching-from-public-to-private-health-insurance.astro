@@ -1,0 +1,115 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+import LeadFlow from '../components/v4/LeadFlow.astro';
+import MiniCheck from '../components/v4/MiniCheck.astro';
+
+// Primary keyword: switching from public to private health insurance. Secondary: switch to private health insurance germany.
+// Figures 2027: threshold 84,150; max employer subsidy 557.81/mo.
+const toc = [
+  { id: 'steps', label: 'The switch in 7 steps' },
+  { id: 'timing', label: 'When to switch' },
+  { id: 'binding', label: 'The 12-month rule of public funds' },
+  { id: 'cancel', label: 'Cancelling your public fund' },
+  { id: 'subsidy', label: 'Employer certificate and subsidy' },
+  { id: 'back', label: 'Switching back' },
+  { id: 'documents', label: 'Document checklist' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'How do I switch from public to private health insurance in Germany?', a: 'Confirm you are eligible, compare plans, run an anonymous pre-check with insurers, apply, wait for the insurer\'s confirmation, then cancel your public fund with the required notice. Your employer then pays its subsidy towards the private premium. We handle the steps for you, free.' },
+  { q: 'When is the best time to switch to private health insurance?', a: 'The two natural moments are a new job with a salary above €84,150 in 2027, when you can choose from your first day, and the turn of the year after a raise took you above the threshold. A free adviser can time it for your case.' },
+  { q: 'How long is the notice period for public health insurance?', a: 'Usually two full calendar months to the end of a month. Your fund must confirm the cancellation in writing, and you need proof of your new private cover. Confirm the exact date with us before you send anything.' },
+  { q: 'Do I have to stay 12 months with my public health fund?', a: 'Many funds apply a 12-month minimum membership for voluntary members. It does not generally apply when you leave public insurance because you cross the threshold, but check your situation first.' },
+  { q: 'Can I be rejected when I apply?', a: 'Yes, private insurers can add surcharges, exclude conditions or decline. That is why we run a free anonymous pre-check first. It shows the likely outcome without leaving an application on record.' },
+  { q: 'Can I switch back to public health insurance?', a: 'Only in limited cases, such as your salary dropping below the threshold while you are under 55. From 55 it is largely closed. Treat the switch as a long-term decision.' },
+  { q: 'Does my employer pay anything towards private health insurance?', a: 'Yes. Your employer pays half of your premium, up to a maximum of €557.81 a month for health insurance in 2027, plus a separate share for long-term care insurance. You usually need to give your employer the insurer\'s certificate.' },
+  { q: 'What does switching cost me in advice fees?', a: 'Nothing. Our advice is free for you, because the insurer pays the broker. You decide at every step.' },
+];
+---
+<LayoutV4
+  title="Switching From Public to Private Health Insurance"
+  description="Switching from public to private health insurance in Germany: steps, timing, notice and the 12-month rule for 2027. We handle the switch for you, free."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'Switching', href: '/switching-from-public-to-private-health-insurance' }]}
+    tag="Updated for 2027"
+    lede="Switching from public to private health insurance in Germany takes seven steps and a clean order: check eligibility, compare, pre-check, apply, cancel, hand in the employer certificate. We handle the switch for you, free."
+    facts={['7 steps', 'Threshold 2027: €84,150', 'We handle it, free']}
+    img="/images/photos/cta-woman-videocall.webp"
+    imgAlt="Woman on a video call with an adviser about switching from public to private health insurance in Germany"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Switching from public to private health insurance in Germany</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>You can switch if you earn above <strong>€84,150</strong> as an employee (2027), or you are self-employed, a civil servant or an exempt student.</li>
+        <li>Never cancel your public fund before you hold the private insurer's confirmation.</li>
+        <li>Your employer pays up to <strong>€557.81 a month</strong> towards the premium in 2027.</li>
+      </ul>
+    </div>
+    <p>This is the page for people who have decided to look seriously at moving. If you are still weighing it up, read <a href="/private-vs-public-health-insurance-germany">private vs public health insurance</a> first. If you want a quick yes or no, the check below takes a minute.</p>
+    <MiniCheck source="phig-switching" />
+
+    <h2 id="steps">How to switch to private health insurance in Germany: 7 steps</h2>
+    <ol>
+      <li><strong>Confirm eligibility.</strong> Employees need a regular gross salary above €84,150 in 2027. Self-employed people and freelancers can switch at any income. See <a href="/private-health-insurance-eligibility">eligibility</a> and the <a href="/private-health-insurance-salary-threshold">salary threshold</a>.</li>
+      <li><strong>Compare plans.</strong> Look at cover, not only price: hospital and doctor options, dental, deductible and the insurer's premium history. Our <a href="/private-health-insurance-calculator">calculator</a> gives a first estimate.</li>
+      <li><strong>Run an anonymous pre-check.</strong> We ask insurers for a preliminary view on your health history without your name. You see likely surcharges or exclusions before anything is recorded.</li>
+      <li><strong>Apply.</strong> You complete the health questionnaire and sign. Answer everything honestly, as omissions can cost you cover later.</li>
+      <li><strong>Wait for the insurer's confirmation.</strong> The insurer accepts the application and sets the start date. Only then is the switch safe.</li>
+      <li><strong>Cancel your public fund.</strong> Send the written cancellation with the required notice and proof of your new cover. Ask for the cancellation confirmation (<em>Kündigungsbestätigung</em>).</li>
+      <li><strong>Give your employer the certificate.</strong> This starts the employer subsidy and stops public contributions from your payslip.</li>
+    </ol>
+    <p>We take care of steps two to seven, and you decide at every stage. <strong>We handle the switch for you, free.</strong></p>
+
+    <h3>What can go wrong</h3>
+    <p>Most problems come from the order of the steps. People cancel their public fund first and then find that the private insurer adds a heavy surcharge or declines the application, which leaves a gap or forces a worse plan. Others choose the cheapest premium without checking how the insurer's premiums developed, or forget to tell their employer, so payroll keeps taking public contributions. The pre-check and the confirmation in step five exist to prevent exactly this. Follow the order and each step protects the next.</p>
+    <p>Another common slip is the family. Children and a non-working partner are covered free in public insurance, but each person needs their own private contract. Before you switch, count the whole household. Our guide to <a href="/family-health-insurance-germany">family health insurance</a> shows how that changes the numbers.</p>
+
+    <h2 id="timing">When to switch: new job or end of year</h2>
+    <p><strong>New job above the threshold.</strong> If your contract puts your expected annual salary above €84,150, you can choose private health insurance from your first working day. This is the simplest case and the usual one for newcomers.</p>
+    <p><strong>A raise during the year.</strong> If you pass the threshold in your current job, the switch is normally possible at the end of the calendar year, provided your salary is also above the threshold for the following year. Start preparing in autumn so the anonymous pre-check, the application and the cancellation fit into your fund's notice period. <!-- FACTCHECK: confirm that exit from compulsory insurance on crossing threshold takes effect at end of calendar year (§6 Abs.4 SGB V) and the case where income crosses threshold mid-year --></p>
+    <p>If you are close to the threshold, timing matters. A low salary forecast for the next year can delay the switch by twelve months. We check your contract before you plan around a date.</p>
+
+    <h2 id="binding">The 12-month rule of public funds</h2>
+    <p>Public funds often hold voluntary members to a minimum membership. Since the reform, this binding period (<em>Bindungsfrist</em>) is generally 12 months for voluntary members. <!-- FACTCHECK: Bindungsfrist 12 months (§175 Abs.4 SGB V); check exception when leaving public insurance entirely for private (no Bindungsfrist if leaving the public system) --> It is usually not an obstacle if you leave public insurance entirely because your salary has crossed the threshold, but it can affect people who joined a fund voluntarily within the last year.</p>
+    <p>There is also a special right to cancel if your fund raises its additional contribution. <!-- FACTCHECK: special termination right on additional contribution increase (§175 Abs.4 S.5 SGB V), valid until end of month before increase; verify current rules and whether it applies when switching to private --> Do not rely on it for a switch to private. Instead, tell us your join date and we confirm what applies in your case, because mistakes here can cost you a year.</p>
+
+    <h2 id="cancel">Cancelling your public fund: notice and timing</h2>
+    <p>The standard notice period is two full calendar months to the end of a month. <!-- FACTCHECK: notice period public fund two months to end of month (§175 Abs.4 SGB V) vs older "31 October" guidance on the legacy page, which we dropped --> Send the cancellation in writing, attach the private insurer's confirmation and ask for a written confirmation back. Your fund has two weeks to confirm the cancellation once it has your proof of other cover.</p>
+    <ul>
+      <li>Do not cancel before you hold the private confirmation, or you risk a gap in cover.</li>
+      <li>Keep your public card active until the private start date.</li>
+      <li>Check that the start dates of the two covers match.</li>
+    </ul>
+
+    <h2 id="subsidy">Employer certificate and subsidy</h2>
+    <p>As an employee, your employer pays half of your private health insurance premium, up to the amount it would pay for public cover. The cap in 2027 is <strong>€557.81 a month</strong> for health insurance, plus a separate care share. You hand your employer the certificate from the insurer (<em>Beitragszuschussbescheinigung</em>) and payroll adjusts. See <a href="/private-health-insurance-employees-germany">private health insurance for employees</a>.</p>
+
+    <h2 id="back">Switching back: what you need to know</h2>
+    <p>Moving from private back to public is possible only in limited cases. Under 55 you can return if your salary falls below the threshold and you work in a job subject to compulsory insurance. From 55 the way back is largely closed. <!-- FACTCHECK: do not use old claim "below threshold for three consecutive years"; verify §6 Abs.3a SGB V and §5 SGB V return rules --> Because of this, switch only if you expect to stay above the threshold or you work for yourself. A short trial is not a safe plan.</p>
+
+    <h2 id="documents">Document checklist for your application</h2>
+    <ul>
+      <li>Passport or ID and your residence permit</li>
+      <li>German address and tax ID</li>
+      <li>Employment contract or self-employment registration, and recent payslips</li>
+      <li>Your current public insurance details and member number</li>
+      <li>Health information: diagnoses, treatments and medication for the last years</li>
+      <li>German bank details for the premium</li>
+    </ul>
+    <p>See also <a href="/health-insurance-germany">health insurance in Germany</a> for the bigger picture, <a href="/health-insurance-expats-germany">health insurance for expats</a> and <a href="/insurance-broker-germany">insurance broker in Germany</a> to understand how our free advice works.</p>
+  </Article>
+
+  <LeadFlow source="phig-switching" />
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

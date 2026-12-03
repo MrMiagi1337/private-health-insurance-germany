@@ -1,6 +1,7 @@
 ---
 import LayoutV4 from '../layouts/LayoutV4.astro';
 import PageHero from '../components/v4/PageHero.astro';
+import LeadFlow from '../components/v4/LeadFlow.astro';
 import Article from '../components/v4/Article.astro';
 import Faq from '../components/v4/Faq.astro';
 import CtaBento from '../components/v4/CtaBento.astro';
@@ -86,6 +87,8 @@ const faq = [
       <p><strong>Want a family quote?</strong> We show you what each person would pay, and if public family insurance is the better choice, we tell you. The consultation is <a href="/free-consultation">free</a> and in English.</p>
     </div>
   </Article>
+
+  <section class="sec warm"><div class="wrap" style="max-width:760px"><h2 style="margin-bottom:20px">Get your free consultation</h2><LeadFlow source="phig-family" /></div></section>
 
   <Faq items={faq} />
   <CtaBento />

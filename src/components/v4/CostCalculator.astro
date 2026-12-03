@@ -33,6 +33,7 @@
         <p class="note" id="note"></p>
         <p class="age-hint" id="ageh">Over 45, private health insurance needs a careful look at long-term premiums. Talk to us before you decide.</p>
       </div>
+      <a class="btn yel calc-cta" id="calc-cta" href="/free-consultation" style="margin-top:18px;width:100%;justify-content:center">Get my exact quote, free <span aria-hidden="true">&rarr;</span></a>
       <p class="fine">Illustrative 2027 estimate, your quote depends on age, health and plan. Private range shown for a person of your age starting a mid-range plan now; employer share capped at &euro;557.81 a month. No savings are guaranteed.</p>
     </div>
   </div>
@@ -74,6 +75,12 @@
     bar('priv',ph,eur(pl)+'–'+eur(ph)+' /mo');
     $('note').textContent=note;
     $('ageh').style.display=a>45&&!closed?'block':'none';
+    var ageB=a<30?'u30':a<40?'30-39':a<46?'40-45':a<55?'46-54':'55p';
+    var incB=y>=84150?'above':y>=70000?'mid':'below',cta=$('calc-cta');
+    if(mode==='self')cta.href='/free-consultation?status=self-employed&age='+ageB;
+    else if(incB==='below'){cta.href='/private-health-insurance-salary-threshold';cta.innerHTML='See the salary threshold <span aria-hidden="true">&rarr;</span>'}
+    else cta.href='/free-consultation?status=employee&income='+incB+'&age='+ageB;
+    if(mode==='self'||incB!=='below')cta.innerHTML='Get my exact quote, free <span aria-hidden="true">&rarr;</span>';
     if(closed)$('note').textContent='Public: your share is 8.75% of income. '+'Private is not open yet at this income.';
   }
   inc.addEventListener('input',calc);age.addEventListener('input',calc);

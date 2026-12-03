@@ -1,0 +1,128 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+import CostCalculator from '../components/v4/CostCalculator.astro';
+import MiniCheck from '../components/v4/MiniCheck.astro';
+
+// Primary keyword: private vs public health insurance germany. Secondary: private vs public insurance germany, is private health insurance worth it.
+// Figures 2027: threshold 84,150; contribution ceiling 76,500 (6,375/mo); general rate 14.6 %; avg additional contribution 2.9 %; max employer subsidy 557.81/mo.
+const toc = [
+  { id: 'difference', label: 'The core difference' },
+  { id: 'table', label: 'Side-by-side comparison' },
+  { id: 'cost', label: 'Cost: how each is priced' },
+  { id: 'calculator', label: 'Estimate your own numbers' },
+  { id: 'worth-it', label: 'Is private health insurance worth it?' },
+  { id: 'benefits-private', label: 'Who benefits from private' },
+  { id: 'stay-public', label: 'Who should stay public' },
+  { id: 'switch-back', label: 'Switching back' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'What is the main difference between private and public health insurance in Germany?', a: 'Public health insurance charges a percentage of your income, up to a ceiling, and covers family members for free. Private health insurance charges a premium based on your age and health at entry and the plan you choose, with each family member insured separately.' },
+  { q: 'Is private health insurance worth it in Germany?', a: 'For many single people and couples without children above the income threshold, and for self-employed people, yes: lower or similar cost with better benefits and shorter waits. For larger families on one income or people who may leave Germany soon, public health insurance can be the better value. It depends on your situation.' },
+  { q: 'Who can choose between private and public health insurance?', a: 'Employees earning above €84,150 a year in 2027, self-employed people, freelancers, civil servants and students through an exemption. Everyone else is insured publicly. Check the eligibility rules on our eligibility page.' },
+  { q: 'Is private health insurance cheaper than public?', a: 'Often, for younger applicants with a plan that matches their needs. Public contributions rise with income up to the ceiling, while private premiums depend on age and health. Over decades the picture changes, so look at the long term, not just the first year.' },
+  { q: 'Do private patients get appointments faster?', a: 'Often yes, especially with specialists, though waiting times depend on the region and the doctor. Private patients are paid more per treatment, which many practices reflect in their scheduling.' },
+  { q: 'Can I go back to public health insurance later?', a: 'Only in specific cases. Under 55 you can return if your salary drops below the threshold or you take a job subject to compulsory insurance. Over 55 returning is largely closed. Treat the decision as long term.' },
+  { q: 'What happens to private health insurance in retirement?', a: 'You keep your contract, and the premium reserve built up during your working years helps keep it stable. Your public pension pays a subsidy towards the premium if you qualify. Retirees who were publicly insured pay public contributions on pension income instead.' },
+];
+---
+<LayoutV4
+  title="Private vs Public Health Insurance Germany 2027"
+  description="Private vs public health insurance Germany 2027: honest side-by-side on cost, benefits, family and switching back. Get your free personal comparison."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'Private vs public', href: '/private-vs-public-health-insurance-germany' }]}
+    tag="Updated for 2027"
+    lede="Private vs public health insurance in Germany: public is priced on your income, private on your age and health. Here is an honest side-by-side for 2027, including who should stay public and who gains from private."
+    facts={['Honest comparison', 'Figures for 2027', 'Calculator included']}
+    img="/images/photos/nb-couple-sofa.webp"
+    imgAlt="Couple comparing private vs public health insurance in Germany on a laptop"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Private vs public health insurance in Germany</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>Public health insurance: percentage of income, family covered free, same rules for everyone.</li>
+        <li>Private health insurance: premium by age, health and plan, each person insured separately, usually broader benefits.</li>
+        <li>Employees need to earn above €84,150 in 2027 to choose. Freelancers and civil servants can choose at any income.</li>
+      </ul>
+    </div>
+
+    <h2 id="difference">The core difference between private and public insurance in Germany</h2>
+    <p>Public health insurance (<em>gesetzliche Krankenversicherung</em>) works on solidarity. Everyone pays a share of income, and everyone gets the same legal catalogue of benefits. Private health insurance (<em>private Krankenversicherung</em>) works on a contract. You choose a plan, the premium depends on your age and health when you start, and the benefits you buy are written into the contract.</p>
+    <p>Both are real health insurance and both satisfy the German insurance obligation. The question is which one fits your life. Not sure you can choose at all? See <a href="/private-health-insurance-eligibility">who is eligible for private health insurance</a>.</p>
+    <MiniCheck source="phig-private-vs-public" />
+
+    <h2 id="table">Private vs public health insurance: side-by-side</h2>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>Topic</th><th>Public</th><th>Private</th></tr></thead>
+      <tbody>
+        <tr><td>How it is priced</td><td>About 14.6 % of income plus an average 2.9 % additional contribution, shared with the employer, up to the ceiling</td><td>Premium by age at entry, health and plan, not by income</td></tr>
+        <tr><td>Contribution ceiling (2027)</td><td>Income up to €76,500 a year (€6,375 a month) is charged</td><td>No link to income</td></tr>
+        <tr><td>Employer share</td><td>Half of the contribution</td><td>Half of the premium, capped at €557.81 a month for health insurance, plus a separate care share</td></tr>
+        <tr><td>Benefits</td><td>Legal catalogue, the same for all</td><td>Set by your plan, often single or double room and chief physician options</td></tr>
+        <tr><td>Doctor choice and waiting times</td><td>Free choice of doctors who accept public patients, waits vary</td><td>Often faster specialist appointments</td></tr>
+        <tr><td>Dental and glasses</td><td>Fixed subsidy</td><td>Depends on plan, often a higher percentage</td></tr>
+        <tr><td>Family</td><td>Spouse without income and children covered free</td><td>Each person pays their own premium, children included</td></tr>
+        <tr><td>Sick pay (<em>Krankengeld</em>)</td><td>Included from week seven of illness</td><td>Optional daily sick pay, which you add and pay for</td></tr>
+        <tr><td>Retirement</td><td>Contribution on pension income</td><td>Premium continues, reserve helps stabilise it, pension subsidy applies</td></tr>
+        <tr><td>Premium increases</td><td>Follow income and rate changes</td><td>Insurers can adjust premiums, sometimes sharply</td></tr>
+        <tr><td>Switching back</td><td>Not applicable</td><td>Limited, see below</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Figures: German Social Insurance Calculation Values Ordinance 2027. Individual funds and insurers differ.</p>
+    <!-- FACTCHECK: general rate 14.6 % plus average additional contribution 2.9 % for 2027 as given in brief; Krankengeld from week 7 correct (after 6 weeks employer continued pay) -->
+
+    <h2 id="cost">Cost: how each is priced</h2>
+    <p>With public insurance you pay roughly 14.6 % of your gross income plus your fund's additional contribution (2.9 % on average in 2027), split with your employer. Because contributions stop at the ceiling of €76,500 a year, the maximum is the same for everyone above it. The care insurance contribution comes on top.</p>
+    <p>With private insurance, your income does not matter. Your age at entry, your health and the plan do. A younger applicant usually pays a lower premium than the public maximum for comparable or better cover, and the employer pays half up to €557.81 a month for health insurance. For example premiums by age, see our <a href="/private-health-insurance-cost">cost guide</a>, and for the cheapest routes see <a href="/cheapest-health-insurance-germany">cheapest health insurance in Germany</a>.</p>
+
+    <h2 id="calculator">Estimate your own numbers</h2>
+    <p>Use the calculator at the end of this article to put your age and income into both systems. It is an estimate, not a quote.</p>
+    <h3>Benefits in practice</h3>
+    <p>Public health insurance covers all medically necessary treatment, and for most people that is plenty. The differences show up in comfort and choice: a single room in hospital, treatment by the chief physician, shorter waits for specialist appointments, and in many plans a higher refund for dental work, glasses and alternative practitioners. Private patients are billed by the doctor and are reimbursed by the insurer, so you handle invoices and the refund yourself, which is easy with an app.</p>
+    <h3>What private health insurance does not give you</h3>
+    <p>Private cover has no free family insurance, no automatic sick pay (you add it as a daily allowance) and no guarantee that premiums stay flat. Premiums can rise over the years, which is why we look at an insurer's history before recommending anything. A good plan also lets you choose a deductible and, in some tariffs, a premium reduction in later life. We show both sides because the best decision is one you still agree with ten years from now.</p>
+
+    <h2 id="worth-it">Is private health insurance worth it?</h2>
+    <p>The honest answer is: sometimes. Private health insurance is worth it when you are likely to stay in Germany, have a stable income above the threshold or work for yourself, and value choice and speed. It is less attractive when you support several non-working family members or expect your income to fall.</p>
+    <p>Most people ask the wrong question. Instead of "which is cheaper this year", ask "which is better value for the next twenty years". That is the question a personal comparison answers.</p>
+    <div class="box">
+      <p><strong>Get your personal side-by-side comparison, free.</strong> We calculate public and private for your age, income and family, using several insurers, and tell you plainly which one comes out ahead. <a href="/free-consultation">Request it here</a>.</p>
+    </div>
+
+    <h2 id="benefits-private">Who benefits from private health insurance</h2>
+    <ul>
+      <li><strong>Employees above €84,150</strong> who are single or in a household where both partners earn. The public maximum is high, so a good private plan is often comparable or cheaper with better benefits. See <a href="/private-health-insurance-employees-germany">private health insurance for employees</a>.</li>
+      <li><strong>Freelancers and self-employed people</strong>, who pay the full public contribution alone. See <a href="/health-insurance-freelancers-germany">freelancer health insurance</a>.</li>
+      <li><strong>Civil servants</strong>, who combine state aid with a small private premium.</li>
+      <li><strong>People planning a long stay in Germany</strong> who want shorter waits and broader cover. See <a href="/health-insurance-expats-germany">health insurance for expats</a>.</li>
+    </ul>
+
+    <h2 id="stay-public">Who should stay public</h2>
+    <ul>
+      <li><strong>Families with a non-working partner and several children</strong>, because family cover is free in public insurance. Read <a href="/family-health-insurance-germany">family health insurance</a> before deciding.</li>
+      <li><strong>Employees close to the threshold</strong> whose income may drop.</li>
+      <li><strong>People with serious pre-existing conditions</strong>, where private premiums could be high or cover limited. A free anonymous pre-check shows this before you apply.</li>
+      <li><strong>People who may leave Germany within a few years</strong>, if the contract is not designed for that.</li>
+      <li><strong>Those who want predictable costs tied to income</strong>.</li>
+    </ul>
+    <p>We say this plainly because a wrong switch costs you more than a missed one. If public is right for you, we tell you.</p>
+
+    <h2 id="switch-back">Switching back from private to public</h2>
+    <p>Moving back is possible only in certain cases. Under 55 you can return if your salary falls below the threshold and you stay in employment subject to compulsory insurance, or if you take such a job after a break. From 55 returning is largely blocked. <!-- FACTCHECK: return rules under 55 (§5 SGB V; previous 3-year rule is not current law, do not state); age-55 limit §6 Abs. 3a --> Treat private as a long-term decision. For the steps, see <a href="/switching-from-public-to-private-health-insurance">switching from public to private health insurance</a>.</p>
+    <p>For brands and ratings, see <a href="/best-health-insurance-germany">best health insurance in Germany</a>, and for the market overview, <a href="/health-insurance-companies-germany">health insurance companies in Germany</a>.</p>
+  </Article>
+
+  <CostCalculator />
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

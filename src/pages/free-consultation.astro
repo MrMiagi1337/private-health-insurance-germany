@@ -1,46 +1,61 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import Breadcrumbs from '../components/Breadcrumbs.astro';
-import ConsultationForm from '../components/forms/ConsultationForm.astro';
-import Advisor from '../components/Advisor.astro';
-import LinkedInTrust from '../components/LinkedInTrust.astro';
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import LeadFlow from '../components/v4/LeadFlow.astro';
+import advisors from '../data/advisors.json';
 ---
-<Layout
-  title="Free Private Health Insurance Consultation in Germany"
-  description="Five short questions, then a licensed broker calls you back in English. Free, independent advice on private health insurance in Germany for expats."
+<LayoutV4
+  title="Free Consultation on Private Health Insurance Germany"
+  description="Free consultation on private health insurance in Germany: four short steps, then IHK-licensed brokers call you back in English. €0, no obligation, honest advice."
 >
-  <main id="main">
-    <Breadcrumbs items={[{ label: 'Home', href: '/' }, { label: 'Free consultation' }]} />
-    <div class="fc container">
-      <div class="fc-head">
-        <p class="eyebrow">Free consultation</p>
-        <h1>Tell us your situation. We call you back.</h1>
-        <p class="lead">Five short questions, about two minutes. A licensed broker compares private health insurance for you, in English. You pay nothing for the advice.</p>
-      </div>
-      <div class="fc-form"><ConsultationForm /></div>
-      <div class="fc-extra">
-        <ul class="fc-points">
-          <li>Independent: we compare several insurers, not one.</li>
-          <li>Free for you: insurers pay the broker, see <a href="/how-we-get-paid">how we get paid</a>.</li>
-          <li>No obligation: you decide what happens after the call.</li>
-        </ul>
-        <div class="fc-adv"><Advisor layout="stack" size="sm" label="Your advisors" schema /></div>
-        <LinkedInTrust />
+  <section class="fc">
+    <div class="wrap">
+      <h1>Free consultation on private health insurance in Germany</h1>
+      <p class="fc-lede">Answer four short questions. Licensed brokers compare private health insurance for you and call you back in English. If public health insurance suits you better, we tell you.</p>
+      <div class="fc-grid">
+        <div class="fc-main"><LeadFlow source="phig-free-consultation" /></div>
+        <aside class="fc-side">
+          <div class="fc-adv">
+            {advisors.advisors.map((a) => (
+              <div class="fc-person"><img src={a.photo} alt={a.name} width="72" height="72" loading="eager" /><div><b>{a.name}</b><span>{a.role}</span></div></div>
+            ))}
+          </div>
+          <ul class="fc-pts">
+            <li><b>IHK-licensed insurance brokers (&sect; 34d GewO)</b></li>
+            <li><b>&euro;0, our whole service is free</b> <span>Advice, comparison, application and paperwork.</span></li>
+            <li><b>Honest advice</b> <span>If public health insurance suits you better, we tell you.</span></li>
+          </ul>
+          <div class="fc-next">
+            <h2>What happens next</h2>
+            <ol>
+              <li><b>You answer four short questions.</b> It takes about two minutes.</li>
+              <li><b>Your advisors call you back</b> at the time you choose, in English.</li>
+              <li><b>You get a clear comparison</b> and decide. No obligation.</li>
+            </ol>
+          </div>
+        </aside>
       </div>
     </div>
-  </main>
-</Layout>
+  </section>
+</LayoutV4>
 <style>
-  .fc { display: grid; gap: 32px; padding-top: 8px; padding-bottom: var(--section-y-mobile); }
-  .fc-head h1 { margin-bottom: 16px; }
-  .fc-points { list-style: none; margin: 24px 0 28px; display: grid; gap: 10px; }
-  .fc-points li { position: relative; padding-left: 20px; color: var(--navy); }
-  .fc-points li::before { content: ""; position: absolute; left: 0; top: 9px; width: 8px; height: 8px; background: var(--brand-coral); }
-  .fc-points a { text-decoration: underline; text-underline-offset: 3px; color: var(--accent-dk); }
-  .fc-adv { margin-bottom: 28px; }
-  @media (min-width: 960px) {
-    .fc { grid-template-columns: 5fr 6fr; grid-template-areas: "head form" "extra form"; grid-template-rows: auto 1fr; column-gap: 72px; row-gap: 0; align-items: start; padding-bottom: var(--section-y); }
-    .fc-head { grid-area: head; } .fc-extra { grid-area: extra; } .fc-points { margin-top: 24px; }
-    .fc-form { grid-area: form; position: sticky; top: calc(var(--nav-h) + 24px); }
+  .fc{padding:48px 0 72px;background:var(--warm)}
+  .fc h1{font-size:clamp(32px,4.6vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.05}
+  .fc-lede{font-size:19px;color:var(--muted);margin-top:16px}
+  .fc-grid{display:grid;gap:32px;margin-top:32px}
+  .fc-person{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+  .fc-person img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
+  .fc-person b{display:block;font-size:18px}
+  .fc-person span{font-size:14.5px;color:var(--muted);line-height:1.35;display:block}
+  .fc-pts{list-style:none;display:grid;gap:14px;margin:22px 0 28px}
+  .fc-pts li{position:relative;padding-left:30px}
+  .fc-pts li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--yellow)}
+  .fc-pts span{display:block;color:var(--muted);font-size:15.5px}
+  .fc-next{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+  .fc-next h2{font-size:22px;margin-bottom:12px}
+  .fc-next ol{margin-left:22px;display:grid;gap:10px}
+  .fc-next li span,.fc-next li b{font-size:16px}
+  @media(min-width:960px){
+    .fc-grid{grid-template-columns:6fr 5fr;gap:64px;align-items:start}
+    .fc-main{position:sticky;top:96px}
   }
 </style>

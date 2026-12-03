@@ -1,0 +1,181 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+import LeadFlow from '../components/v4/LeadFlow.astro';
+import advisors from '../data/advisors.json';
+
+// Primary keyword: insurance broker germany. Secondary: health insurance broker germany.
+// Merges the old /about, /how-we-get-paid and /editorial-standards (old URLs 301 to #who-we-are, #how-we-get-paid, #editorial-standards).
+const site = 'https://private-health-insurance-germany.com';
+const toc = [
+  { id: 'who-we-are', label: 'Who we are' },
+  { id: 'broker-vs-agent', label: 'Broker, agent or going direct' },
+  { id: 'how-we-get-paid', label: 'How we get paid: free for you' },
+  { id: 'how-we-work', label: 'How we work' },
+  { id: 'editorial-standards', label: 'Editorial standards' },
+  { id: 'what-happens', label: 'What happens in the consultation' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'What does an insurance broker in Germany do?', a: 'An insurance broker (Versicherungsmakler) advises you on your insurance, compares offers from several insurers and helps with the application and later questions. A broker works for you, not for one insurer.' },
+  { q: 'Is a health insurance broker in Germany free?', a: 'Yes. Advice and comparison are free for you. The insurer pays the broker when a policy starts, and your premium is the same as if you applied directly to the insurer.' },
+  { q: 'What is the difference between a broker and an insurance agent?', a: 'A tied insurance agent sells the products of one insurer, or a small group of insurers. A broker is independent and can compare the offers of many insurers. For private health insurance, where tariffs and acceptance differ a lot, a broker gives you a wider view.' },
+  { q: 'Do I need a broker to get private health insurance?', a: 'No, you can apply to an insurer directly. A broker helps you choose the right insurer and tariff, checks acceptance with your health history before an application goes in, and stays your contact for later changes.' },
+  { q: 'Are your brokers licensed?', a: 'Yes. Bettina Ostermann and Michael Kammerer are IHK-licensed insurance brokers under section 34d of the German Trade Regulation Act (§ 34d GewO). You can check any German broker in the public insurance intermediary register.' },
+  { q: 'Do you speak English?', a: 'Yes. Our consultations, emails and documents are in English, and we deal with the German side of the paperwork for you.' },
+  { q: 'Will you recommend the insurer that pays you the most?', a: 'No. We recommend the tariff that fits your situation. Our advice and our comparisons are built on your needs, and we explain the reasons for every recommendation.' },
+  { q: 'What happens after the free consultation?', a: 'You get a shortlist of insurers and tariffs with the reasons. If you want to go ahead, we handle the application. If not, you owe us nothing.' },
+];
+
+const [bettina, michael] = advisors.advisors;
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'InsuranceAgency',
+      '@id': `${site}/insurance-broker-germany#org`,
+      name: 'Private Health Insurance Germany',
+      url: `${site}/`,
+      description: 'Independent, English-language health insurance brokerage in Germany. IHK-licensed brokers under section 34d of the German Trade Regulation Act. Free for clients.',
+      areaServed: 'DE',
+      knowsLanguage: 'en',
+      employee: [{ '@id': `${site}/insurance-broker-germany#bettina-ostermann` }, { '@id': `${site}/insurance-broker-germany#michael-kammerer` }],
+    },
+    ...[['bettina-ostermann', bettina], ['michael-kammerer', michael]].map(([id, a]) => ({
+      '@type': 'Person',
+      '@id': `${site}/insurance-broker-germany#${id}`,
+      name: a.name,
+      jobTitle: a.role,
+      image: new URL(a.photo, site).href,
+      url: `${site}/insurance-broker-germany#who-we-are`,
+      sameAs: [a.profile],
+      knowsLanguage: ['en', 'de'],
+      knowsAbout: ['Private health insurance Germany', 'Health insurance broker', 'Public health insurance'],
+      worksFor: { '@id': `${site}/insurance-broker-germany#org` },
+    })),
+  ],
+};
+// FACTCHECK: schema type InsuranceAgency and legal entity name (Smart Media GmbH / Bettina Ostermann Brokers Ltd.? see memory notes on imprint) must match /imprint before launch.
+---
+<LayoutV4
+  title="Insurance Broker Germany: Free, Independent, in English"
+  description="Insurance broker in Germany for private health insurance: IHK-licensed (§ 34d), independent, English-speaking and free for you. Meet our brokers."
+>
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />
+  <PageHero
+    crumbs={[{ name: 'Insurance broker Germany', href: '/insurance-broker-germany' }]}
+    tag="Licensed and independent"
+    lede="Looking for an <strong>insurance broker in Germany</strong> who speaks English? We are IHK-licensed health insurance brokers (§ 34d GewO). We compare many insurers, and our advice is <strong>free for you</strong>."
+    facts={['IHK-licensed § 34d', 'Independent', 'Free for you']}
+    img="/images/photos/cta-woman-videocall.webp"
+    imgAlt="Woman on a video call with a health insurance broker in Germany"
+    secondary={{ label: 'See how it works', href: '#what-happens' }}
+  >Insurance broker in Germany: licensed, independent, free</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>We are IHK-licensed insurance brokers under § 34d GewO, working for you, not for one insurer.</li>
+        <li>Our advice is free. The insurer pays the broker, and your premium is the same as going direct.</li>
+        <li>You get a shortlist in English, and we handle the German paperwork.</li>
+      </ul>
+    </div>
+
+    <h2 id="who-we-are">Who we are: your health insurance broker in Germany</h2>
+    <p>Private Health Insurance Germany is an English-language guide and brokerage for people who live or work in Germany and have to make sense of its health insurance system. Germany asks you to choose between public and private health insurance, often in your first weeks and often without a clear explanation. We exist to make that choice understandable, and to give you a licensed person to ask.</p>
+    <div class="team">
+      {advisors.advisors.map((a) => (
+        <div class="member">
+          <img src={a.photo} alt={`${a.name}, insurance broker in Germany`} width="112" height="112" loading="lazy" decoding="async" />
+          <div>
+            <h3>{a.name}</h3>
+            <p class="role">{a.role}</p>
+          </div>
+        </div>
+      ))}
+    </div>
+    <p><strong>Bettina Ostermann</strong> and <strong>Michael Kammerer</strong> advise international professionals, freelancers and families on private health insurance. Both are IHK-licensed insurance brokers under § 34d GewO, the section of the German Trade Regulation Act that governs insurance brokers. You can check any German broker in the public insurance intermediary register.</p>
+    <!-- FACTCHECK: confirm both brokers' register numbers (VVR) and the exact legal entity operating the brokerage before adding them to the page. -->
+
+    <h2 id="broker-vs-agent">Insurance broker, agent or going direct</h2>
+    <p>In Germany there are three ways to take out insurance. They are not the same.</p>
+    <ul>
+      <li><strong>Going direct.</strong> You apply to one insurer yourself. You see only that insurer's tariffs, and you deal with the paperwork in German.</li>
+      <li><strong>A tied agent.</strong> An agent sells the products of one insurer, or of a small group. The advice starts from what that insurer offers.</li>
+      <li><strong>An independent broker.</strong> A broker works for you and compares the offers of many insurers. A broker also checks acceptance with your health history before an application goes in, and stays your contact afterwards.</li>
+    </ul>
+    <p>For private health insurance the third route usually pays off. Tariffs differ widely, insurers treat health history differently, and one rejected application can complicate the next. If you want to see which insurers are on the market first, read <a href="/health-insurance-companies-germany">health insurance companies in Germany</a>, or our guide to the <a href="/best-health-insurance-germany">best health insurance in Germany</a>.</p>
+
+    <h3>What a health insurance broker in Germany helps you with</h3>
+    <ul>
+      <li><strong>Choosing between public and private health insurance</strong>, including whether you are eligible at all.</li>
+      <li><strong>Comparing insurers and tariffs</strong> on benefits, financial strength and premium stability.</li>
+      <li><strong>Applying with your health history</strong> in the right order, so that an application does not fail for avoidable reasons.</li>
+      <li><strong>Switching</strong> from public to private health insurance, with the notice periods and steps. See <a href="/switching-from-public-to-private-health-insurance">switching from public to private health insurance</a>.</li>
+      <li><strong>Family cover</strong> for a partner and children, see <a href="/family-health-insurance-germany">family health insurance</a>.</li>
+      <li><strong>Later questions</strong> about claims, a new job, a move or a growing family.</li>
+    </ul>
+
+    <h2 id="how-we-get-paid">How we get paid: why it is free for you</h2>
+    <p>You pay nothing for our advice. When you take out a policy through us, the insurer pays the broker for the service. This is standard practice in the German insurance market, and it does not change your premium. You pay the same as if you had applied to the insurer directly. If you decide against a policy, you owe us nothing.</p>
+    <p>What this means for you in practice:</p>
+    <ul>
+      <li>No fee for the consultation, the comparison or the application.</li>
+      <li>No pressure to decide. You get a shortlist with reasons and take the time you need.</li>
+      <li>The recommendation follows your situation. We explain why a tariff fits you, or why it does not.</li>
+    </ul>
+    <p>Our website guides are written to inform you, not to push a product. We do not take payment to rank or praise an insurer.</p>
+
+    <h2 id="how-we-work">How we work</h2>
+    <ol>
+      <li><strong>We start with you.</strong> Your job, income, family, plans and health history decide which options are open and which tariffs make sense.</li>
+      <li><strong>We compare many insurers.</strong> We look at benefits, financial strength, premium stability, service in English and acceptance, not just the starting price.</li>
+      <li><strong>We give you a shortlist.</strong> Usually three insurers or tariffs, each with the reasons.</li>
+      <li><strong>We handle the paperwork.</strong> If you go ahead, we complete the application with you and deal with the insurer in German.</li>
+      <li><strong>We stay available.</strong> Questions about claims, a change of job or a growing family: you keep one contact.</li>
+    </ol>
+    <p>Not sure whether private health insurance is open to you at all? Check the <a href="/private-health-insurance-eligibility">eligibility rules</a>. In 2027, employees need a regular gross salary above <strong>€84,150 a year</strong> to choose it, see the <a href="/private-health-insurance-salary-threshold">salary threshold explained</a>. Self-employed people can choose it at any income, see <a href="/health-insurance-freelancers-germany">health insurance for freelancers</a>. Expats find more in <a href="/health-insurance-expats-germany">health insurance for expats in Germany</a>.</p>
+
+    <h2 id="editorial-standards">Editorial standards</h2>
+    <p>The guides on this site are written to be accurate first. Here is how we keep them that way.</p>
+    <ul>
+      <li><strong>Official sources first.</strong> Figures such as the income threshold (€84,150 in 2027), the contribution ceiling (€76,500 in 2027) and the employer subsidy cap (€557.81 a month in 2027) come from the official German social insurance values and are checked against them.</li>
+      <li><strong>Review by licensed brokers.</strong> Guides on rules and eligibility are checked by our brokers before publication.</li>
+      <li><strong>No paid placements.</strong> No insurer pays to be listed, praised or ranked on our guides.</li>
+      <li><strong>Updated when rules change.</strong> We update figures each year when new values are published and mark the update date on key pages.</li>
+      <li><strong>Corrections welcome.</strong> If you find a mistake, tell us and we will check it and fix it.</li>
+    </ul>
+    <!-- FACTCHECK: "reviewed by licensed brokers" and "corrections welcome" are process claims from the old placeholder page; confirm with Marco that this is actual practice before launch. -->
+
+    <h3>Who we work with</h3>
+    <p>Our clients are mostly international professionals who have moved to Germany for work, freelancers and self-employed people, and families who want to understand their options before they commit. Many arrive with the same worry: they do not read German insurance letters and do not know whom to trust. A broker who speaks your language and explains each step removes most of that worry.</p>
+
+    <h2 id="what-happens">What happens in the free consultation</h2>
+    <p>The consultation is a conversation in English, by video call or phone. It takes about half an hour, and you do not need to prepare anything.</p>
+    <ol>
+      <li><strong>We listen.</strong> You tell us about your situation and your questions.</li>
+      <li><strong>We check your options.</strong> Whether you can choose private health insurance, and which insurers would likely accept you.</li>
+      <li><strong>We explain the trade-offs.</strong> Private vs public, long-term cost and what changes if your life changes. See also <a href="/private-vs-public-health-insurance-germany">private vs public health insurance</a> and the <a href="/private-health-insurance-cost">cost guide</a>.</li>
+      <li><strong>You get your shortlist.</strong> In writing, with reasons. No obligation.</li>
+    </ol>
+    <p>Prefer to start with a form? Use the short form below. You can also <a href="/free-consultation">book a free consultation</a> directly. Find our advisors' details on this page or go back to the <a href="/">start page</a>.</p>
+    <!-- FACTCHECK: "about half an hour" consultation length is an estimate; confirm with Michael/Bettina. -->
+  </Article>
+
+  <LeadFlow source="phig-insurance-broker-germany" />
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>
+
+<style>
+  .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin: 20px 0; }
+  .member { display: flex; align-items: center; gap: 18px; border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; background: #fff; }
+  .member img { flex: none; width: 112px; height: 112px; object-fit: cover; border-radius: 14px; background: #DCE1EC; }
+  .member h3 { margin: 0 0 4px; font-size: 21px; line-height: 27px; }
+  .member .role { margin: 0; color: var(--text-muted, #5b6b78); font-size: 14.5px; line-height: 21px; }
+</style>

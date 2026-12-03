@@ -85,6 +85,23 @@ const logo = (s: number) => `<svg width="${s}" height="${s}" viewBox="0 0 34 34"
     </div>
   </footer>
 
+  <div class="sticky-cta" id="sticky-cta"><a class="btn yel" href="/free-consultation">Free consultation <span aria-hidden="true">&rarr;</span></a></div>
+  <style is:global>
+    .sticky-cta{display:none}
+    @media(max-width:767px){
+      .sticky-cta{display:block;position:fixed;left:0;right:0;bottom:var(--cookie-bar-h,0px);z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
+      .sticky-cta .btn{width:100%;justify-content:center;min-height:52px;font-size:17px}
+      body.has-sticky-cta{padding-bottom:76px}
+      body.no-sticky-cta .sticky-cta{display:none}
+    }
+  </style>
+  <script is:inline>
+    (function(){
+      var p=location.pathname.replace(/\/$/,'');
+      if(p==='/free-consultation'||p==='/thank-you'){document.body.classList.add('no-sticky-cta')}else{document.body.classList.add('has-sticky-cta')}
+    })();
+  </script>
+
   <script is:inline>
     (function(){
       var bg=document.querySelector('.burger'),mn=document.getElementById('mnav');

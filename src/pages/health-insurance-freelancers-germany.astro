@@ -1,6 +1,7 @@
 ---
 import LayoutV4 from '../layouts/LayoutV4.astro';
 import PageHero from '../components/v4/PageHero.astro';
+import LeadFlow from '../components/v4/LeadFlow.astro';
 import Article from '../components/v4/Article.astro';
 import Faq from '../components/v4/Faq.astro';
 import CtaBento from '../components/v4/CtaBento.astro';
@@ -34,6 +35,7 @@ const faq = [
   description="Freelancer Germany health insurance: choose private at any income, or public with a €1,376.67 minimum base in 2027. Free advice in English."
 >
   <PageHero
+    prefillStatus="self-employed"
     crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'For freelancers', href: '/health-insurance-freelancers-germany' }]}
     tag="Updated for 2027"
     lede="<strong>Freelancer Germany health insurance</strong>: as a freelancer or self-employed person you can choose private health insurance at any income. Or you stay in public health insurance, where you pay on your income. Here are the costs, the risks and the rules."
@@ -94,6 +96,8 @@ const faq = [
       <p><strong>Not sure which fits your income?</strong> Tell us how you work and what you earn. We compare private and public for you, and we say so if public is the better choice. The consultation is <a href="/free-consultation">free</a> and in English. Students who also freelance can read about <a href="/health-insurance-students-germany">health insurance for students</a>.</p>
     </div>
   </Article>
+
+  <section class="sec warm"><div class="wrap" style="max-width:760px"><h2 style="margin-bottom:20px">Get your free consultation</h2><LeadFlow source="phig-freelancers" status="self-employed" /></div></section>
 
   <Faq items={faq} />
   <CtaBento />
