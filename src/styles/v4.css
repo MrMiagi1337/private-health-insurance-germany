@@ -303,3 +303,4 @@ footer{background:var(--warm);padding:72px 0 36px;font-size:15px}
   .legal{flex-direction:column}
 }
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+html,body{overflow-x:clip}

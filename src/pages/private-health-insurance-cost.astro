@@ -1,4 +1,5 @@
 ---
+import MiniCheck from '../components/v4/MiniCheck.astro';
 import LayoutV4 from '../layouts/LayoutV4.astro';
 import PageHero from '../components/v4/PageHero.astro';
 import Article from '../components/v4/Article.astro';
@@ -60,6 +61,7 @@ const faq = [
     </ul>
     <p>Long-term care insurance (<em>Pflegeversicherung</em>) is an extra cost in both private and public health insurance. The figures on this page are for health insurance only, unless stated otherwise.</p>
 
+    <MiniCheck source="phig-private-health-insurance-cost" />
     <h2 id="example-costs-by-age">How much does private health insurance cost? Example costs by age</h2>
     <p>The table shows <strong>indicative</strong> monthly premiums for a mid-range comprehensive plan, before any employer contribution. They are ranges for illustration, not quotes. Your price depends on your health answers, your deductible and the tariff.</p>
     <!-- FACTCHECK: indicative monthly total premium ranges by entry age (25/30/35/40/50) for a mid-range comprehensive private plan, health part only, before employer share. Derived from the homepage calculator (EUR 300-450 at age 32, scaled by illustrative age factors). Check against current 2027 tariff data (no named insurers) and adjust ranges. -->
@@ -78,7 +80,6 @@ const faq = [
 
     <h2 id="employer-contribution">Employer contribution to private health insurance</h2>
     <p>If you are an employee, your employer pays half of your private premium, up to a cap. The cap is what the employer would pay for public health insurance at the contribution ceiling.</p>
-    <!-- FACTCHECK: 2027 employer cap EUR 557.81/month for the health part (half of 14.6% + 2.9% avg additional rate on EUR 6,375). Confirm final 2027 figure and that care insurance share is separate. -->
     <ul>
       <li><strong>Premium €400 a month:</strong> your employer pays €200, you pay €200.</li>
       <li><strong>Premium €1,200 a month:</strong> half would be €600, but the cap is €557.81. Your employer pays €557.81 and you pay the rest.</li>
@@ -94,12 +95,10 @@ const faq = [
       <li><strong>Premium-relief tariffs.</strong> An optional add-on (<em>Beitragsentlastungstarif</em>) costs a little more today and lowers your premium from retirement age.</li>
       <li><strong>A legal safety net.</strong> If premiums become hard to pay, insurers must offer a basic tariff (<em>Basistarif</em>) whose premium is capped at the maximum public health insurance contribution.</li>
     </ul>
-    <!-- FACTCHECK: (a) 10% surcharge age 21-60 is used to reduce premiums from age 65; (b) Beitragsentlastungstarif description; (c) Basistarif cap = maximum public contribution; (d) pensioners receive a pension-fund contribution towards private premium. Verify wording against current law. -->
     <p>Pensioners usually receive a contribution from the pension insurance towards their private premium. Because old-age costs matter most when you start late, a broker should show you how a plan has developed over the years, not only its starting price.</p>
 
     <h2 id="private-vs-public-cost">Cost of private vs public health insurance</h2>
     <p>In public health insurance the cost is <strong>17.5% of your income</strong> (14.6% general rate plus an average additional rate of 2.9% for 2027, each fund sets its own), up to the ceiling of €6,375 a month. Employee and employer split it. At the ceiling that is about <strong>€1,116 a month in total, and about €558 for you</strong>.</p>
-    <!-- FACTCHECK: 2027 public figures: 17.5% = 14.6% + 2.9% average additional rate; ceiling EUR 6,375/month; max total about EUR 1,116, employee half about EUR 558; employee share 8.75% (used in rows 1-2 below). Private column reuses the age-35 range from the table above. -->
     <div class="tbl-wrap"><table class="tbl">
       <thead><tr><th>Situation, per month</th><th class="n">Public health insurance</th><th class="n">Private health insurance, age 35</th></tr></thead>
       <tbody>

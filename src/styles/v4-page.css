@@ -58,7 +58,7 @@
 .bento-note{margin-top:16px;font-size:14.5px;color:var(--muted);font-weight:600}
 .faq-sec{padding:20px 0 90px}
 @media (max-width:960px){
-  .ph-grid,.art-grid,.bento-grid{grid-template-columns:1fr}
+  .ph-grid,.art-grid,.bento-grid{grid-template-columns:minmax(0,1fr)}
   .art-aside{position:static;order:-1}
   .toc{display:none}
   .ph-img{aspect-ratio:16/10}

@@ -60,13 +60,13 @@ const logo = (s: number) => `<svg width="${s}" height="${s}" viewBox="0 0 34 34"
         <li><a href="/#who">Who it's for</a></li>
         <li><a href="/#costs-calculator">Costs</a></li>
         <li><a href="/#insurers">How it works</a></li>
-        <li><a href="/guide">Guides</a></li>
+        <li><a href="/health-insurance-germany">Guides</a></li>
       </ul>
       <a class="btn sm" href="/free-consultation">Free consultation</a>
       <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
     </div>
     <nav class="mnav" id="mnav">
-      <a href="/#who">Who it's for</a><a href="/#costs-calculator">Costs</a><a href="/#insurers">How it works</a><a href="/guide">Guides</a>
+      <a href="/#who">Who it's for</a><a href="/#costs-calculator">Costs</a><a href="/#insurers">How it works</a><a href="/health-insurance-germany">Guides</a>
       <a class="btn" href="/free-consultation">Free consultation</a>
     </nav>
   </header>
@@ -77,8 +77,8 @@ const logo = (s: number) => `<svg width="${s}" height="${s}" viewBox="0 0 34 34"
     <div class="wrap">
       <div class="foot">
         <div><a class="logo" href="/"><Fragment set:html={logo(32)} /><span>Private Health Insurance<small>Germany</small></span></a><p>Independent advice in English for expats, employees, freelancers, students and families.</p></div>
-        <div><h4>Explore</h4><ul><li><a href="/#who">Who it's for</a></li><li><a href="/#costs-calculator">Costs</a></li><li><a href="/guide">Guides</a></li><li><a href="/top-insurers">Insurers</a></li><li><a href="/eligibility-check">Eligibility Check</a></li></ul></div>
-        <div><h4>Company</h4><ul><li><a href="/free-consultation">Free consultation</a></li><li><a href="/about">About</a></li><li><a href="/how-we-get-paid">How we get paid</a></li><li><a href="/editorial-standards">Editorial standards</a></li></ul></div>
+        <div><h4>Explore</h4><ul><li><a href="/#who">Who it's for</a></li><li><a href="/#costs-calculator">Costs</a></li><li><a href="/health-insurance-germany">Guides</a></li><li><a href="/health-insurance-companies-germany">Insurers</a></li><li><a href="/private-health-insurance-eligibility">Eligibility Check</a></li><li><a href="/private-vs-public-health-insurance-germany">Private vs public</a></li><li><a href="/switching-from-public-to-private-health-insurance">Switching to private</a></li><li><a href="/best-health-insurance-germany">Best health insurance</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="/free-consultation">Free consultation</a></li><li><a href="/insurance-broker-germany">About</a></li><li><a href="/insurance-broker-germany#how-we-get-paid">How we get paid</a></li><li><a href="/insurance-broker-germany#editorial-standards">Editorial standards</a></li></ul></div>
         <div><h4>Legal</h4><ul><li><a href="/imprint">Imprint</a></li><li><a href="/privacy">Privacy</a></li></ul></div>
       </div>
       <div class="legal"><span>&copy; 2026 Private Health Insurance Germany</span><span>Licensed brokers, &sect; 34d GewO</span></div>
@@ -90,7 +90,7 @@ const logo = (s: number) => `<svg width="${s}" height="${s}" viewBox="0 0 34 34"
     .sticky-cta{display:none}
     @media(max-width:767px){
       .sticky-cta{display:block;position:fixed;left:0;right:0;bottom:var(--cookie-bar-h,0px);z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line);backdrop-filter:blur(8px)}
-      .sticky-cta .btn{width:100%;justify-content:center;min-height:52px;font-size:17px}
+      .sticky-cta .btn{box-sizing:border-box;width:100%;justify-content:center;min-height:52px;font-size:17px}
       body.has-sticky-cta{padding-bottom:76px}
       body.no-sticky-cta .sticky-cta{display:none}
     }

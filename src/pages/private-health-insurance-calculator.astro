@@ -1,4 +1,5 @@
 ---
+import MiniCheck from '../components/v4/MiniCheck.astro';
 import LayoutV4 from '../layouts/LayoutV4.astro';
 import PageHero from '../components/v4/PageHero.astro';
 import CostCalculator from '../components/v4/CostCalculator.astro';
@@ -47,6 +48,7 @@ const faq = [
     <p>The calculator compares what you would pay each month in public and in private health insurance. You choose whether you are an employee or self-employed, then set your age and your gross income per year. The bars show your monthly cost in each system.</p>
     <p>It does not ask for your name or email. Nothing is saved. For the bigger picture on what drives the price, read <a href="/private-health-insurance-cost">how much private health insurance costs in Germany</a>.</p>
 
+    <MiniCheck source="phig-private-health-insurance-calculator" />
     <h2 id="assumptions">What the estimate assumes</h2>
     <!-- FACTCHECK: homepage calculator logic. Public: employee 8.75% of income up to EUR 6,375/month (half of 17.5% = 14.6% + 2.9% avg additional rate, 2027); self-employed 17.5%, minimum base EUR 1,376.67/month. Private: base EUR 300 to 450/month total at age 32 for a mid-range plan, scaled by illustrative age factors (0.8 at 20 up to 2.4 at 60); employer pays half up to EUR 557.81 (2027). Confirm these are fine to show as "illustrative". -->
     <ul>
