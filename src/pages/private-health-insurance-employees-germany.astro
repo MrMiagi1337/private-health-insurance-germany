@@ -1,0 +1,116 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: private health insurance for employees (Germany)
+// Figures 2027: JAEG 84,150 / BBG 76,500 / max employer subsidy 557.81 (Sozialversicherungs-Rechengrößenverordnung 2027).
+const toc = [
+  { id: 'who-can-switch', label: 'Who can switch as an employee' },
+  { id: 'employer-subsidy', label: 'How the employer subsidy works' },
+  { id: 'example', label: 'Worked example' },
+  { id: 'what-counts', label: 'What counts as salary' },
+  { id: 'timing', label: 'When to switch' },
+  { id: 'life-changes', label: 'Parental leave, part-time and salary drops' },
+  { id: 'age-55', label: 'What changes at 55' },
+  { id: 'blue-card', label: 'Blue Card holders' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'Can employees get private health insurance in Germany?', a: 'Yes, if your regular gross salary is above €84,150 a year (€7,012.50 a month) in 2027. Below that limit, employees are insured in public health insurance by law.' },
+  { q: 'Does my employer pay towards private health insurance?', a: 'Yes. Your employer pays half of your premium, up to a cap. In 2027 the cap for health insurance is €557.81 a month. Your employer also pays a separate share of your long-term care insurance.' },
+  { q: 'Do I get the employer subsidy automatically?', a: 'No. You send your employer a confirmation from your insurer that shows your premium. Your employer then adds the subsidy to your salary payment.' },
+  { q: 'When can I switch to private health insurance if I get a raise?', a: 'Usually at the end of the calendar year, if your salary is above the threshold that year and for the following year. Switching in the middle of the year is only possible when you start a new job above the threshold.' },
+  { q: 'What happens to my private health insurance on parental leave?', a: 'You normally stay privately insured. Your premium keeps running, and the employer subsidy is usually only paid while you receive salary. Ask us about your contract before you go on leave.' },
+  { q: 'What happens if my salary falls below the threshold?', a: 'Under 55 you generally become compulsorily insured in public health insurance again. Part-time and parental leave have special rules, and you can sometimes apply for an exemption to stay private.' },
+  { q: 'Can Blue Card holders choose private health insurance?', a: 'Yes, if their salary is above the income threshold. The Blue Card salary minimum and the health insurance threshold are two different limits, so check both.' },
+];
+---
+<LayoutV4
+  title="Private Health Insurance for Employees in Germany 2027"
+  description="Private health insurance for employees in Germany: who can switch, how the employer pays half, when to switch and what changes at 55. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'For employees', href: '/private-health-insurance-employees-germany' }]}
+    tag="Updated for 2027"
+    lede="<strong>Private health insurance for employees</strong> in Germany is open to you if you earn above <strong>€84,150 gross a year</strong> in 2027. Your employer pays half of the premium, up to €557.81 a month. Here is how it works and when to switch."
+    facts={['Salary above €84,150', 'Employer pays half, up to €557.81/mo', 'Free advice in English']}
+    img="/images/photos/pastel-man-laptop-pink.webp"
+    imgAlt="Employee working on a laptop, checking private health insurance options in Germany"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Private health insurance for employees in Germany</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>Employees can choose private health insurance if their regular gross salary is above <strong>€84,150 a year</strong> (2027).</li>
+        <li>Your employer pays half of your premium, capped at <strong>€557.81 a month</strong> for health insurance in 2027, plus a separate share for long-term care.</li>
+        <li>You can switch when you start a new job above the threshold, or at the end of the year after a raise.</li>
+      </ul>
+    </div>
+
+    <h2 id="who-can-switch">Who can switch as an employee</h2>
+    <p>In Germany, employees are insured in public health insurance by law until their salary passes a limit. This is the income threshold (in German <em>Jahresarbeitsentgeltgrenze</em>). In 2027 it is <strong>€84,150 a year</strong>, or €7,012.50 a month. Above it, you are free to choose private health insurance.</p>
+    <p>Below it, you stay in public health insurance. If you are close, our <a href="/private-health-insurance-eligibility">Eligibility Check</a> tells you in under a minute where you stand. The full figures and history are on the page about the <a href="/private-health-insurance-salary-threshold">private health insurance salary threshold</a>.</p>
+
+    <h2 id="employer-subsidy">How the employer subsidy works</h2>
+    <p>This is one of the biggest points for employees. Your employer must pay <strong>half of your private health insurance premium</strong>, just as it would for public health insurance. There is a cap, because the subsidy cannot be higher than the employer share in public health insurance.</p>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>2027</th><th class="n">Amount</th></tr></thead>
+      <tbody>
+        <tr><td>Contribution ceiling in public health insurance</td><td class="n">€6,375 a month</td></tr>
+        <tr><td>Maximum employer subsidy, health insurance</td><td class="n">€557.81 a month</td></tr>
+        <tr><td>Long-term care insurance</td><td class="n">Separate employer share</td></tr>
+      </tbody>
+    </table></div>
+    <p class="src">Source: German Social Insurance Calculation Values Ordinance 2027 (Sozialversicherungs-Rechengrößenverordnung 2027).</p>
+    <p>To get the subsidy, send your employer the confirmation from your insurer that shows your premium. Your employer adds it to your pay. Long-term care works the same way: the employer pays a share, and you pay the rest.</p>
+
+    <h2 id="example">Worked example: what you actually pay</h2>
+    <p>These are made-up numbers to show how the subsidy works. They are not an offer.</p>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>Example</th><th class="n">Premium A</th><th class="n">Premium B</th></tr></thead>
+      <tbody>
+        <tr><td>Monthly health insurance premium</td><td class="n">€500</td><td class="n">€1,300</td></tr>
+        <tr><td>Half of the premium</td><td class="n">€250</td><td class="n">€650</td></tr>
+        <tr><td>Employer pays (capped at €557.81)</td><td class="n">€250</td><td class="n">€557.81</td></tr>
+        <tr><td>You pay</td><td class="n">€250</td><td class="n">€742.19</td></tr>
+      </tbody>
+    </table></div>
+    <p>With premium A the employer pays exactly half. With premium B the cap applies, so you pay the rest. This is why a tariff that fits your needs matters more than the most expensive one. For typical premiums by age, see <a href="/private-health-insurance-cost">what private health insurance costs</a>, or run your own numbers in the <a href="/private-health-insurance-calculator">private health insurance calculator</a>.</p>
+
+    <h2 id="what-counts">What counts as salary</h2>
+    <p>The threshold looks at your <strong>regular gross annual salary</strong>: the pay you can expect for the next twelve months under your contract. A fixed monthly salary, a contractual 13th month and holiday pay count. Overtime and one-off or purely variable bonuses generally do not. Your employer checks this when you start and at the end of each year. More detail is on the <a href="/private-health-insurance-salary-threshold">salary threshold page</a>.</p>
+
+    <h2 id="timing">When to switch: new job or raise</h2>
+    <h3>New job above the threshold</h3>
+    <p>If your new contract puts your expected annual salary above €84,150 from day one, you can choose private health insurance from your first working day. Many expats start this way. The steps are in <a href="/switching-from-public-to-private-health-insurance">switching from public to private health insurance</a>.</p>
+    <h3>A raise in your current job</h3>
+    <p>If a raise takes you over the threshold, you can usually leave public health insurance at the end of that calendar year. Your salary also has to be above the threshold for the following year. This is the year-end rule: the change takes effect on 1 January, and you have to cancel your public health insurance within your fund's notice period. Plan this in the autumn, so your private cover starts without a gap.</p>
+
+    <h2 id="life-changes">Parental leave, part-time and a salary drop</h2>
+    <p>Private health insurance is built for the long term, so think about life changes before you sign.</p>
+    <ul>
+      <li><strong>Parental leave:</strong> you normally stay privately insured. The premium keeps running. The employer subsidy is usually only paid while you receive salary, so check your own case first. See our page on <a href="/family-health-insurance-germany">family health insurance in Germany</a> for children and leave.</li>
+      <li><strong>Part-time:</strong> if your regular salary falls below the threshold, you can become compulsorily insured in public health insurance. In some cases you can apply for an exemption and stay private.</li>
+      <li><strong>Salary drop:</strong> the same rule applies. Under 55, a regular salary below the threshold generally means public health insurance again.</li>
+    </ul>
+    <p>If you want to compare both systems over the long run, read <a href="/private-vs-public-health-insurance-germany">private vs public health insurance</a>.</p>
+
+    <h2 id="age-55">What changes at 55</h2>
+    <p>From age 55 it gets much harder to return to public health insurance. If you were not publicly insured at any time in the last five years, you usually stay private even if your salary falls below the threshold. For many people this makes private health insurance a safe long-term choice, as long as they can carry the premium in older age.</p>
+
+    <h2 id="blue-card">Blue Card holders</h2>
+    <p>Many Blue Card holders are employees with a high salary, so private health insurance is often an option. Be careful with two limits: the minimum salary for the Blue Card and the income threshold for health insurance are not the same. Only the health insurance threshold of €84,150 decides whether you can choose private health insurance. If you are new to Germany, our page for <a href="/health-insurance-expats-germany">health insurance for expats</a> explains the first steps. For a wider overview, see <a href="/health-insurance-germany">health insurance in Germany</a>.</p>
+    <div class="box">
+      <p><strong>Not sure if private health insurance fits you?</strong> We look at your salary, plans and family situation and tell you honestly if private or public is better. The consultation is <a href="/free-consultation">free</a> and in English.</p>
+    </div>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

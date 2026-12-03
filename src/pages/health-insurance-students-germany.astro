@@ -1,0 +1,110 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: health insurance students germany
+// No student contribution amounts on purpose (set yearly, not verified for 2027).
+const toc = [
+  { id: 'public-student', label: 'Public student health insurance' },
+  { id: 'private-students', label: 'Private health insurance for students' },
+  { id: 'exemption', label: 'The exemption: apply within 3 months' },
+  { id: 'over-30', label: 'Students over 30 and after the 14th semester' },
+  { id: 'international', label: 'International students and the visa' },
+  { id: 'working-students', label: 'Working students (Werkstudent)' },
+  { id: 'language-courses', label: 'Language course and preparatory students' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'Is health insurance mandatory for students in Germany?', a: 'Yes. You need health insurance to enrol at a German university. Most students use public student health insurance, and some choose private health insurance instead.' },
+  { q: 'Can international students get private health insurance in Germany?', a: 'Yes. Students can ask their public health insurance fund for an exemption from compulsory student insurance and take private health insurance. You must decide at the start of your studies.' },
+  { q: 'How long do I have to apply for the exemption?', a: 'You have three months from your enrolment at university. The decision is binding for the whole time of your studies, so you cannot switch back to public student insurance later.' },
+  { q: 'Which health insurance is best for students in Germany?', a: 'It depends on your age, plans and budget. Public student insurance is simple and has a flat student rate. Private health insurance can offer better benefits and English-speaking support, but you commit for your studies and need to be sure you want that.' },
+  { q: 'What happens to my student health insurance when I turn 30?', a: 'Public student health insurance generally ends at the end of the semester in which you turn 30, or after the 14th subject semester. After that you pay a higher contribution as a voluntary member or choose private health insurance.' },
+  { q: 'Do working students need their own health insurance?', a: 'Yes, but a working student (Werkstudent) who works up to 20 hours a week during the semester usually stays in student health insurance. Work more than that and you may be treated as a regular employee.' },
+  { q: 'Can I use my insurance from home for my student visa in Germany?', a: 'Sometimes, for the visa application. For enrolment and your studies, you will normally need German public or private health insurance. Check what your embassy and your university accept.' },
+  { q: 'Is private health insurance cheaper for students?', a: 'Often it is for younger students, because the premium depends on your age and plan. Public student insurance has a flat rate, so compare both for your case. We do that for free.' },
+];
+---
+<LayoutV4
+  title="Health Insurance Students Germany: Public or Private"
+  description="Health insurance for students in Germany: public student cover, private options, the 3-month exemption and over-30 rules. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Health insurance for students', href: '/health-insurance-students-germany' }]}
+    tag="Students in Germany"
+    lede="<strong>Health insurance for students in Germany</strong> is compulsory. Most students use public student insurance, and some choose private health insurance. You have just three months after enrolment to decide, so here is what to know first."
+    facts={['Needed to enrol', '3 months to apply for the exemption', 'Special rules over 30']}
+    img="/images/photos/pillar-student-campus.webp"
+    imgAlt="International students walking together across a university campus in Germany"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Health insurance for students in Germany</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>You need health insurance to enrol. By default you join public student insurance.</li>
+        <li>You can ask for an <strong>exemption within 3 months of enrolment</strong> and take private health insurance. The choice is binding for your whole course of study.</li>
+        <li>Public student insurance usually ends at 30 or after the 14th semester. Then you pay more or go private.</li>
+      </ul>
+    </div>
+
+    <h2 id="public-student">Public student health insurance in Germany</h2>
+    <p>Students at German universities are insured by law in public health insurance (<em>studentische Krankenversicherung</em>). The student rate is a flat amount, not a share of your income. You get the same medical care as other members, and the fund includes long-term care insurance in its contribution.</p>
+    <ul>
+      <li>You choose a public health insurance fund and send the proof of insurance to your university.</li>
+      <li>The student rate usually applies until the end of the semester in which you turn 30, or until the 14th subject semester.</li>
+      <li>A partner or child can be covered through family insurance in some cases, depending on their income.</li>
+    </ul>
+    <p>For the basics of the system, read <a href="/health-insurance-germany">health insurance in Germany</a>.</p>
+
+    <h2 id="private-students">Private health insurance for students</h2>
+    <p>Students can opt out of the public system. Private health insurance for students is a full policy for residents, and the premium depends on your age and the plan you choose, not on a flat student rate. Many international students like it for these reasons:</p>
+    <ul>
+      <li>Appointments with a specialist such as an orthopaedist or cardiologist often come faster.</li>
+      <li>Treatment in English is easier to find.</li>
+      <li>You pick the benefits, for example dental or a single hospital room.</li>
+    </ul>
+    <p>There are trade-offs, and we tell you about them. You answer health questions when you apply. Premiums for each family member are separate. And you are bound by your choice for the length of your studies. Our <a href="/private-vs-public-health-insurance-germany">private vs public health insurance comparison</a> covers the long-term view.</p>
+
+    <h2 id="exemption">The exemption: apply within 3 months of enrolment</h2>
+    <p>To use private health insurance, you ask your public health insurance fund to release you from compulsory student insurance. In German this is the <em>Befreiung von der Versicherungspflicht</em>.</p>
+    <div class="box">
+      <p><strong>Deadline and effect.</strong> Apply within <strong>three months</strong> of your enrolment. If you miss the deadline, you stay in public student insurance. Once granted, the exemption is binding for <strong>the whole duration of your studies</strong>. You cannot change your mind half way, even if you switch subject.</p>
+    </div>
+    <p>Because the decision is final, speak to an adviser before you apply. We check your age, plans and budget and tell you honestly if public cover fits you better. After your studies, the usual rules apply: an employee below the <a href="/private-health-insurance-salary-threshold">income threshold of €84,150 (2027)</a> is compulsorily in public health insurance. See <a href="/private-health-insurance-eligibility">who can get private health insurance</a>.</p>
+
+    <h2 id="over-30">Students over 30 and after the 14th semester</h2>
+    <p>The student rate is not for ever. It generally ends:</p>
+    <ul>
+      <li>at the end of the semester in which you turn 30, or</li>
+      <li>after your 14th subject semester.</li>
+    </ul>
+    <p>In some cases, such as illness, caring for a child or a late start for a special reason, public health insurance can allow an extension. Without one, you have two paths. You can stay public as a voluntary member and pay a higher contribution based on a minimum income base. Or you can choose private health insurance.</p>
+    <p>If you are a student over 30, compare both. Private health insurance is often priced by age, so it is worth checking while you are still young. We compare insurers for you for free.</p>
+
+    <h2 id="international">International students and the visa</h2>
+    <p>If you come from outside the EU, your visa and your enrolment both need proof of health insurance.</p>
+    <ul>
+      <li><strong>Visa application:</strong> a travel or international policy is often accepted for the first entry. Check with your embassy.</li>
+      <li><strong>Enrolment:</strong> the university needs proof of public health insurance, or your exemption if you chose private.</li>
+      <li><strong>EU students:</strong> if you hold public health cover from an EU country, ask your German fund whether that cover is recognised. Many students still take German cover to avoid gaps.</li>
+    </ul>
+    <p>Do not rely on a travel policy for your studies. These products are built for short trips, and they are normally not accepted once you are enrolled and living here. If you plan to stay after graduation, read <a href="/health-insurance-expats-germany">expat health insurance in Germany</a>.</p>
+
+    <h2 id="working-students">Working students (Werkstudent)</h2>
+    <p>Many students work part time. If you work as a <em>Werkstudent</em> for up to 20 hours a week during the semester, you usually stay in student health insurance. Your employer does not pay a share of it. Work more hours during the semester, and you can be treated as a regular employee, which changes your insurance and your contributions.</p>
+    <p>Rules for small jobs and income limits change over time. Check them with your fund before you sign a contract. If you started a business or work as a freelancer next to your studies, see <a href="/health-insurance-freelancers-germany">health insurance for freelancers in Germany</a>.</p>
+
+    <h2 id="language-courses">Language course and preparatory students</h2>
+    <p>Language course students and applicants waiting for a place are not enrolled students, so they cannot use public student insurance. In many cases they need private health insurance or another policy that the visa office accepts. <!-- FACTCHECK: preparatory courses (Studienkolleg) treated like enrolled students by public funds, language-course-only students not; confirm current rules --> Students at a preparatory college (<em>Studienkolleg</em>) are often treated like enrolled students, but check this with your fund.</p>
+    <p>Once you are enrolled, you can usually move to student insurance, or use the exemption within the three-month window. <a href="/free-consultation">Get a free consultation</a> and we explain which route fits your course and visa.</p>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

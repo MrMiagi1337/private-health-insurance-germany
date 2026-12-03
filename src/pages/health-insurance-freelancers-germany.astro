@@ -1,0 +1,101 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: freelancer germany health insurance; secondary: freelance health insurance, health insurance for self employed
+// Figures 2027: BBG 76,500 (6,375/mo), min. assessment base 1,376.67/mo, 14.6 % / 14.0 %, avg additional 2.9 %.
+const toc = [
+  { id: 'no-threshold', label: 'Freelancers can choose private' },
+  { id: 'public-cost', label: 'Public health insurance for freelancers' },
+  { id: 'private-cost', label: 'Private health insurance for freelancers' },
+  { id: 'sick-pay', label: 'Sick pay (Krankentagegeld)' },
+  { id: 'ksk', label: 'Artists and the Künstlersozialkasse' },
+  { id: 'visa', label: 'Freelance visa proof of insurance' },
+  { id: 'switching-back', label: 'Switching back to public' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'Can a self-employed person get private health insurance in Germany?', a: 'Yes. Freelancers and self-employed people can choose private health insurance at any income. There is no salary threshold for them.' },
+  { q: 'How much is health insurance when you are self-employed?', a: 'In public health insurance you pay about 17.5 % of your income, between a minimum base of €1,376.67 and a maximum base of €6,375 a month in 2027. In private health insurance the premium depends on age, health and tariff, not on income.' },
+  { q: 'Is health insurance a business expense for freelancers?', a: 'Health and long-term care premiums are generally deductible as special expenses in your income tax return, not as a business expense. A tax adviser can tell you how it applies to you.' },
+  { q: 'Do I need sick pay as a freelancer?', a: 'You are not paid when you are ill, so sick pay (Krankentagegeld) replaces part of your income. Without it, a long illness can hit your finances hard. Choose the start day and amount to fit your savings.' },
+  { q: 'Can I switch from public to private health insurance as a freelancer?', a: 'Yes, in most cases you can switch once you are registered as self-employed. Your health answers at the application decide the terms, so apply before you cancel anything.' },
+  { q: 'Is private health insurance cheaper for freelancers?', a: 'It often is at higher incomes, because public health insurance charges a share of income up to the ceiling. At low or very uneven income, public health insurance can be safer. We compare both for your case for free.' },
+  { q: 'Does the freelance visa need private health insurance?', a: 'The visa needs proof of health insurance that covers you in Germany. Both public and private cover can work, depending on the authority, so confirm what your office accepts before you apply.' },
+  { q: 'Can I go back to public health insurance later?', a: 'Not simply because your income drops. You can usually return if you take an employed job below the income threshold. From age 55 returning is very limited.' },
+];
+---
+<LayoutV4
+  title="Freelancer Germany Health Insurance: Private or Public"
+  description="Freelancer Germany health insurance: choose private at any income, or public with a €1,376.67 minimum base in 2027. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'For freelancers', href: '/health-insurance-freelancers-germany' }]}
+    tag="Updated for 2027"
+    lede="<strong>Freelancer Germany health insurance</strong>: as a freelancer or self-employed person you can choose private health insurance at any income. Or you stay in public health insurance, where you pay on your income. Here are the costs, the risks and the rules."
+    facts={['No salary threshold', 'Public: min. base €1,376.67/mo', 'Free advice in English']}
+    img="/images/photos/pillar-selfemployed-studio.webp"
+    imgAlt="Freelancer working in a studio in Germany, comparing health insurance options"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Freelancer health insurance in Germany</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>Freelancers and self-employed people can choose private health insurance at <strong>any income</strong>.</li>
+        <li>Public health insurance is based on your income: minimum base <strong>€1,376.67</strong>, maximum base <strong>€6,375</strong> a month in 2027.</li>
+        <li>Private premiums depend on age, health and tariff, not on income. Plan for sick pay, because nobody pays you when you are ill.</li>
+      </ul>
+    </div>
+
+    <h2 id="no-threshold">Freelancers can choose private at any income</h2>
+    <p>Employees need to earn above €84,150 in 2027 to leave public health insurance. Freelancers do not. If you are registered as self-employed, you can choose <strong>freelance health insurance</strong> from the private market from day one. Your income does not matter for the right to choose, but your health answers matter for the terms.</p>
+    <p>This is why many freelancers look at private health insurance early. If you are an employee, see <a href="/private-health-insurance-employees-germany">private health insurance for employees</a> instead.</p>
+
+    <h2 id="public-cost">Health insurance for self-employed people in public cover</h2>
+    <p>If you stay in public health insurance as a self-employed person, you pay <strong>both shares</strong>, the employee and the employer part. Nobody splits the cost with you. The rate is based on your income, but with a floor and a ceiling.</p>
+    <ul>
+      <li>General rate <strong>14.6 %</strong> (14.0 % if you have no right to sick pay), plus the fund's additional rate, <strong>2.9 %</strong> on average.</li>
+      <li>Minimum assessment base: <strong>€1,376.67 a month</strong>. Even with low income you pay on at least this amount.</li>
+      <li>Maximum base: <strong>€6,375 a month</strong> (the contribution ceiling). Income above it is not charged.</li>
+    </ul>
+    <div class="tbl-wrap"><table class="tbl">
+      <thead><tr><th>2027, per month</th><th class="n">With sick pay (17.5 %)</th><th class="n">Without sick pay (16.9 %)</th><th class="n">Care insurance (3.6 %)</th></tr></thead>
+      <tbody>
+        <tr><td>Minimum, base €1,376.67</td><td class="n">€240.92</td><td class="n">€232.66</td><td class="n">€49.56</td></tr>
+        <tr><td>Maximum, base €6,375</td><td class="n">€1,115.63</td><td class="n">€1,077.38</td><td class="n">€229.50</td></tr>
+      </tbody>
+    </table></div>
+    <!-- FACTCHECK: Long-term care insurance rate 3.6 % (plus surcharge for childless people) assumed for 2027; verify against the official 2027 rate before publishing. -->
+    <p class="src">Calculated from the 2027 figures in the German Social Insurance Calculation Values Ordinance (Sozialversicherungs-Rechengrößenverordnung 2027). The additional rate differs by fund. The long-term care rate is an estimate: check the current rate with your fund. Childless people pay a higher care insurance rate.</p>
+    <p>Your fund sets the exact amount from your latest income tax assessment, so your contribution can change when your income does. That is the strong point of public health insurance: it falls when your income falls.</p>
+
+    <h2 id="private-cost">Private health insurance for self-employed people</h2>
+    <p>In private health insurance, the premium depends on your <strong>age, your health at the start and the tariff</strong> you choose. It does not depend on how much you earn. A good year and a bad year cost the same. You also pay the full premium yourself, because there is no employer share.</p>
+    <p>For many freelancers with a steady income, this is cheaper than public health insurance, and the cover is wider. For people with a low or uneven income, a fixed premium is a risk. We compare both honestly for your case. See <a href="/private-health-insurance-cost">what private health insurance costs</a> or use the <a href="/private-health-insurance-calculator">calculator</a>. If price is your first question, read about the <a href="/cheapest-health-insurance-germany">cheapest health insurance in Germany</a>.</p>
+
+    <h2 id="sick-pay">Sick pay (Krankentagegeld): the part freelancers forget</h2>
+    <p>When an employee is ill, the employer pays salary for six weeks, and then public health insurance pays sick pay. A freelancer gets nothing by default. If you cannot work for two months, your income stops while your rent and premium continue.</p>
+    <p><em>Krankentagegeld</em> is a daily payment that replaces part of your income when you are ill. You choose the amount and the day it starts. A later start day is cheaper, but you need savings to cover the gap. In public health insurance, you can pay the full rate to keep a right to sick pay, or take the reduced rate of 14.0 % and go without it. In private health insurance, sick pay is a separate part of your tariff, so make sure it is in your plan.</p>
+
+    <h2 id="ksk">Artists and the Künstlersozialkasse</h2>
+    <p>If you work as an artist or publicist, such as a writer, musician, designer or journalist, you may qualify for the <em>Künstlersozialkasse</em> (KSK). The KSK pays a share of your public health insurance, so your cost is close to that of an employee. These shares apply to public health insurance. Going private is possible under conditions, but then you give up the KSK share. Check your situation before you decide, and ask us if you are unsure.</p>
+
+    <h2 id="visa">Freelance visa: proof of insurance</h2>
+    <p>If you apply for a freelance or self-employed visa, the authority asks for proof that you are insured in Germany. You need cover that is valid from your first day in the country and that meets the office's rules. Requirements differ by office, so confirm the exact list before you apply. We can issue a confirmation of private cover you can attach to your application. If you are new to the country, start with <a href="/health-insurance-expats-germany">health insurance for expats</a>, or read <a href="/health-insurance-germany">health insurance in Germany</a> for the basics.</p>
+
+    <h2 id="switching-back">Switching back to public health insurance</h2>
+    <p>A drop in income alone does not take you back to public health insurance. In most cases you return if you take an employed job with a salary below the income threshold. From age 55 returning is very limited. So choose private health insurance only if you can carry the premium over many years, including slow months. If you want the full pros and cons, see <a href="/private-vs-public-health-insurance-germany">private vs public health insurance</a> and <a href="/switching-from-public-to-private-health-insurance">switching from public to private</a>.</p>
+    <div class="box">
+      <p><strong>Not sure which fits your income?</strong> Tell us how you work and what you earn. We compare private and public for you, and we say so if public is the better choice. The consultation is <a href="/free-consultation">free</a> and in English. Students who also freelance can read about <a href="/health-insurance-students-germany">health insurance for students</a>.</p>
+    </div>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>

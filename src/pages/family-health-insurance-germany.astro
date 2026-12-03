@@ -1,0 +1,92 @@
+---
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import PageHero from '../components/v4/PageHero.astro';
+import Article from '../components/v4/Article.astro';
+import Faq from '../components/v4/Faq.astro';
+import CtaBento from '../components/v4/CtaBento.astro';
+
+// Primary keyword: family health insurance germany; secondary: family insurance germany, private health insurance children, parental leave, maternity
+const toc = [
+  { id: 'public-family', label: 'Public family insurance' },
+  { id: 'private-family', label: 'Private: one contract per person' },
+  { id: 'mixed', label: 'One parent private, one public' },
+  { id: 'pregnancy', label: 'Pregnancy and maternity' },
+  { id: 'newborn', label: 'Newborn cover' },
+  { id: 'parental-leave', label: 'Parental leave' },
+  { id: 'when-private', label: 'When private makes sense for families' },
+  { id: 'faq', label: 'FAQ' },
+];
+
+const faq = [
+  { q: 'Is family insurance free in Germany?', a: 'In public health insurance, a spouse and children can be co-insured at no extra cost if their own income stays under a low monthly limit. In private health insurance every family member has their own contract and premium.' },
+  { q: 'How much does private health insurance for children cost?', a: 'Children\'s premiums are comparatively low and depend on the tariff and the child\'s age. Ask for a quote for your family so you see the exact amount.' },
+  { q: 'Can my child be insured in public health insurance if I am private?', a: 'If the other parent is public, the child can often be co-insured free. The exception is when you are married, you earn more than the public parent and your income is above the income threshold. Then the child needs its own cover.' },
+  { q: 'Is a newborn covered in private health insurance?', a: 'Yes. A newborn can usually be added to a parent\'s private tariff without a health check, if you register the baby within two months of birth and the parent has been insured long enough. Check your tariff terms in advance.' },
+  { q: 'Is pregnancy covered in private health insurance?', a: 'Yes, tariffs cover prenatal care, birth and postnatal care. Many have waiting periods for maternity, so it is wise to sign up well before you plan a pregnancy.' },
+  { q: 'What happens to my health insurance on parental leave?', a: 'If you are private, you normally stay private and keep paying the premium. If you are public, your cover continues as well. Details depend on your contract and your employer, so ask before you go on leave.' },
+  { q: 'Is private health insurance worth it for a family?', a: 'It can be, if one earner is above the income threshold and the family wants wider cover. With a low income and several children, public family insurance can be cheaper. We compare both for free.' },
+];
+---
+<LayoutV4
+  title="Family Health Insurance Germany: Private vs Public"
+  description="Family health insurance in Germany: free co-insurance in public, own contracts in private, pregnancy, newborns, parental leave. Free advice in English."
+>
+  <PageHero
+    crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'For families', href: '/family-health-insurance-germany' }]}
+    tag="Updated for 2027"
+    lede="<strong>Family health insurance in Germany</strong> works differently in the two systems. Public health insurance can cover your spouse and children for free. Private health insurance gives every family member their own contract. Here is how that plays out for pregnancy, newborns and parental leave."
+    facts={['Public: co-insurance for free', 'Private: own contract each', 'Free advice in English']}
+    img="/images/photos/pillar-family-park.webp"
+    imgAlt="Parents with a child in a park in Germany, looking at family health insurance options"
+    secondary={{ label: 'Check your eligibility', href: '/private-health-insurance-eligibility' }}
+  >Family health insurance in Germany</PageHero>
+
+  <Article toc={toc}>
+    <div class="tldr">
+      <b>In short</b>
+      <ul>
+        <li>In public health insurance, a spouse and children can be co-insured for free if their own income is low.</li>
+        <li>In private health insurance, every family member has their own contract and premium. Children's premiums are comparatively low.</li>
+        <li>If you are married and the higher earner is private and above the threshold, the children cannot be co-insured free in the other parent's public cover.</li>
+      </ul>
+    </div>
+
+    <h2 id="public-family">Public family insurance (Familienversicherung)</h2>
+    <p>In public health insurance, your spouse and your children can be covered at no extra cost under the family insurance. The rule is that their own regular income stays under <strong>€590 a month in 2027</strong> (one seventh of the monthly reference value of €4,130). Mini-jobs have their own, slightly higher limit. Children are usually covered until age 18, and longer in some cases such as school, study or training.</p>
+    <p>For a family with one earner and several children, this is a strong point. You pay one contribution, based on the earner's income, and everyone else is covered. See <a href="/private-vs-public-health-insurance-germany">private vs public health insurance</a> for the full comparison.</p>
+
+    <h2 id="private-family">Private: every family member has their own contract</h2>
+    <p>Private health insurance has no free co-insurance. Each person, adult or child, has their own contract and their own premium. The premium does not depend on income. It depends on age, health at the start and the tariff.</p>
+    <p>The good news is that <strong>premiums for children are comparatively low</strong>, because children cost less in medical care. The exact amount depends on the family, so use the <a href="/private-health-insurance-calculator">calculator</a> or ask us for a family quote. General figures are on <a href="/private-health-insurance-cost">what private health insurance costs</a>.</p>
+
+    <h2 id="mixed">One parent private, one public</h2>
+    <p>Mixed families are common. The rules for the children depend on income and marriage.</p>
+    <ul>
+      <li>If the <strong>higher earner is private</strong> and above the income threshold, and the parents are <strong>married</strong>, the children <strong>cannot be co-insured free</strong> in the other parent's public health insurance. They need their own cover, usually private.</li>
+      <li>If the public parent earns more, or the privately insured parent is below the threshold, the children can often join the public family insurance.</li>
+      <li>Unmarried parents have different rules, so check your case.</li>
+    </ul>
+    <p>Because this is easy to get wrong, we check it with you before anyone signs a contract. For the threshold, see the <a href="/private-health-insurance-salary-threshold">private health insurance salary threshold</a>.</p>
+
+    <h2 id="pregnancy">Pregnancy and maternity cover</h2>
+    <p>Private tariffs cover pregnancy checks, birth and the care after birth. Public health insurance covers these too, mostly at no cost to you. The main point in private health insurance is the <strong>waiting period</strong>: many tariffs only pay for maternity after a waiting time. This is why you should sign a contract well before you plan a pregnancy. A pregnancy that has already started is rarely insurable as a new application.</p>
+    <p>If you are new to the country and expecting, tell us early. We check what is possible in your situation. Our page for <a href="/health-insurance-expats-germany">health insurance for expats</a> covers the first steps in Germany.</p>
+
+    <h2 id="newborn">Newborn cover without a health check</h2>
+    <p>For private health insurance, there is a protective rule for babies. A newborn can usually be added to a parent's private tariff <strong>without a health check</strong>, if you register the baby with the insurer <strong>within two months of the birth</strong>, and the parent has been insured long enough. The baby then gets cover in the same range as the parent's tariff, even if it is born with an illness. Keep to the two-month deadline, and ask your insurer about your tariff terms before the birth.</p>
+
+    <h2 id="parental-leave">Parental leave (Elternzeit)</h2>
+    <p>On parental leave, privately insured employees normally keep their private health insurance. The premium continues. The employer subsidy is usually only paid while you receive salary, so it may stop during unpaid leave. Parental allowance (<em>Elterngeld</em>) does not change which system you are in. Talk to us before the leave starts, so there are no surprises. For employees in general, see <a href="/private-health-insurance-employees-germany">private health insurance for employees</a>.</p>
+
+    <h2 id="when-private">When private makes sense for families and when not</h2>
+    <p><strong>Private often fits when</strong> one parent earns above the income threshold or is self-employed, the family wants wider cover and shorter waits, and the household income is stable. See also <a href="/health-insurance-freelancers-germany">health insurance for freelancers</a>.</p>
+    <p><strong>Public often fits when</strong> one earner supports many children and the budget is tight, or income is low or uneven. Free family insurance is hard to beat in that case. Switching back from private to public is limited, so think about the long term before you choose.</p>
+    <p>We do not push private health insurance on families it does not suit. Tell us your situation, and we compare both for you. For an overview of the system, see <a href="/health-insurance-germany">health insurance in Germany</a>.</p>
+    <div class="box">
+      <p><strong>Want a family quote?</strong> We show you what each person would pay, and if public family insurance is the better choice, we tell you. The consultation is <a href="/free-consultation">free</a> and in English.</p>
+    </div>
+  </Article>
+
+  <Faq items={faq} />
+  <CtaBento />
+</LayoutV4>
