@@ -1,0 +1,82 @@
+{
+  "slug": "beitragsentlastung-im-alter",
+  "term": "Beitragsentlastung im Alter",
+  "en": "Premium relief in old age",
+  "title": "Beitragsentlastung im Alter: Lower Premiums at 65+",
+  "description": "Beitragsentlastung im Alter lowers private health insurance premiums in retirement through four built-in rules and an optional tariff. Free advice.",
+  "short": "Beitragsentlastung im Alter means lower private health insurance premiums in retirement. Built-in rules use your ageing provision and the 10% surcharge to ease premiums from 65, and an optional tariff can add more relief.",
+  "keyFacts": [
+    "Built-in mechanisms are set in §§ 149 and 150 VAG and apply to full private tariffs.",
+    "The 10% surcharge from age 21 to 60 is used from 65 to limit premium increases.",
+    "Unused amounts are used for premium reductions from age 80.",
+    "Pensioners with private insurance receive a subsidy from the pension insurer, capped at half of the real premium (§ 106 SGB VI).",
+    "An optional Beitragsentlastungstarif costs more now and lowers premiums later."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "h": "Why premiums can ease in retirement",
+      "html": "<p>Many people expect private premiums to climb with age. The law builds in several brakes. Together they limit increases and in some cases reduce the premium. How much you gain depends on your tariff and how long you have been insured. See also <a href=\"/guides/private-health-insurance-in-retirement-germany\">private health insurance in retirement</a>.</p>"
+    },
+    {
+      "id": "mechanisms",
+      "h": "Four built-in mechanisms",
+      "html": "<ol><li><strong>The 10% surcharge.</strong> The <a href=\"/glossary/gesetzlicher-zuschlag\">gesetzlicher Zuschlag</a> is charged until the year you turn 60 and credited to your <a href=\"/glossary/altersrueckstellung\">ageing provision</a>.</li><li><strong>Annual credits.</strong> Under § 150 VAG, insurers credit the surcharge share in full each year until the end of the business year you turn 65. For other policyholders, a share of the remaining amount is credited directly.</li><li><strong>Use from 65.</strong> From age 65 the credited amounts are used to fund premium increases, in whole or in part.</li><li><strong>Interest-based refund.</strong> Surplus interest income is set aside for policyholders over 65 and used within three years to avoid or limit increases or to reduce premiums.</li></ol><p>Unused amounts go to premium reductions when you turn 80.</p>"
+    },
+    {
+      "id": "combined",
+      "h": "The combined effect",
+      "html": "<p>Over time the brakes add up: you pay the surcharge for decades, the provision grows, and the amounts are released when increases would hurt most. Insurers can still raise premiums for medical cost inflation, see <a href=\"/glossary/beitragsanpassung\">Beitragsanpassung</a>. These rules slow the rise. They do not freeze it.</p>"
+    },
+    {
+      "id": "pension-subsidy",
+      "h": "Subsidy in retirement",
+      "html": "<p>If you are privately insured and draw a pension, the pension insurer pays a subsidy: half of the general rate plus half of the average additional rate on your pension payout, capped at half of your actual health insurance costs. For illustration, with the general rate of 14.6% and the average additional rate of 2.9% (2026 and 2027) and a pension of EUR 2,000 a month, the calculation gives 8.75%, or EUR 175, provided that is below half of your real premium.</p>"
+    },
+    {
+      "id": "optional",
+      "h": "The optional add-on tariff",
+      "html": "<p>A Beitragsentlastungstarif is an add-on to your private tariff:</p><ul><li>You pay an extra premium during your working life, often until 65.</li><li>The extra money builds a reserve.</li><li>From retirement, your total premium is reduced by an agreed amount.</li></ul><p>The employer subsidy covers it while you work, see <a href=\"/glossary/arbeitgeberzuschuss\">Arbeitgeberzuschuss</a>. Ask your tax adviser about the tax effect.</p>"
+    },
+    {
+      "id": "worth-it",
+      "h": "Is it worth it",
+      "html": "<p>Four things decide:</p><ul><li>How long you will stay in Germany. Short stays rarely benefit.</li><li>Whether you can afford the extra premium now.</li><li>Your expected pension, because lower income means a lower subsidy.</li><li>Whether you would rather save the money yourself.</li></ul><p>The relief is not a guarantee of low premiums, only a reduction compared with the same tariff without it.</p><p>A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can premiums still rise after 65?",
+      "a": "Yes. The mechanisms limit increases, but insurers can still adjust premiums when medical costs or life expectancy change."
+    },
+    {
+      "q": "Do I need the optional tariff?",
+      "a": "No. The built-in mechanisms apply to full private tariffs. The add-on is a choice and mainly suits people who plan to stay for decades."
+    }
+  ],
+  "related": [
+    "gesetzlicher-zuschlag",
+    "altersrueckstellung",
+    "beitragsanpassung",
+    "steuerliche-absetzbarkeit",
+    "arbeitgeberzuschuss"
+  ],
+  "sources": [
+    {
+      "name": "§ 149 VAG, Beitragszuschlag",
+      "url": "https://www.gesetze-im-internet.de/vag_2016/__149.html"
+    },
+    {
+      "name": "§ 150 VAG, Prämienermäßigung",
+      "url": "https://www.gesetze-im-internet.de/vag_2016/__150.html"
+    },
+    {
+      "name": "§ 106 SGB VI, Zuschuss zur Krankenversicherung",
+      "url": "https://www.gesetze-im-internet.de/sgb_6/__106.html"
+    },
+    {
+      "name": "Bundesgesundheitsministerium, Zusatzbeitragssatz 2027",
+      "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+    }
+  ]
+}

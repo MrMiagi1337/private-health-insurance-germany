@@ -1,0 +1,74 @@
+{
+  "slug": "krankenzusatzversicherung",
+  "term": "Krankenzusatzversicherung",
+  "en": "Supplementary health insurance",
+  "title": "Krankenzusatzversicherung: Supplementary Insurance",
+  "description": "Krankenzusatzversicherung adds dental, hospital and outpatient extras to public health insurance. See the main types and how to choose. Free advice.",
+  "short": "A Krankenzusatzversicherung is a private add-on for people in public health insurance. It pays for extras the public system covers only partly, such as dental work, hospital upgrades or glasses.",
+  "keyFacts": [
+    "It sits on top of public insurance and does not replace it.",
+    "Common types: dental, hospital (private room, chief physician), outpatient extras, and long-term care.",
+    "Insurers usually ask health questions and may set waiting periods. Rules differ by tariff.",
+    "Premiums depend on age, health and the benefits you pick. Ask for quotes.",
+    "Full private health insurance is a different product and replaces public health insurance."
+  ],
+  "sections": [
+    {
+      "id": "add-on-vs-full",
+      "h": "Add-on or full private insurance",
+      "html": "<p>With a supplement you stay in public insurance and buy extra benefits. With full private health insurance you leave the public system. The two are not the same, so compare them as shown in <a href=\"/private-vs-public-health-insurance-germany\">private vs public health insurance</a>. Add-ons often come with a <a href=\"/glossary/gesundheitspruefung\">health assessment</a> and a <a href=\"/glossary/wartezeit\">waiting period</a>.</p>"
+    },
+    {
+      "id": "types",
+      "h": "Coverage types",
+      "html": "<h3>Dental</h3><ul><li>Top-ups for crowns, bridges and implants after the public fund pays its share.</li></ul><h3>Hospital</h3><ul><li>Single or double room and treatment by the chief physician.</li></ul><h3>Outpatient</h3><ul><li>Glasses, hearing aids and some alternative practitioners. Reimbursement tariffs can bring public patients closer to private patients in the outpatient field.</li></ul><p>Ask for exact benefit tables, because tariffs differ a lot.</p>"
+    },
+    {
+      "id": "care",
+      "h": "Long-term care add-ons",
+      "html": "<p>The statutory care insurance often does not cover the full cost of care. A long-term care add-on, such as a daily allowance tariff, pays an agreed amount. Compare it with the <a href=\"/glossary/pflegepflichtversicherung\">compulsory long-term care insurance</a>.</p>"
+    },
+    {
+      "id": "profiles",
+      "h": "Module combinations for two profiles",
+      "html": "<ul><li>A single expat on public insurance who mainly worries about dental bills: a dental module, maybe outpatient extras.</li><li>A family with children: dental and outpatient modules, and a hospital module if a private room matters.</li></ul><p>Pick modules for the risks you actually face, and do not pay for features you will not use.</p>"
+    },
+    {
+      "id": "supplement-vs-full",
+      "h": "Supplement or full private health insurance",
+      "html": "<h3>When a supplement fits</h3><p>You are below the threshold, or you want to stay public for family co-insurance. See <a href=\"/glossary/familienversicherung\">Familienversicherung</a>.</p><h3>When full cover fits</h3><p>You are above the threshold and want to compare on price and benefits, see our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a>. After joining, features such as <a href=\"/glossary/nachversicherungsgarantie\">the right to add cover later</a> may matter.</p><p>A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I get a supplement with a pre-existing condition?",
+      "a": "Possibly, but insurers may exclude the condition, add a surcharge or decline. Tell the truth in the health questions."
+    },
+    {
+      "q": "Does a supplement make me privately insured?",
+      "a": "No. You remain a member of your public fund. The supplement only adds benefits."
+    }
+  ],
+  "related": [
+    "gesundheitspruefung",
+    "wartezeit",
+    "nachversicherungsgarantie",
+    "pflegepflichtversicherung",
+    "gesetzliche-krankenversicherung",
+    "familienversicherung"
+  ],
+  "sources": [
+    {
+      "name": "PKV-Verband, Vorsorgen mit der Pflegezusatzversicherung",
+      "url": "https://www.pkv.de/wissen/pflegepflichtversicherung/vorsorgen-mit-der-pflegezusatzversicherung/"
+    },
+    {
+      "name": "PKV-Verband, Zahnzusatzversicherung",
+      "url": "https://www.pkv.de/verband/presse/meldungen/starker-zuwachs-178-millionen-deutsche-haben-eine-zahnzusatzversicherung/"
+    },
+    {
+      "name": "PKV-Verband, Zusatzschutz",
+      "url": "https://www.pkv.de/verband/presse/meldungen/zusatzschutz-boomt-pkv-legt-deutlich-zu/"
+    }
+  ]
+}

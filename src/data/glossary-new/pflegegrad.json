@@ -1,0 +1,112 @@
+{
+  "slug": "pflegegrad",
+  "term": "Pflegegrad",
+  "en": "Care level",
+  "title": "Pflegegrad: Care Levels 1 to 5 Explained",
+  "description": "A Pflegegrad (care level 1 to 5) sets your long-term care benefits in Germany. See how it is scored, who assesses it and how private insurance fits.",
+  "short": "A Pflegegrad is the care level, from 1 to 5, that sets which long-term care benefits you receive in Germany. It is based on a points score for how independent you are. The same system applies to public and private insurance, but a different assessor checks you.",
+  "keyFacts": [
+    "Five grades exist. Grade 1 is the lowest need, grade 5 the highest (§ 15 SGB XI).",
+    "The grade comes from a score of 0 to 100 points across six areas of daily life.",
+    "Public insurance uses the Medizinischer Dienst; private insurance uses independent medical assessors.",
+    "Care insurance is a partial benefit. It rarely covers the full cost of care.",
+    "You usually need two years of care insurance in the last ten years before you can claim (§ 33 SGB XI)."
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "h": "What a Pflegegrad is",
+      "html": "<p>A Pflegegrad is the official care level that decides what you receive from the long-term care insurance (<a href=\"/glossary/pflegepflichtversicherung\">Pflegepflichtversicherung</a>). It replaced the old three-step care system in 2017 and looks at how independent you are, not only at physical limits. People with dementia or mental health needs are assessed on the same scale as people with physical needs.</p><p>There are five grades. Grade 1 means minor limits on independence, grade 2 significant limits, grade 3 severe limits, grade 4 the most severe limits and grade 5 the most severe limits with special demands on care. The law sets the points ranges, so the grade is not a negotiation: it follows from the score.</p>"
+    },
+    {
+      "id": "scoring",
+      "h": "How the points score becomes a grade",
+      "html": "<p>An assessor visits you, usually at home, and scores six areas. Five of them count towards the total, with these weightings under § 15 SGB XI:</p><ol><li>Self-care, such as washing, dressing and eating: 40%.</li><li>Coping with illness- or therapy-related demands, such as medication or doctor visits: 20%.</li><li>Mobility: 10%.</li><li>Cognitive and communication skills, together with behaviour and psychological problems (the higher of the two counts): 15%.</li><li>Organising daily life and social contacts: 15%.</li></ol><p>The weighted result is a score of 0 to 100. Grade 1 starts at 12.5 points, grade 2 at 27, grade 3 at 47.5, grade 4 at 70 and grade 5 at 90. Some special care situations can lead to grade 5 even below 90 points.</p>"
+    },
+    {
+      "id": "assessor",
+      "h": "Who assesses you: public versus private insurance",
+      "html": "<ul><li><strong>Public health insurance:</strong> the care fund asks the Medizinischer Dienst (MD) to assess you.</li><li><strong>Private health insurance:</strong> your insurer commissions an independent medical assessor, usually through Medicproof. The scoring method is the same.</li></ul><p>Both routes apply the same law. If you disagree with the grade, you can object in writing within the deadline in the decision letter. Ask for the assessment report, because it shows your points per area.</p>"
+    },
+    {
+      "id": "benefits",
+      "h": "What you receive per grade",
+      "html": "<p>Benefits depend on how you are cared for. These are the monthly amounts for home care, as set in the statute and unchanged for 2026:</p><ul><li><strong>Care allowance (Pflegegeld)</strong>, if family or friends care for you: EUR 347 (grade 2), EUR 599 (grade 3), EUR 800 (grade 4), EUR 990 (grade 5).</li><li><strong>Care in kind (Pflegesachleistung)</strong>, if a nursing service cares for you, as a maximum value: EUR 796 (grade 2), EUR 1,497 (grade 3), EUR 1,859 (grade 4), EUR 2,299 (grade 5).</li><li><strong>Relief amount:</strong> up to EUR 131 a month for people receiving care at home, for approved support services.</li></ul><p>Grade 1 brings no care allowance, but you can use the relief amount and other limited benefits. Nursing homes have their own flat amounts per grade. You can also combine allowance and in-kind care. A care reform was still in parliament in December 2026 and may change some benefits from 2027, so check the amounts that apply when you claim.</p>"
+    },
+    {
+      "id": "timing",
+      "h": "Apply early: benefits start at the application",
+      "html": "<p><strong>Tip:</strong> benefits are paid from the date you apply, not from the date your need began (§ 33 SGB XI). If you or a family member needs more help, apply now and do not wait for a hospital discharge or a crisis. Keep a short diary of daily help needs before the visit, because assessors often see you on a good day.</p>"
+    },
+    {
+      "id": "waiting",
+      "h": "The two-year rule for newcomers",
+      "html": "<p>To claim care benefits you need at least two years of membership in care insurance, or family insurance, within the ten years before you apply. Time in German private care insurance counts. If you have just moved to Germany, check how this affects you. It is one more reason to arrange your <a href=\"/health-insurance-germany\">health insurance in Germany</a> from day one and to keep it without gaps.</p>"
+    },
+    {
+      "id": "younger-people",
+      "h": "Care needs at a younger age and private insurance",
+      "html": "<p>A Pflegegrad is not only for older people. An accident, a serious illness or a disability can create care needs at 35 as well as at 85. Private insurers must accept you into care insurance and cannot refuse or withdraw from it (§ 110 SGB XI), and they cannot exclude existing conditions there. Its benefits must be equal in kind and amount to the public ones. In the first years your care premium can still reflect your health, but after five years of private health or care cover it may not exceed the maximum contribution in public care insurance (§ 110 Abs. 3 SGB XI).</p>"
+    },
+    {
+      "id": "gap",
+      "h": "The funding gap and extra insurance",
+      "html": "<p>Care insurance pays a fixed amount per grade. Nursing home costs and intensive home care often exceed it, and you or your family pay the difference. A supplementary policy, such as a daily care benefit (Pflegetagegeld), pays out a fixed sum per day once you reach a grade. These policies ask health questions, so they are easier to get when you are younger and have no care need. A <a href=\"/free-consultation\">free consultation</a> explains which options fit your age and budget. Our <a href=\"/guides/private-health-insurance-in-retirement-germany\">retirement guide</a> shows the longer-term picture.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I get a Pflegegrad automatically?",
+      "a": "No. You must apply to your care insurer, who then arranges an assessment. Benefits start from the application date."
+    },
+    {
+      "q": "Is the Pflegegrad the same in public and private insurance?",
+      "a": "The grades, the points scale and the benefit amounts are equal in kind. Only the assessor differs: the Medizinischer Dienst for public insurance, independent assessors for private insurance."
+    },
+    {
+      "q": "Can the grade change later?",
+      "a": "Yes. If your needs grow, you can apply for a reassessment. Grades can also be set for a limited period and then reviewed."
+    }
+  ],
+  "related": [
+    "pflegepflichtversicherung",
+    "krankentagegeld",
+    "versicherungspflicht",
+    "gesundheitspruefung",
+    "private-krankenversicherung"
+  ],
+  "sources": [
+    {
+      "name": "§ 15 SGB XI, Pflegegrade und Gewichtung",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__15.html"
+    },
+    {
+      "name": "§ 18 SGB XI, Verfahren zur Feststellung der Pflegebedürftigkeit",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__18.html"
+    },
+    {
+      "name": "§ 33 SGB XI, Leistungsvoraussetzungen und Vorversicherungszeit",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__33.html"
+    },
+    {
+      "name": "§ 36 SGB XI, Pflegesachleistung",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__36.html"
+    },
+    {
+      "name": "§ 37 SGB XI, Pflegegeld",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__37.html"
+    },
+    {
+      "name": "§ 45b SGB XI, Entlastungsbetrag",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__45b.html"
+    },
+    {
+      "name": "§ 110 SGB XI, private Pflege-Pflichtversicherung",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__110.html"
+    },
+    {
+      "name": "BMG, Leistungsansprüche der Versicherten im Jahr 2026",
+      "url": "https://www.bundesgesundheitsministerium.de/fileadmin/Dateien/3_Downloads/P/Pflegeversicherung_Leistungsbeitraege/Uebersicht_Leistungsbetraege_2026.pdf"
+    }
+  ]
+}

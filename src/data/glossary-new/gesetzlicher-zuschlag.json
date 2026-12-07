@@ -1,0 +1,84 @@
+{
+  "slug": "gesetzlicher-zuschlag",
+  "term": "Gesetzlicher Zuschlag",
+  "en": "Statutory 10% surcharge",
+  "title": "Gesetzlicher Zuschlag: The 10% Private Surcharge",
+  "description": "The gesetzlicher Zuschlag adds 10% to private health premiums from age 21 to 60 to ease premiums in old age. See who pays, when it ends and free advice.",
+  "short": "The gesetzlicher Zuschlag is a 10% surcharge on your private health insurance premium, required by law. It is charged until the year you turn 60 and goes into your ageing provision to limit premium increases in old age.",
+  "keyFacts": [
+    "Legal basis: § 149 VAG. The surcharge is 10% of the annual gross premium (after Zillmerung).",
+    "It starts at the latest in the calendar year after your 21st birthday and ends in the calendar year you turn 60.",
+    "The money is credited every year to your ageing provision and used to ease premiums in old age.",
+    "It does not apply to the Notlagentarif or to fixed-term tariffs.",
+    "Your employer's subsidy also covers the surcharge."
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "h": "What the surcharge is for",
+      "html": "<p>Private premiums are calculated so that part of them builds <a href=\"/glossary/altersrueckstellung\">ageing provision</a>. The legislator added a further 10% so that premiums rise less in old age. The amount is shown on your invoice as \"gesetzlicher Zuschlag\". Read about its effect in <a href=\"/glossary/beitragsentlastung-im-alter\">Beitragsentlastung im Alter</a>.</p>"
+    },
+    {
+      "id": "who",
+      "h": "Who is affected",
+      "html": "<ul><li>Everyone with a full private health insurance tariff between the ages in the rule.</li><li>Employees and the self-employed alike, whatever their nationality.</li><li>Not people in the <a href=\"/glossary/notlagentarif\">Notlagentarif</a>, and not fixed-term tariffs.</li></ul>"
+    },
+    {
+      "id": "scope",
+      "h": "What the charge covers",
+      "html": "<p>The surcharge is calculated on the annual gross premium after Zillmerung, a term from life insurance accounting for acquisition costs. In practice you do not calculate it yourself: your insurer shows it as a separate line next to your premium.</p>"
+    },
+    {
+      "id": "end-date",
+      "h": "When it ends",
+      "html": "<p>It no longer applies from the start of the calendar year of your 60th birthday, so the exact birthday date does not matter. If you turn 60 in March, you still pay it until 31 December of that year. If you start a tariff after your 21st birthday, it begins from the start.</p>"
+    },
+    {
+      "id": "example",
+      "h": "A euro example",
+      "html": "<p>For illustration only: if the relevant annual gross premium were EUR 3,600, the surcharge would be EUR 360 a year, or EUR 30 a month. Your invoice shows the true figure.</p>"
+    },
+    {
+      "id": "effects",
+      "h": "Effects on subsidy, tax and switching",
+      "html": "<ul><li>Subsidy: an employer subsidy covers the surcharge as part of your premium, see <a href=\"/glossary/arbeitgeberzuschuss\">Arbeitgeberzuschuss</a>.</li><li>Tax: ask your tax adviser how the surcharge is treated in your <a href=\"/glossary/steuerliche-absetzbarkeit\">tax deduction</a>.</li><li>Switching: the surcharge is credited to your ageing provision, so ask how much moves with you when you <a href=\"/glossary/anbieterwechsel\">change insurer</a>.</li></ul>"
+    },
+    {
+      "id": "retirement",
+      "h": "How you get it back in retirement",
+      "html": "<p>Under § 150 VAG, the credited amounts are used from age 65 to limit premium increases, in full or in part. Unused amounts go to premium reductions from age 80. That is why the surcharge pays off most for people who stay in the same tariff for a long time. If you expect to leave Germany soon, discuss this with an adviser.</p><p>Already insured and unsure whether your invoice is correct? A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I pay the surcharge if I am older than 60?",
+      "a": "No. It ends in the calendar year you turn 60, so people who start a policy after that age usually do not pay it."
+    },
+    {
+      "q": "Is the surcharge optional?",
+      "a": "No, it is required by § 149 VAG for the tariffs it applies to."
+    }
+  ],
+  "related": [
+    "altersrueckstellung",
+    "beitragsentlastung-im-alter",
+    "arbeitgeberzuschuss",
+    "steuerliche-absetzbarkeit",
+    "notlagentarif",
+    "anbieterwechsel"
+  ],
+  "sources": [
+    {
+      "name": "§ 149 VAG, Beitragszuschlag",
+      "url": "https://www.gesetze-im-internet.de/vag_2016/__149.html"
+    },
+    {
+      "name": "§ 150 VAG, Prämienermäßigung",
+      "url": "https://www.gesetze-im-internet.de/vag_2016/__150.html"
+    },
+    {
+      "name": "PKV-Verband, Private Krankenversicherung für Arbeitnehmer",
+      "url": "https://www.pkv.de/themen/krankenversicherung/so-funktioniert-die-pkv/private-krankenversicherung-arbeitnehmer/"
+    }
+  ]
+}

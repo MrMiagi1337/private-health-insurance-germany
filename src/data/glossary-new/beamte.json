@@ -1,0 +1,87 @@
+{
+  "slug": "beamte",
+  "term": "Beamte",
+  "en": "Civil servants",
+  "title": "Beamte: Civil Servant Health Insurance in Germany",
+  "description": "Beamte get Beihilfe, so they insure only the rest privately. See Beihilfe rates, the opening scheme, state lump sums and police rules. Free advice.",
+  "short": "Beamte are German civil servants. They are exempt from compulsory public health insurance and receive Beihilfe, a state share of medical costs. Most insure the remaining part with a private health insurance tariff.",
+  "keyFacts": [
+    "Beamte are exempt from compulsory public insurance if their service rules grant sick pay plus Beihilfe or Heilfürsorge (§ 6 SGB V).",
+    "Beihilfe pays 50% for the civil servant, 70% for pensioners, for spouses and for civil servants with two or more eligible children, and 80% for children (federal rules, § 46 BBhV).",
+    "Private health insurance covers the remaining share, so premiums are lower than a full tariff.",
+    "An opening scheme lets new civil servants join private health insurance without a refusal for health reasons if they apply within six months.",
+    "Several states offer a lump-sum Beihilfe for those who prefer public insurance. Rules differ by state."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "h": "Who counts as a Beamter",
+      "html": "<p>The term covers civil servants of the federal government, the states and municipalities. Judges follow similar rules. Soldiers have their own status and receive free military medical care, see below. Employees of public bodies who are not Beamte follow the normal employee rules. If you work for the state as an employee, see <a href=\"/private-health-insurance-employees-germany\">private health insurance for employees</a> instead. Whether you can become a Beamter depends on the service rules of your employer, so check before you plan around it.</p>"
+    },
+    {
+      "id": "beihilfe",
+      "h": "How Beihilfe and private insurance fit together",
+      "html": "<p>Beihilfe reimburses a fixed share of approved medical bills. Under the federal ordinance the rates are:</p><ul><li>50% for the civil servant.</li><li>70% for pensioners, for spouses, and for civil servants with two or more eligible children.</li><li>80% for children.</li></ul><p>A private tariff pays the rest, so you are covered to 100% in total. Because of this, your premium is lower than for full cover. The <a href=\"/glossary/kostenerstattungsprinzip\">reimbursement principle</a> applies: you pay the bill first and claim it back. Rates differ in some states, so check the rules of your employer.</p>"
+    },
+    {
+      "id": "family",
+      "h": "Family members and income limits",
+      "html": "<p>Spouses and children are covered through Beihilfe only if they meet the rules of your state or the federal government, including income limits for spouses. A spouse above the limit needs their own cover. Children are insured separately in the private tariff, and you can use <a href=\"/glossary/kindernachversicherung\">child cover without a new health check</a> where the tariff allows it. Our <a href=\"/family-health-insurance-germany\">family guide</a> explains the options.</p>"
+    },
+    {
+      "id": "opening-scheme",
+      "h": "The opening scheme for new civil servants",
+      "html": "<p>Private insurers run an opening scheme for civil servants at the start of their career, including those in training since 2019. You cannot be refused because of a pre-existing condition or disability. You must apply within six months of your appointment, and the scheme must be named in your first private application. Surcharges may apply for health risks, so ask what your insurer offers. For 2027 there is also a special opening scheme from 1 January to 31 December 2027 for civil servants with pre-existing conditions or disabilities who are currently in public health insurance. Details are in the <a href=\"/glossary/gesundheitspruefung\">health assessment</a> guide.</p>"
+    },
+    {
+      "id": "lump-sum",
+      "h": "Lump-sum Beihilfe in some states",
+      "html": "<p>Some states, such as Hamburg, Berlin, Brandenburg, Bremen and Thuringia, let civil servants choose a lump-sum Beihilfe. The state then pays half of the public health insurance contribution, much like an employer. This can suit someone who prefers public insurance. It is a trade-off: you give up the standard Beihilfe, so ask whether and when you can switch back. The list of states changes, so confirm with your employer.</p>"
+    },
+    {
+      "id": "police-soldiers",
+      "h": "Police and soldiers",
+      "html": "<p>Some groups receive free medical care instead of Beihilfe, called Heilfürsorge. Soldiers receive free military medical care as part of their service benefits. Some police forces also use Heilfürsorge, but the rules differ by state. Family members are usually insured privately or through Beihilfe, and the terms change when the service ends. Check the rules of your employer.</p><p>A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a Beamter choose public health insurance?",
+      "a": "Yes, as a voluntary member, but without an employer share unless the state offers a lump-sum Beihilfe. Most Beamte choose Beihilfe plus private insurance."
+    },
+    {
+      "q": "What if my Beihilfe rate changes?",
+      "a": "Your private tariff should be adjustable. When the rate changes, for example after a second child, you can ask the insurer to adapt the cover."
+    }
+  ],
+  "related": [
+    "versicherungspflichtgrenze",
+    "kostenerstattungsprinzip",
+    "gesundheitspruefung",
+    "kindernachversicherung",
+    "versicherungspflicht",
+    "befreiung-von-der-versicherungspflicht"
+  ],
+  "sources": [
+    {
+      "name": "§ 6 SGB V, Versicherungsfreiheit",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+    },
+    {
+      "name": "§ 46 BBhV, Bemessung der Beihilfe",
+      "url": "https://www.gesetze-im-internet.de/bbhv/__46.html"
+    },
+    {
+      "name": "PKV-Verband, Krankenversicherung für Beamtinnen und Beamte",
+      "url": "https://www.pkv.de/positionen/krankenversicherung-fuer-beamtinnen-und-beamte/"
+    },
+    {
+      "name": "PKV-Verband, Öffnungsaktion für Beamte und Angehörige",
+      "url": "https://www.pkv.de/service/broschueren/verbraucher/oeffnungsaktion-der-pkv-fuer-beamte-und-angehoerige"
+    },
+    {
+      "name": "§ 30 SG, Soldatengesetz",
+      "url": "https://www.gesetze-im-internet.de/sg/__30.html"
+    }
+  ]
+}

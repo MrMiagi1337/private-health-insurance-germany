@@ -1,0 +1,108 @@
+{
+  "slug": "private-health-insurance-application-rejected-germany",
+  "title": "Private Health Insurance Application Rejected in Germany",
+  "description": "Private health insurance application rejected in Germany? See what gets recorded, whether insurers share it, how to reapply and the free pre-check.",
+  "h1": "Private Health Insurance Application Rejected in Germany: What Happens Next?",
+  "tag": "Guide · Application",
+  "short": "A rejected private health insurance application does not enter a public national register, and the insurers' shared database does not list health insurance as a reporting branch. But the Verbraucherzentrale says declined applications can still be stored there, and later application forms often ask about earlier rejections. Answer honestly, reapply with care and start with an anonymous pre-check.",
+  "keyFacts": [
+    "We found no national register of rejected private health insurance applications; the industry database HIS lists property, vehicle and person branches, not health insurance.",
+    "The Verbraucherzentrale says reports about applications declined because of pre-existing conditions can also sit in HIS and lead to higher premiums or refused contracts.",
+    "HIS data is generally deleted after four calendar years, and you can request a free self-disclosure once a year.",
+    "Section 19 VVG obliges you to answer the insurer's written questions truthfully; a wrong answer can cost you the contract.",
+    "A rejection from one insurer is not final: another insurer may judge the same history differently, and the basic tariff is a legal fallback for some groups."
+  ],
+  "sections": [
+    {
+      "id": "national-record",
+      "h": "Is a rejected private health insurance application recorded nationally?",
+      "html": "<p>Short answer: there is no public national list of people whose private health insurance application was rejected. We found no register in German law or in the insurers' association material that works like a credit bureau for health insurance applications. That is not the same as saying nothing is ever stored anywhere, and the details matter.</p><p>Each insurer keeps its own file on your application, including the health questions you answered and its decision. Another insurer cannot simply open that file. What can travel between companies is limited to what the industry shares through its notice and information system, and to what you tell the next insurer yourself.</p><p>The practical point: assume that a later insurer may <em>ask</em> you about a rejection, and plan your answers around that. If you want the full picture of how insurers judge applicants, read our guide on the <a href='/guides/private-health-insurance-health-assessment-germany'>health assessment</a>.</p>"
+    },
+    {
+      "id": "his-scope",
+      "h": "What does the insurers' warning database (HIS) cover?",
+      "html": "<p>The <a href='/glossary/his'>Hinweis- und Informationssystem (HIS)</a> is the German insurance industry's shared database. It is run by Besurance HIS GmbH in Wiesbaden. According to the Verbraucherzentrale (status 26 November 2026), reports fall into three groups: real estate, vehicles and persons. Under persons, the consumer advice centre names:</p><ul><li>legal expenses insurance;</li><li>private liability insurance;</li><li>transport insurance, including trip cancellation and travel luggage;</li><li>life insurance, which includes disability cover.</li></ul><p>Private health insurance is not on that list. The same article does say that reports about <em>already declined applications because of pre-existing conditions</em> can lead to higher premiums or refused contracts. So the safe reading is: health insurance is not a listed reporting branch, but you should not rely on that, and you should check your own record before a big application.</p><p>The data protection office of the federal commissioner (BfDI) describes HIS as holding data about persons, vehicles and properties where claims show irregularities. The Verbraucherzentrale adds that entries are generally deleted after four calendar years. HIS is not a blacklist: one entry does not automatically mean refusal, but it can lead an insurer to look more closely.</p>"
+    },
+    {
+      "id": "how-it-surfaces",
+      "h": "How could an earlier rejection come up in a new application?",
+      "html": "<p>The most likely route is the application form itself. Insurers ask written questions about your health history and, in many forms, about earlier dealings with other insurers: whether an application was declined, cancelled or accepted only on special terms. The exact wording differs from form to form, so read each question rather than answering from memory.</p><p>Section 19 of the German insurance contract act (VVG) requires you to disclose the risk circumstances the insurer asks about in text form. If you answer incorrectly, the insurer may withdraw from the contract or adjust its terms, depending on whether the error was intentional, grossly negligent or neither (a full private health insurance that meets the duty to insure cannot be terminated by the insurer, section 206 VVG), and provided the insurer told you the consequences in a separate notice. Our guide on the <a href='/guides/risikovoranfrage-anonymous-pre-check'>anonymous pre-check</a> shows the deadlines that apply to the insurer in health insurance.</p><p>The second route is the database check described above. The third is simply the medical history: if the reason for a rejection was a diagnosis, that diagnosis will be in your answers to the next insurer anyway.</p><p>What about a surcharge offer that you declined? That is not a rejection by the insurer, because the insurer was willing to insure you on different terms. Still, a form may ask about applications accepted at higher cost. Answer exactly what is asked, and ask your broker if the wording is unclear.</p>"
+    },
+    {
+      "id": "reapply",
+      "h": "Can you reapply after a private health insurance rejection?",
+      "html": "<p>Yes. A rejection is one insurer's risk decision, not a ban. The association of private health insurers points out that another insurer may well come to a different result, because each company prices and judges risk its own way. Many applicants with a decline at one company are accepted elsewhere with a surcharge or an exclusion.</p><p>Your options after a decline:</p><ul><li>apply to a different insurer, with every health answer complete and consistent;</li><li>accept a benefit exclusion for the problem area instead of a surcharge or decline, where an insurer offers it;</li><li>check whether you belong to a group with a legal right to the basic tariff.</li></ul><p>On the basic tariff: under section 152 of the insurance supervision act (VAG), insurers must accept certain groups into the <a href='/glossary/basistarif'>basic tariff</a>, whose benefits match the public system and whose premium may not exceed the maximum public contribution. Refusal is allowed only in narrow cases: when the same insurer earlier rescinded your contract for threat or fraud, or withdrew from it over a deliberate breach of the disclosure duty. Who belongs to those groups is a legal question that depends on your situation and your earlier insurance, so ask before you assume it applies to you.</p><p>If you are an employee below the income threshold, remember that you may not be eligible for private health insurance at all. Check our <a href='/private-health-insurance-eligibility'>eligibility page</a> first.</p>"
+    },
+    {
+      "id": "pre-check",
+      "h": "Why do brokers start with an anonymous pre-check?",
+      "html": "<p>A formal application creates a decision with your name on it. An anonymous pre-check (<em>Risikovoranfrage</em>) sends your health history to several insurers without your name, so you see how each would likely decide before any file exists. A broker can then pick the insurer most likely to accept you on acceptable terms, and avoid sending applications that are likely to fail.</p><p>This is the main reason we suggest it to anyone with a diagnosis, ongoing treatment or a past decline. Read the full process in our <a href='/guides/risikovoranfrage-anonymous-pre-check'>pre-check guide</a>. The pre-check only helps if it is complete and honest: a cleaned-up history gives you an answer you cannot use, and the same facts must appear in the real application.</p><p>If public health insurance is still open to you, compare it honestly too. See <a href='/private-vs-public-health-insurance-germany'>private vs public health insurance</a>.</p>"
+    },
+    {
+      "id": "own-record",
+      "h": "How do you request your own HIS record?",
+      "html": "<p>Since 2018 you can request a free self-disclosure from the operator, Besurance HIS GmbH in Wiesbaden. The Verbraucherzentrale says you can do this once a year, in writing with a copy of your ID or through the online form, and that you can demand correction of wrong entries. The federal data protection commissioner notes the information is generally free. Before you send personal data anywhere, type the operator's address into your browser yourself and check that you are on the official site.</p><p>If the answer says nothing is stored, you have lost nothing. If something is stored, you can see the reason and ask for a correction if it is wrong.</p>"
+    },
+    {
+      "id": "avoid-rejection",
+      "h": "Three steps to avoid a rejection",
+      "html": "<ol><li><strong>Gather your history first.</strong> List diagnoses, treatments, medication and hospital stays for the period each question asks about, using your own records or a request to your doctors.</li><li><strong>Pre-check before applying.</strong> Run an anonymous pre-check so no named application is sent until you know where you are likely to be accepted.</li><li><strong>Answer every question exactly.</strong> Do not trim the history. Under section 19 VVG a wrong answer can cost you the contract later, which is worse than a surcharge now.</li></ol><p>Our two licensed brokers, Bettina and Michael, run pre-checks and applications for you. The whole service is free. <a href='/free-consultation'>Book a free consultation</a> before you apply anywhere.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a national register of rejected private health insurance applications?",
+      "a": "We found none. Each insurer keeps its own file. The industry database HIS lists property, vehicle and person branches, not health insurance, but the Verbraucherzentrale says reports about applications declined for pre-existing conditions can be stored there."
+    },
+    {
+      "q": "Can another insurer find out about my past rejection?",
+      "a": "Not by opening the first insurer's file. It can learn through your answers on the application form, through a database check, or through the diagnosis behind the rejection. Answer the written questions truthfully."
+    },
+    {
+      "q": "How long is HIS data kept, and can I see it?",
+      "a": "HIS data is generally deleted after four calendar years. You can request a free self-disclosure once a year and ask for corrections of wrong data."
+    },
+    {
+      "q": "Does a declined surcharge offer count as a rejection?",
+      "a": "Not as a rejection by the insurer, since it offered to insure you. Forms may still ask about applications accepted on special terms, so answer exactly the question asked."
+    },
+    {
+      "q": "Why do brokers suggest an anonymous pre-check?",
+      "a": "It shows how several insurers would decide without your name attached, so you avoid a named application that is likely to be declined."
+    },
+    {
+      "q": "Is the basic tariff always open to me after a rejection?",
+      "a": "No. Insurers must accept certain groups under section 152 VAG, and refusal is allowed only in narrow cases. Whether you belong to such a group depends on your situation, so check with a broker first."
+    }
+  ],
+  "related": [
+    "/guides/risikovoranfrage-anonymous-pre-check",
+    "/guides/private-health-insurance-health-assessment-germany",
+    "/glossary/his",
+    "/glossary/basistarif",
+    "/private-health-insurance-eligibility"
+  ],
+  "sources": [
+    {
+      "name": "HIS: consumers should use their free self-disclosure (Verbraucherzentrale)",
+      "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/his-verbraucherinnen-sollten-recht-auf-kostenlose-selbstauskunft-nutzen-11503"
+    },
+    {
+      "name": "HIS, the insurers' information system (Federal Commissioner for Data Protection, BfDI)",
+      "url": "https://www.bfdi.bund.de/DE/Buerger/Inhalte/Allgemein/Auskunfteien/HIS.html"
+    },
+    {
+      "name": "VVG section 19, duty of disclosure (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
+    },
+    {
+      "name": "VAG section 152, basic tariff (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vag_2016/__152.html"
+    },
+    {
+      "name": "Rejection and cancellation in private health insurance (association of private health insurers)",
+      "url": "https://www.pkv.de/wissen/private-krankenversicherung/ablehnung-und-kuendigung/"
+    }
+  ],
+  "reviewer": 1
+}

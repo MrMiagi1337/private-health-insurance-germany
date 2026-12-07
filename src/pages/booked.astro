@@ -4,6 +4,8 @@
 // Everything personal is filled in client-side; nothing is stored.
 import LayoutV4 from '../layouts/LayoutV4.astro';
 import data from '../data/advisors.json';
+import BenefitBento from '../components/v4/BenefitBento.astro';
+import ComparisonShowcase from '../components/v4/ComparisonShowcase.astro';
 const advisors = data.advisors;
 ---
 <LayoutV4 title="Your call is booked | Private Health Insurance Germany" noindex={true} canonicalUrl="https://private-health-insurance-germany.com/booked">
@@ -57,65 +59,9 @@ const advisors = data.advisors;
     </div>
   </section>
 
-  <section class="bk-sec warm" aria-labelledby="bk-why">
-    <div class="wrap">
-      <span class="tag">What you can expect</span>
-      <h2 id="bk-why" class="bk-h2">Why private health insurance can pay off</h2>
-      <div class="bk-bento">
-        <article class="bk-tile big">
-          <h3>See a specialist sooner</h3>
-          <p>Private patients usually get specialist appointments faster than public patients. Practices that only treat private patients are open to you too.</p>
-        </article>
-        <article class="bk-tile sand">
-          <h3>Single room, senior consultant</h3>
-          <p>If your plan includes hospital extras, you choose a single or two-bed room and treatment by the senior consultant.</p>
-        </article>
-        <article class="bk-tile sand">
-          <h3>Dental work covered</h3>
-          <p>Public health insurance pays a fixed subsidy for crowns and implants. A private plan pays the percentage of your real bill written in your contract.</p>
-        </article>
-        <article class="bk-tile dark">
-          <h3>Claim-free years pay back</h3>
-          <p>Many insurers refund part of your premiums for every year you make no claims.</p>
-        </article>
-      </div>
-      <p class="bk-note">What applies to you depends on the plan. Your advisor shows you the details on the call.</p>
-    </div>
-  </section>
+  <BenefitBento />
 
-  <section class="bk-sec" aria-labelledby="bk-cmp">
-    <div class="wrap bk-cmp">
-      <div>
-        <span class="tag">After the call</span>
-        <h2 id="bk-cmp" class="bk-h2">Your comparison, in writing</h2>
-        <ul class="bk-checks">
-          <li>Which system fits you, private or public</li>
-          <li>What it costs you each month, after your employer's share</li>
-          <li>Your earliest start date</li>
-          <li>Answers to the questions you raised on the call</li>
-        </ul>
-        <p class="bk-note">You get it by email after your call. Free, and you decide in your own time.</p>
-      </div>
-      <figure class="bk-doc" aria-label="Sample layout of a written comparison">
-        <div class="doc back"></div>
-        <div class="doc">
-          <div class="doc-top"><b>Private Health Insurance Germany</b><small>Benefit comparison</small></div>
-          <div class="doc-bar">Monthly premium breakdown</div>
-          <div class="doc-cols">
-            {['Private plan A', 'Private plan B', 'Public health insurance'].map((t) => (
-              <div class="doc-col">
-                <b>{t}</b>
-                <i></i><i class="s"></i><i></i><i class="s"></i>
-                <hr />
-                <em>Your premium</em><i class="num"></i>
-              </div>
-            ))}
-          </div>
-        </div>
-        <figcaption>Sample layout. Your own comparison shows your real figures.</figcaption>
-      </figure>
-    </div>
-  </section>
+  <ComparisonShowcase cta={false} />
 
   <section class="bk-sec warm" aria-labelledby="bk-ready">
     <div class="wrap">
@@ -177,38 +123,7 @@ const advisors = data.advisors;
   .bk-steps span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;margin-bottom:14px}
   .bk-steps p{color:var(--muted);margin-top:8px;font-size:16px}
 
-  .bk-bento{display:grid;grid-template-columns:1.6fr 1fr;grid-auto-rows:minmax(160px,auto);gap:16px}
-  .bk-tile{border-radius:18px;padding:30px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
-  .bk-tile p{font-size:16.5px}
-  .bk-tile.big{grid-row:span 2;background:var(--teal);color:#fff;justify-content:flex-end}
-  .bk-tile.big h3{font-size:clamp(26px,3vw,36px)}
-  .bk-tile.big p{color:#d9e7e4;font-size:18px}
-  .bk-tile.sand{background:var(--sand)}
-  .bk-tile.sand p{color:#3d4644}
-  .bk-tile.dark{grid-column:1 / -1;background:var(--teal-d);color:#fff}
-  .bk-tile.dark h3{color:var(--yellow)}
-  .bk-tile.dark p{color:#d9e7e4}
   .bk-note{margin-top:18px;color:var(--muted);font-size:15.5px}
-
-  .bk-cmp{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
-  .bk-checks{list-style:none;display:grid;gap:12px;margin-bottom:8px}
-  .bk-checks li{position:relative;padding-left:30px;font-size:18px;font-weight:600}
-  .bk-doc{position:relative;padding:24px 0 0 24px}
-  .doc{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(16,32,30,.12);padding:20px;transform:rotate(-1.5deg)}
-  .doc.back{position:absolute;inset:0 24px 40px 0;transform:rotate(3deg);background:var(--sand-l);box-shadow:none}
-  .doc-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}
-  .doc-top b{color:var(--teal);font-size:14px}
-  .doc-top small{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
-  .doc-bar{background:var(--teal);color:#fff;border-radius:999px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:6px 12px;margin-bottom:12px}
-  .doc-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-  .doc-col{border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:7px}
-  .doc-col b{font-size:12px;line-height:1.25}
-  .doc-col i{display:block;height:7px;border-radius:4px;background:#e9ece9}
-  .doc-col i.s{width:65%}
-  .doc-col hr{border:0;border-top:1px solid var(--line)}
-  .doc-col em{font-style:normal;font-size:11px;color:var(--muted);font-weight:700}
-  .doc-col i.num{height:12px;width:70%;background:var(--yellow);opacity:.55;filter:blur(1.5px)}
-  .bk-doc figcaption{margin-top:22px;font-size:14px;color:var(--muted);text-align:center}
 
   .bk-ready{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
   .bk-ready li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
@@ -217,10 +132,8 @@ const advisors = data.advisors;
   .bk-end{padding-bottom:110px}
 
   @media (max-width:900px){
-    .bk-hero-grid,.bk-cmp{grid-template-columns:1fr;gap:32px}
+    .bk-hero-grid{grid-template-columns:1fr;gap:32px}
     .bk-steps,.bk-ready,.bk-rv-list{grid-template-columns:1fr}
-    .bk-bento{grid-template-columns:1fr}
-    .bk-tile.big{grid-row:auto;min-height:240px}
     .bk-sec{padding:64px 0}
   }
 </style>

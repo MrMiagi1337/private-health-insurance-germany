@@ -1,6 +1,8 @@
 ---
 import Layout from '../layouts/LayoutV4.astro';
 import CostCalculator from '../components/v4/CostCalculator.astro';
+import BenefitBento from '../components/v4/BenefitBento.astro';
+import ComparisonShowcase from '../components/v4/ComparisonShowcase.astro';
 import BrokerCost from '../components/v4/BrokerCost.astro';
 ---
 <Layout
@@ -117,6 +119,9 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
   </div>
 </section>
 
+<BenefitBento />
+
+
 <section class="sec">
   <div class="wrap">
     <div class="sec-head reveal"><span class="tag">English-speaking concierge</span><h2 style="margin-top:16px">Still here <span class="acc">after you sign</span></h2><p>Signing is not the end of it. You keep the broker who arranged your private health insurance.</p></div>
@@ -190,6 +195,8 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
     .vs-t tbody th{width:32%}
   }
 </style>
+
+<ComparisonShowcase />
 
 <BrokerCost />
 

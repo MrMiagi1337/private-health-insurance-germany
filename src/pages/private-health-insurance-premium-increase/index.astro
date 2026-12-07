@@ -1,0 +1,46 @@
+---
+// Hub: private health insurance premium increase 2027 + grid of insurer pages.
+import LayoutV4 from '../../layouts/LayoutV4.astro';
+import PageHero from '../../components/v4/PageHero.astro';
+import Article from '../../components/v4/Article.astro';
+import KeyFacts from '../../components/v4/KeyFacts.astro';
+import Faq from '../../components/v4/Faq.astro';
+import ConsultBlock from '../../components/v4/ConsultBlock.astro';
+import ReviewSources from '../../components/v4/ReviewSources.astro';
+import { piHub, piInsurers } from '../../data/premium-increase';
+
+const base = '/private-health-insurance-premium-increase';
+const url = `https://private-health-insurance-germany.com${base}`;
+const h = piHub!;
+const toc = [{ id: 'by-insurer', label: 'By insurer' }, ...h.sections.map((s) => ({ id: s.id, label: s.h })), { id: 'faq', label: 'FAQ' }];
+---
+<LayoutV4 title={h.title} description={h.description} canonicalUrl={url}>
+  <PageHero
+    crumbs={[{ name: 'Premium increases', href: base }]}
+    tag={h.tag}
+    primary={{ label: 'Get a free premium check', href: '/free-consultation' }}
+    secondary={{ label: 'Find your insurer', href: '#by-insurer' }}
+  >{h.h1}</PageHero>
+
+  <Article toc={toc}>
+    <KeyFacts short={h.short} facts={h.keyFacts} updated="Checked December 2026" />
+    <h2 id="by-insurer">2027 premium increases by insurer</h2>
+    <ul class="pi-grid">
+      {piInsurers.map((p) => (
+        <li><a href={`${base}/${p.slug}`}><b>{p.insurer}</b><span>{p.increase.figure ?? 'Not published yet'}</span></a></li>
+      ))}
+    </ul>
+    {h.sections.map((s) => (<Fragment><h2 id={s.id}>{s.h}</h2><Fragment set:html={s.html} /></Fragment>))}
+  </Article>
+
+  <Faq items={h.faq} />
+  <ConsultBlock source="phig-premium-increase-hub" />
+  <ReviewSources headline={h.title} description={h.description} url={url} reviewed={h.increase.checked} sources={h.sources} reviewer={h.reviewer === 1 ? 1 : 0} />
+</LayoutV4>
+<style>
+  .pi-grid{list-style:none;padding:0;margin:0 0 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+  .pi-grid a{display:block;height:100%;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink);background:#fff;transition:border-color .2s,transform .2s}
+  .pi-grid a:hover{border-color:var(--teal);transform:translateY(-1px)}
+  .pi-grid b{display:block;font-size:16px}
+  .pi-grid span{display:block;font-size:14px;color:var(--muted);margin-top:2px}
+</style>

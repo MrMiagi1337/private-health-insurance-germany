@@ -1,0 +1,117 @@
+{
+  "slug": "private-health-insurance-for-doctors-germany",
+  "title": "Private Health Insurance for Doctors in Germany (2027)",
+  "description": "Private health insurance for doctors in Germany: how the Versorgungswerk changes retirement planning, subsidies, add-on discounts and career-stage tips. Free advice.",
+  "h1": "Private Health Insurance for Doctors in Germany: Planning Around the Doctors' Pension Scheme",
+  "tag": "Guide · Professions",
+  "short": "Doctors are not required to take private health insurance, but many do once they pass the income threshold or open a practice. The catch comes at retirement: a doctors' pension scheme (Versorgungswerk) usually does not give access to the public pensioners' scheme or the statutory pension subsidy, so you plan the retirement premium yourself from the first day.",
+  "keyFacts": [
+    "Employees need income above the threshold (2026: EUR 77,400; 2027: EUR 84,150 per year) to choose private health insurance; self-employed doctors can choose at any income.",
+    "Doctors are usually exempt from the statutory pension (section 6 SGB VI) because they belong to a professional pension scheme.",
+    "The statutory pension subsidy to health insurance (section 106 SGB VI) is paid to recipients of a statutory pension, not of a Versorgungswerk pension.",
+    "Entry to the public pensioners' scheme requires nine tenths of the second half of your working life in public insurance (section 5 SGB V).",
+    "For employees the employer subsidy equals half of the general rate plus half of the average additional rate, capped at half of your actual premium (section 257 SGB V)."
+  ],
+  "sections": [
+    {
+      "id": "retirement-gap",
+      "h": "Why does retirement health insurance need planning for doctors?",
+      "html": "<p>Most doctors in Germany pay into a professional pension scheme, a <em>Versorgungswerk</em>, instead of the statutory pension. Section 6 of the sixth social code (SGB VI) allows people to be exempted from statutory pension insurance if they are compulsory members of both a professional chamber and a professional pension scheme that meets certain conditions. The scheme must offer benefits for reduced earning capacity, old age and survivors.</p><p>That choice is mostly good news: the Versorgungswerk is designed for doctors. The side effect concerns health insurance in retirement. Several routes that retirees with a statutory pension rely on are tied to the statutory pension, so you should know early which of them apply to you. This guide gives you the rules and a plan by career stage. Whether private health insurance is right for you in the first place is covered on our <a href='/private-health-insurance-eligibility'>eligibility page</a>.</p>"
+    },
+    {
+      "id": "how-insured",
+      "h": "How are doctors typically insured in Germany?",
+      "html": "<p>There is no rule that doctors must be privately insured. Every resident must have health insurance, and that can be public or private. Which one is open to you depends on your work:</p><ul><li><strong>Employed doctors</strong> are compulsory members of public health insurance until their income passes the threshold, EUR 77,400 in 2026 and EUR 84,150 in 2027. Above it, they can choose private health insurance. See the <a href='/private-health-insurance-salary-threshold'>salary threshold guide</a>.</li><li><strong>Self-employed doctors</strong>, such as practice owners, can choose private health insurance at any income.</li><li><strong>Civil-service doctors</strong> who are entitled to <em>Beihilfe</em> (state aid for medical costs) take a private policy for the remaining share; the law obliges insurers to offer them the <a href='/glossary/basistarif'>basic tariff</a> in some cases.</li></ul><p>When membership in your <em>Versorgungswerk</em> starts depends on state law and chamber membership, so ask your chamber. If you are an international doctor, check how your licence and chamber registration affect both.</p>"
+    },
+    {
+      "id": "retirement-subsidy",
+      "h": "Do doctors get the retirement health subsidy and the public pensioners' scheme?",
+      "html": "<p>Two features matter.</p><p><strong>The statutory subsidy.</strong> Under section 106 SGB VI, the pension insurer pays a subsidy to the health insurance of pensioners who receive a statutory pension and are insured voluntarily in public insurance or privately. For a private policy it equals half of the general rate plus the average additional rate (together 17.5% on the 2026 figures, so 8.75% of the payable pension), capped at half of your actual premium. For example, a statutory pension of EUR 2,000 would give EUR 175 per month, if half of your premium is at least that. A Versorgungswerk pension is not a statutory pension, so this subsidy usually does not apply to it. Some schemes have their own rules, so check yours.</p><p><strong>The public pensioners' scheme.</strong> Under section 5 (1) no. 11 SGB V, you join it only if you qualify for a statutory pension and were insured in public health insurance for at least nine tenths of the second half of your working life. Doctors who spent their careers in private health insurance usually fall short. Read more in <a href='/guides/private-health-insurance-in-retirement-germany'>private health insurance in retirement</a>.</p>"
+    },
+    {
+      "id": "add-on",
+      "h": "How do add-on discount policies work?",
+      "html": "<p>Some insurers offer an optional add-on tariff for retirement, often called a premium relief tariff (<em>Beitragsentlastungstarif</em>). You pay extra during your working years and in return your premium drops from a set age. This works like saving for the retirement premium inside the insurance. For doctors it matters more than for most, because there is no statutory subsidy to cushion the premium.</p><p><strong>Good to know:</strong> terms differ by insurer: the age the discount starts, how it is guaranteed and what happens if you leave. Ask for the terms in writing and compare them. Also look at <a href='/glossary/altersrueckstellung'>ageing provisions</a> and <a href='/glossary/beitragsanpassung'>premium adjustments</a>, since premiums can still rise.</p>"
+    },
+    {
+      "id": "retirement-example",
+      "h": "How do you work out your retirement premium?",
+      "html": "<p>Use this itemised check with your own figures from your insurer and your Versorgungswerk statement:</p><ol><li>Expected gross monthly pension from your Versorgungswerk.</li><li>Expected private premium at retirement age, including premium adjustments (ask the insurer for its tariff projection).</li><li>Minus the discount from an add-on policy, if you have one.</li><li>Minus any pension subsidy. Zero if you receive no statutory pension; otherwise 8.75% of the statutory pension, capped at half of the premium.</li><li>Divide the remaining premium by your gross pension to see what share of your pension goes to health insurance.</li></ol><p>We do not publish premium examples, because they differ by insurer, age and health. A broker can calculate this for you.</p>"
+    },
+    {
+      "id": "funding",
+      "h": "How does funding differ by employment type?",
+      "html": "<h3 id='employed'>Employed doctors</h3><p>Your employer pays a subsidy. Section 257 SGB V sets it at half of the general rate plus half of the average additional rate on your income up to the ceiling, but never more than half of your actual premium. In 2027 the ceiling is EUR 76,500 per year (EUR 6,375 per month), so the maximum health subsidy is 8.75% of that, EUR 557.81 per month.</p><h3 id='self-employed'>Self-employed doctors</h3><p>You pay the full premium and there is no employer subsidy. Private health insurance does not depend on profit, so the premium does not change when income does.</p><h3 id='civil-service'>Civil-service doctors</h3><p>Beihilfe pays a share of your costs, and the private policy covers the rest. Insurers must offer such persons the basic tariff, see <a href='/glossary/basistarif'>basic tariff</a>.</p>"
+    },
+    {
+      "id": "career-stages",
+      "h": "What should you do at each career stage?",
+      "html": "<h3 id='early'>Residency and early career</h3><ul><li>Check whether your income passes the threshold before choosing private.</li><li>Ask about an <a href='/glossary/anwartschaftsversicherung'>Anwartschaftsversicherung</a> if you pause or leave Germany.</li><li>Pick a tariff you can still afford in a low-income year.</li></ul><h3 id='established'>Established career</h3><ul><li>Review whether you want an add-on discount policy.</li><li>Check your Versorgungswerk statement every year.</li><li>Look at your right to <a href='/glossary/tarifwechselrecht'>change tariff</a> within the same insurer.</li></ul><h3 id='pre-retirement'>Last ten years before retirement</h3><ul><li>Request a premium projection for retirement age.</li><li>Check public pensioners' scheme eligibility with your health fund.</li><li>Plan the retirement budget, including premiums.</li></ul>"
+    },
+    {
+      "id": "disability",
+      "h": "What if you cannot work, and is private right for you?",
+      "html": "<p>Section 6 SGB VI requires a professional pension scheme to provide benefits for reduced earning capacity, and many doctors' schemes pay a disability pension. The definition of disability and the amounts differ per scheme, so read the rules of yours. Health insurance continues in all cases, so your premium continues while income drops. A <a href='/glossary/krankentagegeld'>sickness daily allowance</a> can bridge the time between falling ill and a disability pension starting.</p><h3 id='verdict'>Is private health insurance right for you as a doctor?</h3><p>It often is, if your income is stable and above the threshold, you have no large family to insure and you plan for the retirement premium early. It fits less well if your income may fall or you expect many dependants. Our licensed brokers, Bettina and Michael, model the retirement premium and tell you if public health insurance fits better. The whole service is free. <a href='/free-consultation'>Book a free consultation</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do doctors have to be privately insured?",
+      "a": "No. Every resident needs health insurance, public or private. Employees need income above the threshold (2027: EUR 84,150 per year) to choose private; self-employed doctors can choose at any income."
+    },
+    {
+      "q": "Do doctors get the statutory pension subsidy for health insurance in retirement?",
+      "a": "Section 106 SGB VI pays the subsidy to recipients of a statutory pension. A Versorgungswerk pension is a different scheme, so it usually does not qualify. Check the rules of your scheme."
+    },
+    {
+      "q": "Can doctors join the public pensioners' scheme?",
+      "a": "Only if they qualify for a statutory pension and were insured in public health insurance for nine tenths of the second half of their working life (section 5 SGB V). Many doctors do not."
+    },
+    {
+      "q": "Why do retirement discount add-ons matter for doctors?",
+      "a": "Without a statutory subsidy, you carry the whole retirement premium. An add-on that lowers the premium from a set age can ease that, but terms differ by insurer."
+    },
+    {
+      "q": "Does the doctors' pension cover occupational disability?",
+      "a": "Professional pension schemes must provide benefits for reduced earning capacity to qualify for exemption (section 6 SGB VI). Definitions and amounts differ, so read your scheme's rules."
+    },
+    {
+      "q": "What happens if I move from the doctors' scheme to the state pension?",
+      "a": "It depends on your scheme's rules and on how long you were a member. Ask your Versorgungswerk and the German pension insurance before you change anything."
+    }
+  ],
+  "related": [
+    "/guides/private-health-insurance-in-retirement-germany",
+    "/private-health-insurance-salary-threshold",
+    "/private-health-insurance-eligibility",
+    "/glossary/krankentagegeld",
+    "/glossary/anwartschaftsversicherung"
+  ],
+  "sources": [
+    {
+      "name": "SGB VI section 6, exemption for professional pension schemes (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_6/__6.html"
+    },
+    {
+      "name": "SGB VI section 106, subsidy to health insurance (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_6/__106.html"
+    },
+    {
+      "name": "SGB V section 5, compulsory insurance of pensioners (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+    },
+    {
+      "name": "SGB V section 257, employer subsidy (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__257.html"
+    },
+    {
+      "name": "VAG section 152, basic tariff (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vag_2016/__152.html"
+    },
+    {
+      "name": "Social insurance figures 2027 (Techniker Krankenkasse)",
+      "url": "https://www.tk.de/firmenkunden/versicherung/jahreswechsel/jw-beitraege-und-rechengroessen/sv-rechengroessen-2027-2227000"
+    }
+  ],
+  "reviewer": 1
+}

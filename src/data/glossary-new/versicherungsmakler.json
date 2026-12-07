@@ -1,0 +1,87 @@
+{
+  "slug": "versicherungsmakler",
+  "term": "Versicherungsmakler",
+  "en": "Insurance broker",
+  "title": "Insurance Broker Germany: What a Makler Does",
+  "description": "An insurance broker (Versicherungsmakler) acts for you, not the insurer. Learn the legal duties, how to check a licence and how brokers are paid.",
+  "short": "A Versicherungsmakler is an insurance broker who acts for you as the client and is not tied to one insurer. The law requires a licence, a public register entry and written advice records. Brokers are paid by commission from the insurer.",
+  "keyFacts": [
+    "A broker acts for the client, not for an insurer (§ 59 Abs. 3 VVG).",
+    "A permit from the chamber of commerce (IHK) is required (§ 34d GewO).",
+    "Check the entry in the public intermediary register before you sign.",
+    "The broker must advise and document the advice (§ 61 VVG).",
+    "Commission is paid by the insurer and sits inside your premium.",
+    "A broker should compare several insurers, not only one."
+  ],
+  "sections": [
+    {
+      "id": "role",
+      "h": "What a broker does and the legal duties",
+      "html": "<p>A Versicherungsmakler arranges insurance contracts for the client without being commissioned by an insurer (§ 59 Abs. 3 VVG). In practice the broker collects your needs, compares insurers, helps with the application and often supports you with claims. The duties include:</p><ul><li>Asking about your wishes and needs and advising you (§ 61 VVG).</li><li>Giving the reasons for each recommendation.</li><li>Documenting the advice, with a level of detail that fits the contract.</li><li>Holding a permit and professional liability insurance (§ 34d GewO).</li></ul><p>See our page on <a href=\"/insurance-broker-germany\">insurance brokers in Germany</a> for how we work.</p>"
+    },
+    {
+      "id": "broker-vs-agent",
+      "h": "Broker versus agent",
+      "html": "<p><strong>Broker (Makler):</strong></p><ul><li>Acts for you as the client.</li><li>Is not commissioned by one insurer.</li><li>Is paid commission by the insurer whose contract you choose, or by a fee agreed with you.</li></ul><p><strong>Agent (Vertreter):</strong></p><ul><li>Is commissioned by one or more insurers (§ 59 Abs. 2 VVG).</li><li>Offers that insurer's products.</li><li>Is paid by the insurer, and the insurer is responsible for the agent.</li></ul><p>There is a third kind, the fee-only adviser (Versicherungsberater), who accepts no insurer commission and is paid by the client.</p>"
+    },
+    {
+      "id": "register",
+      "h": "Check the licence in the public register",
+      "html": "<p>Every broker must be entered in the intermediary register of the chambers of commerce (§ 34d GewO and § 11a GewO). Look the company up by name before you sign anything. The register shows:</p><ul><li>The name and address of the company.</li><li>The registration number.</li><li>The status: broker, agent or adviser.</li><li>The responsible registration office.</li></ul><p>If you cannot find the broker, or the status does not match what you were told, stop.</p>"
+    },
+    {
+      "id": "advice-record",
+      "h": "The written advice record",
+      "html": "<p>Before a contract is concluded, the broker must advise you and give you information in clear, understandable text form (§ 62 VVG). The advice must be documented (§ 61 VVG). Read it and check that it shows:</p><ul><li>Your stated needs and the answers you gave.</li><li>The insurers compared and the reasons for the recommendation.</li><li>Risks and exclusions that were discussed.</li></ul><p>You can waive advice or documentation only in a separate written declaration, after being warned that this can hurt a damages claim (§ 61 Abs. 2 VVG). Do not waive it for health insurance.</p>"
+    },
+    {
+      "id": "checks",
+      "h": "Pre-signing checks",
+      "html": "<p><strong>Tip:</strong> before you sign, confirm the register entry, ask which insurers the broker compares, read the advice record, check that your health answers are complete and keep copies. See <a href=\"/glossary/vorvertragliche-anzeigepflicht\">pre-contractual disclosure</a>.</p>"
+    },
+    {
+      "id": "worth-it",
+      "h": "When a broker is worth it",
+      "html": "<ul><li>You are new to Germany and need advice in English.</li><li>You have a health history and need a <a href=\"/guides/risikovoranfrage-anonymous-pre-check\">pre-check</a>.</li><li>You compare private and public insurance.</li><li>You are self-employed or have a complex family situation.</li><li>You want help with applications, paperwork and claims.</li></ul>"
+    },
+    {
+      "id": "cost",
+      "h": "What it costs you",
+      "html": "<dl><dt>Commission contract</dt><dd>The insurer pays the broker a commission from the premium. You do not pay the broker separately, and the premium for the same tariff is the same through a broker or directly.</dd><dt>Fee agreement</dt><dd>Some brokers charge a fee instead. Agree it in writing before you start.</dd></dl><p>With us, the whole service is free for you: advice, comparison, application and paperwork. A <a href=\"/free-consultation\">free consultation</a> is the first step.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a broker biased because of commission?",
+      "a": "Commission can create an incentive. That is why the law requires documented advice and reasons for each recommendation."
+    },
+    {
+      "q": "Can I check a broker myself?",
+      "a": "Yes. The intermediary register of the chambers of commerce is public and shows the registration and status."
+    }
+  ],
+  "related": [
+    "kostenerstattungsprinzip",
+    "gesundheitspruefung",
+    "vorvertragliche-anzeigepflicht",
+    "tarifwechselrecht"
+  ],
+  "sources": [
+    {
+      "name": "§ 59 VVG, Begriffsbestimmungen",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__59.html"
+    },
+    {
+      "name": "§ 61 VVG, Beratung des Versicherungsnehmers",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__61.html"
+    },
+    {
+      "name": "§ 62 VVG, Information und Textform",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__62.html"
+    },
+    {
+      "name": "§ 34d GewO, Versicherungsvermittler",
+      "url": "https://www.gesetze-im-internet.de/gewo/__34d.html"
+    }
+  ]
+}

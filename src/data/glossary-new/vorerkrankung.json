@@ -1,0 +1,93 @@
+{
+  "slug": "vorerkrankung",
+  "term": "Vorerkrankung",
+  "en": "Pre-existing condition",
+  "title": "Pre-Existing Condition: Vorerkrankung in Germany",
+  "description": "How a pre-existing condition (Vorerkrankung) affects private health insurance in Germany: lookback periods, insurer decisions and the pre-check.",
+  "short": "A Vorerkrankung is a health condition or treatment that existed before you applied for private insurance. Insurers ask about it in a questionnaire and decide to accept, add a surcharge, exclude it or decline. Answer fully, and use an anonymous pre-check first.",
+  "keyFacts": [
+    "Insurers ask about past conditions in a questionnaire. The questions set the lookback period.",
+    "Lookback is shorter for outpatient care, longer for hospital stays, longest for psychotherapy.",
+    "Possible outcomes: standard terms, surcharge, exclusion or decline.",
+    "An anonymous pre-check shows likely terms without a formal application.",
+    "Wrong or missing answers can lead to withdrawal or a contract change (§ 19 VVG).",
+    "In health insurance the insurer's rights end after three years, or ten if you acted intentionally or fraudulently (§ 21 VVG with § 194 VVG)."
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "h": "What counts as a pre-existing condition",
+      "html": "<p>A <strong>Vorerkrankung</strong> is any illness, injury, symptom or treatment that appeared before the contract. Insurers define it through their health questions, so it is wider than a diagnosis: a series of check-ups, a prescription or a therapy can count. The questions you must answer are those the insurer asks in text form before you apply (§ 19 VVG). Read the <a href=\"/glossary/gesundheitspruefung\">health assessment</a> entry for how the form works.</p>"
+    },
+    {
+      "id": "lookback",
+      "h": "Lookback periods",
+      "html": "<ul><li><strong>Outpatient treatment:</strong> a shorter lookback.</li><li><strong>Hospital stays and operations:</strong> a longer lookback.</li><li><strong>Psychotherapy and mental health:</strong> usually the longest lookback.</li></ul><p>The periods are set by each insurer in its questionnaire, not by law, so read the exact wording and count back from the day you apply. A condition outside the period does not need to be listed, unless a question asks otherwise.</p>"
+    },
+    {
+      "id": "assessment",
+      "h": "How the insurer assesses a disclosed condition",
+      "html": "<p>Insurers look at the diagnosis, the severity, the time since treatment, whether the condition is stable and your age. The decision is one of four:</p><ol><li><strong>Standard terms:</strong> you are accepted as normal.</li><li><strong>Surcharge:</strong> accepted at a higher premium (<a href=\"/glossary/risikozuschlag\">Risikozuschlag</a>).</li><li><strong>Exclusion:</strong> accepted, but the condition is not covered.</li><li><strong>Decline:</strong> no contract.</li></ol><p>Insurers decide differently on the same file, so a decline from one is not final.</p>"
+    },
+    {
+      "id": "pre-check",
+      "h": "The anonymous pre-check",
+      "html": "<p>A pre-check (<a href=\"/guides/risikovoranfrage-anonymous-pre-check\">Risikovoranfrage</a>) sends your case to several insurers through a broker, without your name. You learn their likely decisions before you apply, and no application is on record.</p><ul><li>Gather your diagnoses, dates and doctors.</li><li>Ask your doctors for reports if details are unclear.</li><li>Your broker sends an anonymous summary.</li><li>You choose from the offers and then apply formally.</li></ul>"
+    },
+    {
+      "id": "habits",
+      "h": "Practical habits",
+      "html": "<p><strong>Tip:</strong> request your medical records from your doctors and your public insurer before you answer the questionnaire. Keep a simple list of dates and treatments. Do not guess from memory, because your records often show things you forgot. See <a href=\"/guides/private-health-insurance-health-assessment-germany\">the health assessment guide</a>.</p>"
+    },
+    {
+      "id": "examples",
+      "h": "Common conditions and likely outcomes",
+      "html": "<p><strong>Often accepted on standard terms or with a small adjustment:</strong></p><ul><li>Past minor injuries that healed.</li><li>A single, finished episode of a common illness.</li><li>Mild seasonal allergies.</li></ul><p><strong>Often a surcharge, an exclusion or a decline:</strong></p><ul><li>Chronic conditions with ongoing treatment.</li><li>Recent or repeated psychotherapy.</li><li>Serious past illnesses with a recurrence risk.</li></ul><p>These are general patterns. Your case can differ, which is why we check before applying.</p>"
+    },
+    {
+      "id": "non-disclosure",
+      "h": "Consequences of non-disclosure",
+      "html": "<p>The insurer's rights depend on your fault level (§ 19 VVG), and only if it warned you in a separate notice:</p><ul><li><strong>No fault or only slight negligence:</strong> the insurer cannot withdraw. If you were only slightly careless, the insurer may apply the terms it would have set at the outset, a surcharge or an exclusion, with effect from the start of the contract. A full private health insurance that meets the duty to insure cannot be terminated by the insurer (§ 206 VVG). In supplementary policies, termination with one month's notice is possible.</li><li><strong>Gross negligence:</strong> withdrawal is possible unless the insurer would have accepted you on other terms. Then those terms apply back to the start.</li><li><strong>Intent or fraud:</strong> withdrawal, and no payment for the claim (§ 21 VVG).</li></ul><p>The insurer must act within one month of learning of the breach, In health insurance its rights expire after three years (§ 194 Abs. 1 VVG), or ten years if you acted intentionally or fraudulently (§ 21 VVG). Details are on <a href=\"/glossary/vorvertragliche-anzeigepflicht\">pre-contractual disclosure</a>.</p>"
+    },
+    {
+      "id": "closing",
+      "h": "Closing advice",
+      "html": "<p>Disclose everything the questionnaire asks, check records, and run a pre-check before applying. A surcharge or exclusion is a known cost. A wrong answer is an unknown one. A <a href=\"/free-consultation\">free consultation</a> starts with your history, and our <a href=\"/guides/private-health-insurance-health-assessment-germany\">health assessment guide</a> has more.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I have to tell the insurer about every doctor visit?",
+      "a": "Only what the questionnaire asks, within the period it names. Read each question and answer it fully."
+    },
+    {
+      "q": "Can I be declined for a pre-existing condition?",
+      "a": "Yes. Private insurers can decline or add terms, except in the Basistarif. A pre-check shows your chances before you apply."
+    }
+  ],
+  "related": [
+    "gesundheitspruefung",
+    "risikozuschlag",
+    "vorvertragliche-anzeigepflicht",
+    "basistarif",
+    "his"
+  ],
+  "sources": [
+    {
+      "name": "§ 19 VVG, Anzeigepflicht",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
+    },
+    {
+      "name": "§ 21 VVG, Ausübung der Rechte des Versicherers",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__21.html"
+    },
+    {
+      "name": "§ 194 VVG, Anzuwendende Vorschriften (Krankenversicherung)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__194.html"
+    },
+    {
+      "name": "§ 206 VVG, Kündigung des Versicherers",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__206.html"
+    }
+  ]
+}

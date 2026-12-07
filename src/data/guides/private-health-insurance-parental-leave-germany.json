@@ -1,0 +1,104 @@
+{
+  "slug": "private-health-insurance-parental-leave-germany",
+  "title": "Private Health Insurance During Parental Leave Germany",
+  "description": "Private health insurance during parental leave in Germany: premiums, employer subsidy, part-time rules and ways to save. Free advice.",
+  "h1": "Private Health Insurance During Parental Leave in Germany",
+  "tag": "Guide · Family",
+  "short": "In private health insurance you keep paying your premium during parental leave, and the employer subsidy usually stops while you are not working. Part-time work during leave can change your status, so plan the timeline before you start.",
+  "keyFacts": [
+    "Private premiums continue unchanged during maternity protection and parental leave, unless your tariff says otherwise.",
+    "Employees who do not work generally receive no employer subsidy.",
+    "Part-time work during parental leave is limited to 32 hours per week on a monthly average.",
+    "If part-time pay falls below the income threshold, compulsory public insurance can start, and you can apply for exemption within three months.",
+    "Parental allowance (Elterngeld) runs from €300 to €1,800 per month, and the rules are the same for private and public health insurance."
+  ],
+  "sections": [
+    {
+      "id": "premium-continues",
+      "h": "Do you keep paying your premium during parental leave?",
+      "html": "<p>Yes. In public health insurance, compulsorily insured members who receive parental allowance (Elterngeld) are exempt from contributions under section 224 of the fifth book of the Social Code (SGB V). Private health insurance works differently. Your contract continues and the premium must be paid in full during maternity protection and parental leave, unless your tariff provides otherwise. This is the single most important fact for privately insured parents, because the monthly cost does not pause when your salary does.</p><p>Plan for this before you go on leave. Add the premium for health and care insurance to your list of fixed costs for the leave period, and check whether you need to adjust your <a href='/glossary/selbstbeteiligung'>deductible</a> or tariff. Elterngeld does not depend on how you are insured: privately and publicly insured parents claim it under identical rules. Our guide on <a href='/guides/private-health-insurance-pregnancy-birth-germany'>pregnancy and birth</a> covers the benefits around the birth.</p>"
+    },
+    {
+      "id": "employer-subsidy",
+      "h": "What happens to the employer contribution during unpaid leave?",
+      "html": "<p>The employer subsidy for private health insurance is tied to your salary. Under section 257 SGB V, it equals half of the contribution that would apply in public health insurance, but never more than half of what you actually pay. In 2027 the maximum is €557.81 per month for health plus €114.75 for care, €672.56 in total. The care part assumes that the care reform still in parliament in December 2026 lifts the care ceiling to €6,375 a month; otherwise it would be €109.35. When you are on fully unpaid parental leave, you generally receive no subsidy, so you carry the entire premium yourself.</p><p>If you work part-time during leave and earn a salary, you can claim the subsidy on that salary, still capped at half of your premium. If your partner is employed and privately insured too, ask their employer and insurer whether they can use their own subsidy rules. This depends on the contract and employer, so do not assume it.</p>"
+    },
+    {
+      "id": "part-time",
+      "h": "Part-time work during leave and the exemption rule",
+      "html": "<p>Parental leave does not mean zero work. You may work up to 32 hours per week on a monthly average during parental leave (section 15 of the parental allowance act, BEEG). Work for another employer or self-employment needs the consent of your current employer, who may refuse only for urgent operational reasons within four weeks.</p><p>The catch for privately insured employees is the income threshold. When you reduce your hours, your regular annual salary may fall below the threshold (€84,150 in 2027). If you were already privately insured and exempt on 31 December 2026, a lower special threshold of €80,550 applies to you in 2027. Below the relevant threshold, compulsory public insurance can begin. The law gives you a way out: under section 8 (1) number 2 SGB V, you can apply for exemption from compulsory insurance if it starts because you take up part-time work during parental leave. The application must reach the public fund within three months of the start of compulsory insurance (section 8 (2) SGB V), and the exemption only covers the parental leave period.</p><ul><li>Salary after reduction above the threshold: you stay privately insured.</li><li>Salary after reduction below the threshold: compulsory public insurance starts unless you apply for exemption in time.</li><li>Exemption granted: you stay private during parental leave only.</li></ul><p>Worked example: you earn €100,000 gross per year and reduce to half your hours at about €50,000 per year. That is below €84,150, so compulsory insurance can start. You then choose between public health insurance for the leave period or exemption and staying private. Which is cheaper depends on your family: a public contribution on €50,000 may be lower than your private premium, and family insurance may cover your child at no cost, but you might lose the private ageing provisions you build. An <a href='/glossary/anwartschaftsversicherung'>Anwartschaftsversicherung</a> can keep your private entry age and health status while you are public.</p>"
+    },
+    {
+      "id": "return",
+      "h": "What happens when you return to part-time work after leave?",
+      "html": "<p>The exemption ends with parental leave. If you return to work at reduced hours and your salary is below the threshold, you become compulsorily insured in public health insurance. Check with your public fund whether a new exemption application is possible. If you return at a salary above the threshold, you can stay private. Under section 6 (4) SGB V, compulsory insurance ends at the end of the year in which your salary exceeds the threshold, so a return to full-time work leads to a possible switch back to private health insurance at the next year end. A new health check applies if you join a new insurer, so keep your existing contract or an Anwartschaft if a return is likely. See <a href='/switching-from-public-to-private-health-insurance'>switching from public to private health insurance</a>.</p>"
+    },
+    {
+      "id": "lower-premium",
+      "h": "How can you lower the premium during leave?",
+      "html": "<ul><li><strong>Raise the deductible.</strong> A higher <a href='/glossary/selbstbeteiligung'>deductible</a> lowers the premium, but you must be able to pay it in a year with a birth.</li><li><strong>Change tariff inside your insurer.</strong> Section 204 of the insurance contract act (VVG) gives you the right to switch to a comparable tariff and keep your acquired rights. Read about the <a href='/glossary/tarifwechselrecht'>right to change tariff</a>.</li><li><strong>Use a premium relief option.</strong> Some insurers offer tariff options that reduce the premium for a limited period. Ask your insurer for the conditions in writing.</li><li><strong>Check the partner route.</strong> Where the law allows it, family insurance through a public partner can cover an adult without income, see below.</li><li><strong>Do not cancel without a plan.</strong> Ending a contract can cost you your ageing provisions and force a new health check later.</li></ul>"
+    },
+    {
+      "id": "partner",
+      "h": "Can you join a partner's public insurance?",
+      "html": "<p>Sometimes. If your partner is a member of a public fund, a spouse without income can be insured for free under family insurance (section 10 SGB V), as long as the own income stays below one-seventh of the monthly reference value and other conditions are met. From 2028 the public member pays a surcharge for a co-insured spouse, with exceptions such as parents of children up to 12. The law excludes people who are free of compulsory insurance because of their salary or who were exempted from it (section 10 (1) SGB V), so whether a privately insured parent on leave can use this route needs a written answer from the public fund before you cancel anything. Children follow their own rule: under section 10 (3) SGB V they are not family-insured through a public parent if the parents are married or registered partners and the other parent is not in a public fund, earns above one-twelfth of the annual threshold per month and has a higher total income than the public parent. Read our <a href='/family-health-insurance-germany'>family insurance guide</a> to compare.</p>"
+    },
+    {
+      "id": "elterngeld-self-employed",
+      "h": "Parental allowance and self-employed parents",
+      "html": "<p>Elterngeld is paid by the state and does not depend on your type of insurance. Under section 2 of the BEEG it is at least €300 and at most €1,800 per month. For incomes above €1,200 the replacement rate of 67% falls step by step down to 65%. Your private premium is not reduced because you receive Elterngeld, so budget for it as an ongoing cost.</p><p>Self-employed parents have no employer subsidy at all, so private premiums are carried fully by the parent during and after leave. Public contributions for the self-employed follow income, which can be a relief when income drops, while the private premium stays fixed. A daily sickness allowance tariff does not replace income during parental leave. If you run a business, plan the leave around your cash needs and talk to us early. See our guide for <a href='/health-insurance-freelancers-germany'>freelancers</a>.</p>"
+    },
+    {
+      "id": "timeline",
+      "h": "How should you plan the timeline?",
+      "html": "<ol><li><strong>Before leave:</strong> check your premium, deductible and tariff, and ask your insurer what applies during parental leave.</li><li><strong>Before you reduce hours:</strong> calculate the new annual salary against the threshold and decide whether to apply for exemption.</li><li><strong>Within three months:</strong> if compulsory insurance starts, send the exemption application to the public fund before the deadline.</li><li><strong>Before returning:</strong> check the threshold for the new year and whether to keep your private contract, or an Anwartschaft, for the time after leave.</li></ol><p>Our licensed advisers can walk through these steps with you. The service is free, including the paperwork. Book a <a href='/free-consultation'>free consultation</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I pay my private premium during parental leave?",
+      "a": "Yes. The premium continues unchanged unless your tariff provides otherwise. Public members who get Elterngeld are exempt from contributions, but that does not apply to private premiums."
+    },
+    {
+      "q": "Does my employer still pay a subsidy during parental leave?",
+      "a": "Generally not while you are not working. The subsidy under section 257 SGB V is linked to salary. If you work part-time, it applies to that salary."
+    },
+    {
+      "q": "Can I switch to public health insurance because I work part-time during leave?",
+      "a": "If your reduced salary falls below the income threshold, compulsory public insurance can start. You can apply for exemption within three months to stay private for the leave period."
+    }
+  ],
+  "related": [
+    "/guides/private-health-insurance-pregnancy-birth-germany",
+    "/family-health-insurance-germany",
+    "/switching-from-public-to-private-health-insurance",
+    "/guides/switch-from-private-to-public-health-insurance-germany"
+  ],
+  "sources": [
+    {
+      "name": "SGB V section 224, contribution exemption with Elterngeld (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__224.html"
+    },
+    {
+      "name": "SGB V section 8, exemption from compulsory insurance (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__8.html"
+    },
+    {
+      "name": "BEEG section 15, part-time during parental leave (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/beeg/__15.html"
+    },
+    {
+      "name": "BEEG section 2, amount of Elterngeld (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/beeg/__2.html"
+    },
+    {
+      "name": "SGB V section 257, employer subsidy (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__257.html"
+    },
+    {
+      "name": "Association of private health insurers: private insurance during maternity protection and parental leave",
+      "url": "https://www.pkv.de/wissen/private-krankenversicherung/leistungen-und-erstattung/privatversichert-in-mutterschutz-und-elternzeit/"
+    }
+  ],
+  "reviewer": 1
+}

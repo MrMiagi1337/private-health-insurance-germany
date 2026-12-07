@@ -1,0 +1,107 @@
+{
+  "slug": "vorvertragliche-anzeigepflicht",
+  "term": "Vorvertragliche Anzeigepflicht",
+  "en": "Pre-contractual disclosure duty",
+  "title": "Pre-Contractual Disclosure Duty in Germany",
+  "description": "The pre-contractual disclosure duty in German private health insurance: what you must tell the insurer, the four fault levels and time limits. Free advice.",
+  "short": "The Vorvertragliche Anzeigepflicht is your duty to answer the insurer's health questions fully and truthfully before you sign (§ 19 VVG). If you do not, the insurer may adjust the contract or withdraw from it, depending on how much you are at fault. Termination is possible only outside full private health insurance.",
+  "keyFacts": [
+    "You must disclose known risk circumstances that the insurer asks about in text form (§ 19 Abs. 1 VVG).",
+    "Consequences depend on four levels: no fault, slight negligence, gross negligence, intent.",
+    "The insurer must have warned you in a separate text-form notice (§ 19 Abs. 5 VVG).",
+    "It must act within one month of learning of the breach (§ 21 Abs. 1 VVG).",
+    "In health insurance its rights expire after three years (§ 194 Abs. 1 VVG), or ten for intent or fraud (§ 21 Abs. 3 VVG).",
+    "Compulsory care insurance cannot be withdrawn from or terminated by the insurer (§ 110 SGB XI)."
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "h": "What the duty is",
+      "html": "<p>Before you make your contract declaration, you must tell the insurer the risk circumstances you know that matter for its decision and that it asked you about in text form (§ 19 Abs. 1 VVG). You are not obliged to volunteer everything, only to answer the questions asked, completely and truthfully. The rule applies to <a href=\"/glossary/vorerkrankung\">pre-existing conditions</a> and to the <a href=\"/glossary/gesundheitspruefung\">health assessment</a>.</p>"
+    },
+    {
+      "id": "scope",
+      "h": "Scope and lookback periods",
+      "html": "<p>The questions define the scope. Each insurer sets its own lookback periods: shorter for outpatient care, longer for hospital stays and longest for psychotherapy. Count back from the day you submit your application, and include questions the insurer asks after your application but before it accepts you. Anything the insurer does not ask is not part of the duty.</p>"
+    },
+    {
+      "id": "fault-levels",
+      "h": "What happens at each fault level?",
+      "html": "<h3>No fault</h3><p>The duty covers only circumstances you know (§ 19 Abs. 1 VVG). If you did not know about a diagnosis, there is no breach and the insurer has no right to withdraw or terminate.</p><h3>Slight negligence</h3><p>The insurer cannot withdraw. If it would have accepted you on other terms, those terms apply back to the start of the contract (§ 19 Abs. 4 VVG). Otherwise it may terminate with one month's notice (§ 19 Abs. 3 VVG), but not a full private health insurance that meets the duty to insure (§ 206 Abs. 1 VVG). Example: you forgot a short treatment and it would not have changed the decision.</p><h3>Gross negligence</h3><p>The insurer may withdraw, unless it would have concluded the contract on other terms. If it would, those terms apply retroactively, for example a surcharge or an exclusion.</p><h3>Intent or fraud</h3><p>The insurer may withdraw, and for fraud it owes no payment for the claim (§ 21 Abs. 2 VVG). Example: you deliberately hide a known diagnosis.</p><ul><li>If the premium rises by more than 10% or a risk is excluded, you may terminate without notice within one month (§ 19 Abs. 6 VVG).</li></ul>"
+    },
+    {
+      "id": "care",
+      "h": "Compulsory care insurance cannot be cancelled",
+      "html": "<p>For the compulsory long-term care insurance, private insurers must accept applicants and are barred from withdrawing from or terminating the contract (§ 110 Abs. 4 SGB XI). The rules above therefore concern the health insurance part. See <a href=\"/glossary/pflegepflichtversicherung\">Pflegepflichtversicherung</a> and <a href=\"/glossary/pflegegrad\">Pflegegrad</a>.</p>"
+    },
+    {
+      "id": "limits",
+      "h": "Time limits for the insurer",
+      "html": "<ul><li>The insurer must assert its rights in writing within one month of learning of the breach, and state the facts (§ 21 Abs. 1 VVG).</li><li>In health insurance its rights expire three years after the contract is concluded, unless the insured event occurred earlier (§ 21 Abs. 3 VVG with § 194 Abs. 1 VVG).</li><li>If you acted intentionally or fraudulently, the period is ten years.</li></ul><p>These limits do not make an omission safe. They only limit how long the risk lasts.</p>"
+    },
+    {
+      "id": "warning",
+      "h": "What if there was no separate warning notice?",
+      "html": "<p>The insurer's rights exist only if it warned you in a separate text-form notice about the consequences of a breach (§ 19 Abs. 5 VVG). They also do not apply if the insurer knew of the circumstance or knew your answer was wrong. If the notice is missing, ask a lawyer or consumer adviser how that affects your case. Do not rely on the gap when you apply.</p>"
+    },
+    {
+      "id": "proof",
+      "h": "Who must prove what",
+      "html": "<ul><li>The insurer must show that it asked the question and that your answer was wrong or incomplete.</li><li>You must show that your breach was neither intentional nor grossly negligent, if the insurer wants to withdraw (§ 19 Abs. 3 VVG).</li></ul>"
+    },
+    {
+      "id": "expert-tip",
+      "h": "Expert tip: use your medical records",
+      "html": "<p><strong>Tip:</strong> your doctors and your public insurer hold records you may have forgotten. Request them before you complete the form, and compare them with your answers. An anonymous <a href=\"/guides/risikovoranfrage-anonymous-pre-check\">pre-check</a> lets you test the facts without an application on record.</p>"
+    },
+    {
+      "id": "steps",
+      "h": "Four steps to accurate answers",
+      "html": "<ol><li>Request your records from doctors and insurers.</li><li>List diagnoses, dates and treatments within each lookback period.</li><li>Answer every question completely. When unsure, say so and ask your broker.</li><li>Keep a copy of the signed form and the insurer's warning notice.</li></ol>"
+    },
+    {
+      "id": "history",
+      "h": "A short history of the rules",
+      "html": "<p>The current model comes from the reform of the insurance contract act that took effect on 1 January 2008. Before that, a breach often ended the insurer's duty to pay entirely. Since 2008 the outcome depends on your degree of fault and on whether the insurer would have contracted on other terms. A <a href=\"/free-consultation\">free consultation</a> helps you prepare your answers.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What if I forgot a minor visit?",
+      "a": "Slight negligence rules out withdrawal. At most the insurer adds the terms it would have offered, such as a surcharge, and a full private health insurance cannot be terminated by the insurer (§ 206 VVG). Nothing changes if the insurer would have decided the same way. Complete answers are still the safe route."
+    },
+    {
+      "q": "Does the duty apply after the contract starts?",
+      "a": "It applies until you make your contract declaration, and to questions the insurer asks before it accepts you."
+    }
+  ],
+  "related": [
+    "vorerkrankung",
+    "gesundheitspruefung",
+    "risikozuschlag",
+    "pflegepflichtversicherung",
+    "his"
+  ],
+  "sources": [
+    {
+      "name": "§ 19 VVG, Anzeigepflicht",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
+    },
+    {
+      "name": "§ 21 VVG, Ausübung der Rechte des Versicherers",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__21.html"
+    },
+    {
+      "name": "§ 110 SGB XI, Kontrahierungszwang der privaten Pflegeversicherung",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__110.html"
+    },
+    {
+      "name": "§ 194 VVG, Anzuwendende Vorschriften (Krankenversicherung)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__194.html"
+    },
+    {
+      "name": "§ 206 VVG, Kündigung des Versicherers",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__206.html"
+    }
+  ]
+}

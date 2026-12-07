@@ -1,0 +1,127 @@
+{
+  "slug": "selbststaendige-freiberufler",
+  "term": "Selbstständige und Freiberufler",
+  "en": "Self-employed and freelancers",
+  "title": "Self-Employed Health Insurance Germany: Freelancer Rules",
+  "description": "Health insurance for self-employed people and freelancers in Germany: public minimum, private choice at any income, sick pay and tax. Free advice.",
+  "short": "Self-employed people and freelancers are not compulsorily insured in the public system. You choose public or private health insurance and pay the full premium yourself, because no employer shares it. Private insurance has no income threshold.",
+  "keyFacts": [
+    "Main-occupation self-employed people are not compulsorily insured (§ 5 Abs. 5 SGB V).",
+    "No employer pays half. You carry the whole premium in both systems.",
+    "Private insurance is open at any income, subject to the health check.",
+    "The public minimum contribution is based on EUR 1,318.33 a month in 2026.",
+    "Sick pay is not automatic. You arrange it, in either system.",
+    "Basic health and care premiums are tax deductible (§ 10 EStG)."
+  ],
+  "sections": [
+    {
+      "id": "who",
+      "h": "Who counts as self-employed",
+      "html": "<p>The term covers freelancers (Freiberufler) such as designers, consultants, translators and developers, and tradespeople with a business (Gewerbetreibende). If self-employment is your main occupation, you are not compulsorily insured in the public system (§ 5 Abs. 5 SGB V). The law presumes a main occupation if you regularly employ at least one employee beyond a mini-job in connection with your work. You can still join public insurance voluntarily. If your self-employment is only a side job next to a regular job, the employee rules usually apply instead. Our <a href=\"/health-insurance-freelancers-germany\">freelancer insurance guide</a> covers the full picture.</p>"
+    },
+    {
+      "id": "employer-share",
+      "h": "No employer share",
+      "html": "<p>Employees pay about half of the public premium. The employer pays the rest (§ 249 SGB V). As self-employed you pay all of it. When you compare an old salary slip with a new freelance quote, compare the full premium, not just your former employee share.</p><p><strong>Worked example (public insurance):</strong> a freelancer with EUR 60,000 profit a year has EUR 5,000 a month, which is below the 2026 ceiling of EUR 5,812.50. The general rate of 14.6% plus the average additional contribution of 2.9% is 17.5%, so EUR 875 a month for health. Care insurance at the 2026 rate of 3.6% adds EUR 180, or EUR 210 at 4.2% if you have no children. Your own fund's additional contribution can differ from the average.</p>"
+    },
+    {
+      "id": "no-threshold",
+      "h": "No income threshold for private insurance",
+      "html": "<p>Employees need a salary above the Versicherungspflichtgrenze (EUR 77,400 in 2026, EUR 84,150 in 2027) to leave public insurance. Self-employed people do not, because they are not compulsorily insured in the first place. You can apply to a private insurer at any income. The insurer still decides on your health check, so an <a href=\"/guides/risikovoranfrage-anonymous-pre-check\">anonymous pre-check</a> before you apply is sensible.</p><p>Choose with care when your income is irregular: private premiums do not fall in a weak year. See the <a href=\"/private-health-insurance-cost\">cost guide</a>.</p>"
+    },
+    {
+      "id": "public-minimum",
+      "h": "Public insurance: minimum contribution and base",
+      "html": "<p>Public contributions are based on your income, with a floor. For voluntary members who are main-occupation self-employed, the floor in 2026 is EUR 1,318.33 a month, which is one third of the monthly reference amount of EUR 3,955. The ceiling is EUR 5,812.50 a month (EUR 69,750 a year).</p><ul><li>At the floor, health insurance is about EUR 231 a month at 17.5%, plus care insurance of roughly EUR 47 at 3.6%.</li><li>The reduced rate of 14.0% applies if you have no claim to sick pay.</li><li>The fund bases your premium on your tax assessment, so it is corrected once the assessment is known.</li></ul><p>For 2027 the ceiling rises to EUR 76,500 a year, and the average additional contribution stays at 2.9% (set by the Federal Ministry of Health on 30 October 2026). A care reform still in parliament in December 2026 plans to raise the childless surcharge in care insurance from 2027.</p>"
+    },
+    {
+      "id": "sick-pay",
+      "h": "Sick pay in private insurance",
+      "html": "<p>As self-employed, you have no employer to continue your pay. Private daily sickness benefit (<a href=\"/glossary/krankentagegeld\">Krankentagegeld</a>) pays a fixed amount per day once a waiting period has passed. The main settings are:</p><ul><li>The daily amount, which the insurer limits to your net income.</li><li>The waiting period, offered in several steps. A longer wait lowers the premium.</li><li>The end of benefit, such as a set number of days or the end of the illness.</li></ul><p>In public insurance, <a href=\"/glossary/krankengeld\">Krankengeld</a> follows its own rules for self-employed members.</p>"
+    },
+    {
+      "id": "good-to-know",
+      "h": "Good to know",
+      "html": "<p><strong>Summary:</strong> as a freelancer you pay the whole premium, you choose the system, and private insurance does not ask for an income minimum but does ask for a health check. Decide on the full picture: premium today, sick pay, family members and what happens if income drops.</p>"
+    },
+    {
+      "id": "tax",
+      "h": "Tax deductibility in both systems",
+      "html": "<p>Premiums for basic health and care insurance are deductible as special expenses (§ 10 EStG). In private insurance, only the part for basic benefits counts, and in public insurance the part meant for sick pay is excluded. The effect depends on your marginal tax rate. See <a href=\"/glossary/steuerliche-absetzbarkeit\">tax deductibility</a> and ask your tax adviser to confirm your case.</p>"
+    },
+    {
+      "id": "comparison",
+      "h": "Cost comparison for a stated profile",
+      "html": "<p>Take a single freelancer, 32, no children, profit EUR 60,000. Public: about EUR 1,085 a month for health and care insurance as above, rising and falling with profit up to the ceiling. Private: the premium does not depend on profit. It depends on your age at entry, health and tariff, so only a personal quote shows it. If your profit is above the ceiling, public contributions stop rising and a private tariff can compare well. If your profit is low or varies, the public minimum is a safer base. We never quote insurer premiums without your data.</p>"
+    },
+    {
+      "id": "case",
+      "h": "Illustrative case: a freelancer with a child",
+      "html": "<p>This is an illustrative scenario, not a real person. A freelance developer plans to have a child in two years. In public insurance the child is covered by family insurance if the income conditions are met (§ 10 SGB V). In private insurance the child needs a separate premium, but a newborn can usually be added without a new health check if you apply in time (<a href=\"/glossary/kindernachversicherung\">Kindernachversicherung</a>). The right choice depends on income, plans and risk appetite. Our <a href=\"/guides/private-health-insurance-pregnancy-birth-germany\">pregnancy and birth guide</a> adds the details.</p><p>A <a href=\"/free-consultation\">free consultation</a> compares both routes for your numbers.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a freelancer join public health insurance?",
+      "a": "Yes, voluntarily, with a minimum contribution base. Compulsory membership does not apply to main-occupation self-employed people."
+    },
+    {
+      "q": "Do I get sick pay automatically?",
+      "a": "No. In private insurance you must buy daily sickness benefit. In public insurance, entitlement depends on your rate and election."
+    }
+  ],
+  "related": [
+    "versicherungspflicht",
+    "krankentagegeld",
+    "krankengeld",
+    "steuerliche-absetzbarkeit",
+    "kindernachversicherung",
+    "beitragsbemessungsgrenze"
+  ],
+  "sources": [
+    {
+      "name": "§ 5 SGB V, Versicherungspflichtige",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+    },
+    {
+      "name": "§ 240 SGB V, Beitragspflichtige Einnahmen freiwilliger Mitglieder",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__240.html"
+    },
+    {
+      "name": "§ 243 SGB V, Ermäßigter Beitragssatz",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__243.html"
+    },
+    {
+      "name": "§ 10 EStG, Sonderausgaben",
+      "url": "https://www.gesetze-im-internet.de/estg/__10.html"
+    },
+    {
+      "name": "BMG, Beiträge der gesetzlichen Krankenversicherung",
+      "url": "https://www.bundesgesundheitsministerium.de/beitraege"
+    },
+    {
+      "name": "BMG, Pflegeversicherung Finanzierung (3,6 % und Zuschlag Kinderlose)",
+      "url": "https://www.bundesgesundheitsministerium.de/themen/pflege/online-ratgeber-pflege/die-pflegeversicherung/finanzierung/seite"
+    },
+    {
+      "name": "Deutsche Rentenversicherung, Rechengrößen 2027",
+      "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260922-sv-rechengroessen-vo-2027"
+    },
+    {
+      "name": "zm-online, Durchschnittlicher Zusatzbeitragssatz 2027 beträgt 2,9 Prozent",
+      "url": "https://www.zm-online.de/news/detail/durchschnittlicher-zusatzbeitragssatz-2027-betraegt-29-prozent"
+    },
+    {
+      "name": "TK, Bezugsgrößen 2026",
+      "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq/zahlen-und-grenzwerte/bezugsgroessen-2033030"
+    },
+    {
+      "name": "§ 249 SGB V, Tragung der Beiträge bei versicherungspflichtiger Beschäftigung",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__249.html"
+    },
+    {
+      "name": "BMG, Bekanntmachung durchschnittlicher Zusatzbeitragssatz 2026 (BAnz 10.11.2025)",
+      "url": "https://www.bundesanzeiger.de/pub/publication/oUJYVk8GYRXybnb9Y4h"
+    }
+  ]
+}

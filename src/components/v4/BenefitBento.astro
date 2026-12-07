@@ -1,0 +1,98 @@
+---
+// Four advantages of private health insurance as a photo bento. Every figure has a source link.
+interface Props { headingLevel?: 'h2' | 'h3' }
+const { headingLevel = 'h2' } = Astro.props;
+const H = headingLevel;
+---
+<section class="sec bb" id="advantages" aria-labelledby="bb-t">
+  <div class="wrap">
+    <span class="tag">Four advantages</span>
+    <H id="bb-t" class="bb-h">Why choose <span class="acc">private health insurance?</span></H>
+    <p class="bb-lede">More benefits, often for a lower premium. The one people notice first: <b>faster specialist appointments.</b></p>
+
+    <div class="bb-grid">
+      <article class="bb-tile bb-wait">
+        <div class="bb-txt">
+          <h3>Specialist appointments, sooner</h3>
+          <p>In a randomised field study, publicly insured callers waited about twice as long for a specialist appointment as privately insured callers.</p>
+          <div class="bb-bars" aria-label="Average wait for a specialist appointment">
+            <div class="bb-row"><span>Private patients</span><b>12 days</b><i style="--w:48%"></i></div>
+            <div class="bb-row pub"><span>Public patients</span><b>25 days</b><i style="--w:100%"></i></div>
+          </div>
+          <small><a href="https://idw-online.de/de/news750098" rel="noopener nofollow" target="_blank">RWI Leibniz Institute study, 2020</a></small>
+        </div>
+        <img src="/images/photos/benefit-specialist-practice.webp" alt="Doctor talking with a patient in a bright specialist practice in Germany" width="1200" height="896" loading="lazy" decoding="async" />
+      </article>
+
+      <article class="bb-tile bb-room">
+        <img src="/images/photos/benefit-hospital-single-room.webp" alt="Patient reading in a single hospital room with private health insurance" width="1200" height="805" loading="lazy" decoding="async" />
+        <div class="bb-txt">
+          <h3>Your own room in hospital</h3>
+          <p>With hospital extras in your plan, you can choose a single or two-bed room and treatment by the head physician (Chefarzt).</p>
+        </div>
+      </article>
+
+      <article class="bb-tile bb-dent">
+        <img src="/images/photos/benefit-dentist.webp" alt="Dentist explaining a treatment plan to a patient" width="1200" height="896" loading="lazy" decoding="async" />
+        <div class="bb-txt">
+          <h3>Crowns and implants</h3>
+          <p>From 2027, public health insurance pays a fixed subsidy of 50 to 65% of the standard treatment. Good private plans pay a share of your real bill instead.</p>
+          <strong class="bb-num">75 to 100%</strong>
+          <span class="bb-cap">of the dental bill, depending on your plan</span>
+        </div>
+      </article>
+
+      <article class="bb-tile bb-refund">
+        <div class="bb-txt">
+          <h3>Claim-free years pay back</h3>
+          <p>Many insurers refund premiums if you send in no bills for a year. After several claim-free years, some plans return several months of premiums.</p>
+          <strong class="bb-num">Up to 6</strong>
+          <span class="bb-cap">monthly premiums back, depending on plan</span>
+          <small><a href="https://www.pkv.de/verband/presse/meldungen/beitragsrueckerstattung-der-privaten-krankenversicherer-weiter-auf-hohem-niveau/" rel="noopener nofollow" target="_blank">PKV-Verband, 2025</a></small>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<style>
+  .bb-h{margin:14px 0 10px}
+  .bb-h .acc{color:var(--teal)}
+  .bb-lede{color:var(--muted);font-size:18px;margin-bottom:34px}
+  .bb-lede b{color:var(--ink)}
+  .bb-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:16px}
+  .bb-tile{border-radius:20px;overflow:hidden;display:flex;min-height:0}
+  .bb-tile img{object-fit:cover;width:100%;height:100%;display:block}
+  .bb-txt{padding:28px;display:flex;flex-direction:column;gap:10px}
+  .bb-tile h3{font-size:22px;font-weight:900}
+  .bb-tile p{font-size:16px;line-height:1.55}
+  .bb-tile small{font-size:13px;margin-top:auto}
+  .bb-tile small a{color:inherit;opacity:.8}
+
+  .bb-wait{background:var(--teal);color:#fff;display:grid;grid-template-columns:1fr 1fr}
+  .bb-wait p{color:#d9e7e4}
+  .bb-bars{display:grid;gap:14px;margin:10px 0 6px}
+  .bb-row{display:grid;grid-template-columns:1fr auto;align-items:end;gap:4px 10px}
+  .bb-row span{font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:#b9d2cd}
+  .bb-row b{font-size:clamp(28px,3vw,38px);font-weight:900;line-height:1}
+  .bb-row i{grid-column:1 / -1;height:10px;border-radius:999px;background:var(--yellow);width:var(--w)}
+  .bb-row.pub i{background:rgba(255,255,255,.28)}
+
+  .bb-room{flex-direction:column;background:var(--sand-l)}
+  .bb-room img{height:210px}
+  .bb-room p{color:#3d4644}
+
+  .bb-dent{background:var(--teal-d);color:#fff;display:grid;grid-template-columns:1fr 1.15fr}
+  .bb-dent p{color:#d9e7e4}
+  .bb-refund{background:var(--teal-d);color:#fff}
+  .bb-refund p{color:#d9e7e4}
+  .bb-num{display:block;font-size:clamp(30px,3.2vw,40px);font-weight:900;color:var(--yellow);line-height:1;margin-top:auto}
+  .bb-cap{font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:#b9d2cd}
+  .bb-refund small{margin-top:6px}
+
+  @media (max-width:980px){
+    .bb-grid{grid-template-columns:1fr}
+    .bb-wait,.bb-dent{grid-template-columns:1fr}
+    .bb-wait img{height:240px;order:-1}
+    .bb-dent img{height:240px}
+  }
+</style>

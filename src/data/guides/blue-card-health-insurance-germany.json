@@ -10,7 +10,7 @@
     "Contribution ceiling 2027: €76,500 per year, or €6,375 per month.",
     "Public rate 2027: 14.6% plus an average additional rate of 2.9% (BMG, 30 Oct 2026); long-term care 3.6%.",
     "Blue Card minimum salary: 50% of the pension ceiling, or 45.3% for shortage occupations and recent graduates (§ 18g AufenthG).",
-    "Employer subsidy for private cover is capped at €557.81 health plus €114.75 care, €672.56 a month."
+    "Employer subsidy for private health insurance is capped at €557.81 health plus €114.75 care, €672.56 a month."
   ],
   "sections": [
     {
@@ -31,7 +31,7 @@
     {
       "id": "public-cost",
       "h": "What does public health insurance cost on a Blue Card?",
-      "html": "<p>In 2027 the general rate is 14.6% plus an average additional rate of 2.9%, split between you and your employer, so you carry about 8.75% of gross pay for health. Long-term care is 3.6% in total, again shared, with a surcharge for childless members. A rise in that surcharge from 0.6 to 0.9 points is planned and still waits for the Bundesrat on 18 December 2026.</p><p>Contributions are only charged on income up to €6,375 a month (€76,500 a year). Above that, extra salary does not raise your public premium. That ceiling is why public cover looks expensive to high earners and cheap to everyone else.</p><p>If you are employed with a salary above the ceiling, your public premium stops growing, and your employer's share is capped to match. This is the same arithmetic that produces the employer cap for private cover: half of 17.5% of €6,375 is €557.81 for health, and half of 3.6% of €6,375 is €114.75 for care. Our <a href='/guides/health-insurance-changes-germany-2027'>2027 changes guide</a> lists what else moves next year.</p>"
+      "html": "<p>In 2027 the general rate is 14.6% plus an average additional rate of 2.9%, split between you and your employer, so you carry about 8.75% of gross pay for health. Long-term care is 3.6% in total, again shared, with a surcharge for childless members. A rise in that surcharge from 0.6 to 0.9 points is planned and still waits for the Bundesrat on 18 December 2026.</p><p>Contributions are only charged on income up to €6,375 a month (€76,500 a year). Above that, extra salary does not raise your public premium. That ceiling is why public health insurance looks expensive to high earners and cheap to everyone else.</p><p>If you are employed with a salary above the ceiling, your public premium stops growing, and your employer's share is capped to match. This is the same arithmetic that produces the employer cap for private health insurance: half of 17.5% of €6,375 is €557.81 for health, and half of 3.6% of €6,375 is €114.75 for care. Our <a href='/guides/health-insurance-changes-germany-2027'>2027 changes guide</a> lists what else moves next year.</p>"
     },
     {
       "id": "private-choice",
@@ -41,7 +41,7 @@
     {
       "id": "next-step",
       "h": "What should I do before I arrive?",
-      "html": "<ol><li>Ask the embassy which insurance proof it accepts for your visa.</li><li>Arrange short-term cover for the gap before your employer registration starts.</li><li>Compare your contract salary with €84,150 and note whether bonuses are regular.</li><li>Decide public or private within the first weeks, before choices narrow.</li></ol><p>Bettina and Michael are licensed, English-speaking brokers. Book a <a href='/free-consultation'>free consultation</a> and we will tell you honestly which route fits, including when that is public cover.</p>"
+      "html": "<ol><li>Ask the embassy which insurance proof it accepts for your visa.</li><li>Arrange short-term cover for the gap before your employer registration starts.</li><li>Compare your contract salary with €84,150 and note whether bonuses are regular.</li><li>Decide public or private within the first weeks, before choices narrow.</li></ol><p>Bettina and Michael are licensed, English-speaking brokers. Book a <a href='/free-consultation'>free consultation</a> and we will tell you honestly which route fits, including when that is public health insurance.</p>"
     }
   ],
   "faq": [

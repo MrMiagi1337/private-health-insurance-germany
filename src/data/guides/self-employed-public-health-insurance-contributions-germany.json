@@ -1,0 +1,108 @@
+{
+  "slug": "self-employed-public-health-insurance-contributions-germany",
+  "title": "Self-Employed Public Health Insurance Contributions Germany",
+  "description": "Self-employed public health insurance contributions in Germany: how they are set, why back payments happen, 2026 minimum and cap, and how to avoid a bill.",
+  "h1": "Self-Employed Public Health Insurance Contributions in Germany: Why Back Payments Happen",
+  "tag": "Guide · Self-employed",
+  "short": "If you are self-employed and voluntarily insured in public health insurance, your contribution is first set provisionally and corrected once your tax assessment arrives. If you earned more than the provisional figure, the difference is billed retroactively. If you earned less, you get money back.",
+  "keyFacts": [
+    "Provisional contributions are based on your latest income tax assessment; at the start of self-employment they are based on proven expected income (section 240 (4a) SGB V).",
+    "Minimum assessment basis for self-employed members: EUR 1,318.33 per month in 2026 (Federal Ministry of Health).",
+    "2026 income ceiling for health insurance: EUR 5,812.50 per month (EUR 69,750 per year); 2027: EUR 6,375 per month (EUR 76,500 per year).",
+    "General rate 14.6% (14.0% without sickness-pay entitlement), plus the fund's additional rate (2026 average 2.9%) and long-term care 3.6%.",
+    "If you do not prove your actual income within three years after the year ends, the contribution is set at the income ceiling."
+  ],
+  "sections": [
+    {
+      "id": "how-set",
+      "h": "How are self-employed public health insurance contributions calculated?",
+      "html": "<p>As a self-employed person in public health insurance, you are usually a voluntary member. Your contribution is a percentage of your income from self-employment, plus other income such as rent or capital income, between a minimum and a ceiling. The health fund does not know your income for the current year, so it sets the contribution provisionally and corrects it later.</p><p>The rules sit in section 240 of the fifth social code (SGB V). In short:</p><ul><li>The contribution is provisionally set from your latest income tax assessment, from the month after the assessment is issued.</li><li>When you start your business, the provisional contribution is based on the income you prove you expect.</li><li>Once the tax assessment for the year arrives, the fund sets the final contribution on your actual income and settles the difference.</li></ul><p>The rate in 2026: the general rate is 14.6% of income, or 14.0% for members without a sickness-pay entitlement. Add your fund's own additional contribution (the 2026 average is 2.9%, but each fund sets its own) and long-term care insurance at 3.6%, plus 0.6 percentage points if you are childless and over 23. Income counts only up to the ceiling of EUR 5,812.50 per month in 2026, and for self-employed members the minimum basis is EUR 1,318.33 per month. For a full rate breakdown see <a href='/health-insurance-freelancers-germany'>health insurance for freelancers</a>.</p>"
+    },
+    {
+      "id": "low-estimate",
+      "h": "Why does a low income estimate lead to a bill later?",
+      "html": "<p>A new business often has a quiet first year, so you give a low estimate or the fund uses the minimum basis. Your contributions are then small. A strong second year raises your profit, but the contribution still follows the old figure until the tax assessment arrives. When it does, the fund recalculates the earlier months on your real profit and bills the difference at once.</p><p>This is not a penalty. It is the fund collecting the contribution that your income would have produced anyway. The surprise comes from the delay: months or years of low payments are corrected in a single invoice. Giving a lower estimate does not reduce what you finally pay, it only postpones the payment.</p>"
+    },
+    {
+      "id": "example",
+      "h": "Worked example of a shortfall",
+      "html": "<p>This example shows the arithmetic with 2026 rates for a member without sickness-pay entitlement, using the average additional rate of 2.9% and no childless surcharge. It is an illustration, not a quote.</p><ul><li>Rate for health insurance: 14.0% + 2.9% = 16.9%. Long-term care: 3.6%. Total: 20.5%.</li><li>Provisional income used by the fund: EUR 2,500 per month. Contribution: 20.5% of 2,500 = EUR 512.50 per month.</li><li>Actual income per the tax assessment: EUR 5,000 per month. Contribution: 20.5% of 5,000 = EUR 1,025.00 per month.</li><li>Difference: EUR 512.50 per month, or EUR 6,150 for the year, billed as a back payment.</li></ul><p>The ceiling limits the effect: above EUR 5,812.50 per month in 2026, extra income adds no further contribution.</p>"
+    },
+    {
+      "id": "late-assessment",
+      "h": "What happens when your tax assessment arrives late?",
+      "html": "<p>Self-employed people often wait a long time for their income tax assessment. Section 240 (4a) SGB V sets deadlines for this: if you do not prove your actual income within three years after the end of the calendar year, the contribution for that year is finally set at the income ceiling. If you then submit the assessment within twelve months of that decision, the fund recalculates the year on your actual income.</p><p>The final assessment at the ceiling is postponed for twelve months if you show, for example through a letter from the tax office, that no assessment has been issued yet. The takeaway: file your tax return early and send the assessment to your fund as soon as you get it. Answer every request from the fund in writing.</p>"
+    },
+    {
+      "id": "refunds",
+      "h": "Do you get a refund if your income was lower?",
+      "html": "<p>Yes. The final assessment works in both directions. If your actual income was lower than the provisional figure, the fund sets the final contribution lower and the difference is settled in your favour. A refund only follows once you have proven the lower income, usually through the tax assessment. The minimum basis still applies, so you cannot fall below it.</p>"
+    },
+    {
+      "id": "avoid",
+      "h": "Five ways to avoid a back payment",
+      "html": "<ol><li><strong>Estimate realistically.</strong> Use a figure close to your expected profit, not the lowest one that the fund accepts.</li><li><strong>Set money aside.</strong> Keep a share of each invoice in a separate account for contributions and taxes.</li><li><strong>Send the assessment immediately.</strong> The faster the fund has it, the sooner the figure is final.</li><li><strong>Report big changes.</strong> If your income rises or falls a lot during the year, tell the fund and ask for the provisional contribution to be reviewed.</li><li><strong>Never ignore a request.</strong> If you do not prove your income in time, the contribution defaults to the income ceiling.</li></ol><p>Keep a simple routine: once a quarter, compare your profit so far with the income your fund uses. If the gap is large, ask the fund to review the provisional contribution, so that the later correction is smaller. Keep your accounts and tax documents in order, because the fund may ask for proof of your income, and answer within the deadline it sets. Contribution questions are best settled in writing, so that you have a record of what was agreed.</p><p><strong>Good to know:</strong> the contribution depends on your profit, not on your invoices. Costs you can deduct reduce the basis.</p>"
+    },
+    {
+      "id": "private",
+      "h": "How does private health insurance compare for the self-employed?",
+      "html": "<p>Self-employed people can choose private health insurance at any income, see <a href='/private-health-insurance-eligibility'>who is eligible</a>. With private health insurance, the price is set by your entry age, your medical history and the plan, not by your earnings. It is not calculated from your profit and is not reconciled against your tax assessment, so there is no retroactive bill when income rises, and no refund when it falls. The trade-offs are the health assessment, the premium rising over time and each family member paying their own premium. Compare both in <a href='/private-vs-public-health-insurance-germany'>private vs public health insurance</a>.</p><p>Our licensed brokers, Bettina and Michael, run the numbers for your income and family situation. The whole service is free. <a href='/free-consultation'>Book a free consultation</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How are self-employed contributions calculated?",
+      "a": "As a percentage of your income from self-employment and other income such as rent or capital income, between a minimum basis (EUR 1,318.33 per month in 2026) and the ceiling (EUR 5,812.50 per month in 2026). They are provisional until your tax assessment arrives."
+    },
+    {
+      "q": "Why did I get a big bill after a good first year?",
+      "a": "Your contribution was set on a lower provisional figure. When the tax assessment showed your real profit, the fund recalculated the earlier months and billed the difference."
+    },
+    {
+      "q": "Does a low estimate reduce my cost?",
+      "a": "No. It only delays the payment. The final contribution is set on your actual income."
+    },
+    {
+      "q": "What if I do not send my tax assessment?",
+      "a": "If you do not prove your income within three years after the year ends, the contribution is set at the income ceiling for that year."
+    },
+    {
+      "q": "Are overpayments refunded?",
+      "a": "Yes, once you prove a lower income, usually with the tax assessment. The minimum basis still applies."
+    },
+    {
+      "q": "Is private health insurance reconciled against my income?",
+      "a": "No. The premium depends on your age, health and tariff, not on your profit, so there is no retroactive correction."
+    }
+  ],
+  "related": [
+    "/health-insurance-freelancers-germany",
+    "/private-health-insurance-eligibility",
+    "/private-vs-public-health-insurance-germany",
+    "/guides/how-public-health-insurance-contributions-are-calculated",
+    "/free-consultation"
+  ],
+  "sources": [
+    {
+      "name": "SGB V section 240, contributions of voluntary members (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__240.html"
+    },
+    {
+      "name": "Contributions and rates 2026 (Federal Ministry of Health)",
+      "url": "https://www.bundesgesundheitsministerium.de/beitraege/seite"
+    },
+    {
+      "name": "Social insurance figures 2026 (Bundesregierung)",
+      "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsgemessungsgrenzen-2386514"
+    },
+    {
+      "name": "Social insurance figures 2027 (Techniker Krankenkasse)",
+      "url": "https://www.tk.de/firmenkunden/versicherung/jahreswechsel/jw-beitraege-und-rechengroessen/sv-rechengroessen-2027-2227000"
+    },
+    {
+      "name": "Contribution rate long-term care insurance (GKV-Spitzenverband)",
+      "url": "https://www.gkv-spitzenverband.de/pflegeversicherung/pv_grundprinzipien/pflege_beitragssatz/beitragssatz.jsp"
+    }
+  ],
+  "reviewer": 1
+}

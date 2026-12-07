@@ -1,0 +1,96 @@
+{
+  "slug": "kvdr",
+  "term": "KVdR",
+  "en": "Public health insurance for pensioners",
+  "title": "KVdR: Public Health Insurance for Pensioners",
+  "description": "KVdR is compulsory public health insurance for pensioners who were insured about 90% of the second half of their working life. See the rules. Free advice.",
+  "short": "KVdR (Krankenversicherung der Rentner) is compulsory public health insurance for pensioners. You qualify if you were publicly insured, or co-insured, for at least nine tenths of the second half of your working life.",
+  "keyFacts": [
+    "Legal basis: § 5 (1) No. 11 SGB V.",
+    "You need membership or co-insurance for at least nine tenths of the second half of your working life.",
+    "Three years are credited per child. Co-insurance counts as insured time.",
+    "The pension insurer pays half of the contribution on your public pension.",
+    "Only pension, pension-like income and self-employment income count, not rent or capital income."
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "h": "Definition and legal placement",
+      "html": "<p>KVdR sits in § 5 SGB V among the compulsory insured groups. It is the usual route into public insurance for pensioners. Anyone who misses the condition can usually stay a voluntary member, with different contribution rules. See <a href=\"/glossary/gesetzliche-krankenversicherung\">public health insurance</a> for the base system.</p>"
+    },
+    {
+      "id": "eligibility",
+      "h": "Eligibility and the qualifying window",
+      "html": "<p>The window runs from your first job to your pension application. You must have been a member, or co-insured under <a href=\"/glossary/familienversicherung\">Familienversicherung</a>, for at least nine tenths of its second half. For illustration, a working life of 47 years has a second half of 23.5 years, and nine tenths of that is about 21 years. Three years are credited per child. Time married to a member counts as membership until 31 December 1988.</p>"
+    },
+    {
+      "id": "costs",
+      "h": "Contribution costs",
+      "html": "<p>Contributions use the general rate of 14.6% plus your fund's additional rate. You and the pension insurer share the contribution on your public pension equally. Contributions on foreign pensions are borne entirely by the pensioner.</p>"
+    },
+    {
+      "id": "income",
+      "h": "Income treatment",
+      "html": "<p>Under § 237 SGB V, contributions are based on the pension paid, pension-like income and income from self-employment. Rent and capital income are not part of this base for compulsory members.</p>"
+    },
+    {
+      "id": "voluntary",
+      "h": "Compared with voluntary members",
+      "html": "<p>Voluntary members pay on all of their economic capacity (§ 240 SGB V), which can include rent and capital income. That makes KVdR clearly cheaper for people with other income.</p><div><p><strong>Two scenarios</strong></p><ul><li>Pensioner A meets the nine tenths rule: contributions only on pension income, shared with the pension insurer.</li><li>Pensioner B does not: voluntary membership, contributions on all income.</li></ul></div>"
+    },
+    {
+      "id": "professions",
+      "h": "Who often fails",
+      "html": "<p>People who spent much of their working life privately insured, abroad or self-employed with private health insurance can miss the nine tenths. Check your insurance history before retirement, as this decides your options. Read <a href=\"/guides/private-health-insurance-in-retirement-germany\">private health insurance in retirement</a>.</p>"
+    },
+    {
+      "id": "private-question",
+      "h": "The private insurance question",
+      "html": "<p>If you are privately insured when you retire, you usually stay private unless you meet the KVdR rules. Switching back is limited, especially after 55, see § 6 (3a) SGB V and our <a href=\"/guides/switch-from-private-to-public-health-insurance-germany\">switching guide</a>. Privately insured pensioners receive a subsidy from the pension insurer, see <a href=\"/glossary/beitragsentlastung-im-alter\">Beitragsentlastung im Alter</a>.</p>"
+    },
+    {
+      "id": "timeline",
+      "h": "Timeline example",
+      "html": "<ol><li>Start work at 20 and retire at 67: 47 years.</li><li>Second half: 23.5 years.</li><li>Nine tenths: about 21.15 years of insurance needed in that window.</li><li>Add credits, for example three years per child.</li></ol><p>A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I join KVdR if I only lived in Germany for a few years?",
+      "a": "Probably not, because you need insurance for about nine tenths of the second half of your working life. Voluntary membership or private insurance may apply."
+    },
+    {
+      "q": "Does KVdR depend on my pension amount?",
+      "a": "No. The qualifying period decides, and the pension amount only sets the contribution."
+    }
+  ],
+  "related": [
+    "gesetzliche-krankenversicherung",
+    "familienversicherung",
+    "beitragsentlastung-im-alter",
+    "versicherungspflicht",
+    "beitragsbemessungsgrenze"
+  ],
+  "sources": [
+    {
+      "name": "§ 5 SGB V, Versicherungspflicht",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+    },
+    {
+      "name": "§ 237 SGB V, Beitragspflichtige Einnahmen der Rentner",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__237.html"
+    },
+    {
+      "name": "§ 240 SGB V, Freiwillige Mitglieder",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__240.html"
+    },
+    {
+      "name": "§ 249a SGB V, Beitragstragung Rentner",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__249a.html"
+    },
+    {
+      "name": "§ 6 SGB V, Versicherungsfreiheit",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+    }
+  ]
+}

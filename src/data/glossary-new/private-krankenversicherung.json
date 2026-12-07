@@ -1,0 +1,106 @@
+{
+  "slug": "private-krankenversicherung",
+  "term": "Private Krankenversicherung",
+  "en": "Private health insurance",
+  "title": "Private Health Insurance Germany: Definition and Rules",
+  "description": "Private health insurance in Germany explained: who can join, how premiums and reserves work, the one-time health check and the 55+ rule. Free advice.",
+  "short": "Private health insurance (PKV) is a contract-based alternative to the statutory system. Your income plays no part in the price: what counts is how old you are when you join, your medical history and the plan you pick. About 8.8 million people are fully insured this way.",
+  "keyFacts": [
+    "About 8.8 million people were fully privately insured in Germany in 2025 (Verband der Privaten Krankenversicherung).",
+    "Premiums follow age at entry, health and tariff, not income. Part is saved as ageing reserves.",
+    "Ageing reserves exceeded EUR 350 billion at the end of 2025 (Verband der Privaten Krankenversicherung).",
+    "You pass a health check once, at application. It is not repeated later.",
+    "After 55 it is hard to return to public insurance (§ 6 Abs. 3a SGB V)."
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "h": "What private health insurance is",
+      "html": "<p>Private health insurance is a contract with a private insurer that pays for treatment according to the tariff you chose. It is regulated by the insurance contract act (VVG) and the insurance supervision act (VAG), and monitored by BaFin. Everyone resident in Germany must have health insurance, and the private route satisfies this obligation if the tariff meets the legal minimum (§ 193 VVG).</p><ul><li>§ 193 VVG: duty to insure and minimum content of private tariffs.</li><li>§§ 192 to 208 VVG: contract rules for health insurance.</li><li>§ 152 VAG: the Basistarif that every insurer must offer to eligible applicants.</li></ul><p>Read the full overview on our <a href=\"/private-vs-public-health-insurance-germany\">private versus public health insurance</a> page.</p>"
+    },
+    {
+      "id": "differences",
+      "h": "How it differs from public health insurance",
+      "html": "<ul><li>Public premiums are a share of income up to a ceiling. Private premiums depend on age at entry, health and the tariff.</li><li>Public insurance covers children and a spouse without income at no extra premium (from 2028 the member pays a surcharge for a co-insured spouse, with exceptions). In private insurance each person has their own premium (see <a href=\"/family-health-insurance-germany\">family insurance</a>).</li><li>Public benefits follow statutory law and are the same everywhere. Private benefits follow your contract.</li><li>Private insurers build ageing reserves in the premium to soften cost rises in later life.</li><li>Private patients are billed by doctors under the fee schedule and are reimbursed by the insurer (<a href=\"/glossary/kostenerstattungsprinzip\">Kostenerstattungsprinzip</a>).</li></ul>"
+    },
+    {
+      "id": "eligibility",
+      "h": "Who can join",
+      "html": "<ul><li><strong>Employees</strong> whose gross salary is above the Versicherungspflichtgrenze: EUR 77,400 in 2026 and EUR 84,150 in 2027. See <a href=\"/private-health-insurance-employees-germany\">private health insurance for employees</a>.</li><li><strong>Self-employed and freelancers</strong>, at any income. See <a href=\"/health-insurance-freelancers-germany\">freelancer insurance</a>.</li><li><strong>Civil servants</strong>, who combine a Beihilfe state subsidy with a private tariff.</li><li><strong>Students</strong>, who can opt out of public student insurance within three months. See <a href=\"/health-insurance-students-germany\">students</a>.</li></ul><p>The <a href=\"/private-health-insurance-eligibility\">eligibility page</a> and the <a href=\"/private-health-insurance-salary-threshold\">salary threshold guide</a> explain the rules in detail.</p>"
+    },
+    {
+      "id": "pros-cons",
+      "h": "Advantages and drawbacks",
+      "html": "<p><strong>Advantages:</strong></p><ul><li>You choose the benefit level, for example a single room or more dental care.</li><li>The contract does not shrink later. Benefits you agreed cannot be cut by the insurer.</li><li>Shorter waits for appointments are common, although not guaranteed.</li></ul><p><strong>Drawbacks:</strong></p><ul><li>A health check at entry, with possible surcharges or exclusions.</li><li>Premiums can rise over time (<a href=\"/glossary/beitragsanpassung\">Beitragsanpassung</a>) and are not linked to your income.</li><li>You advance the bills and claim reimbursement.</li><li>A family needs several premiums.</li></ul><p>Example: a couple with two children pays four premiums in private insurance, while public insurance covers the children at no extra charge. The calculator on our <a href=\"/private-health-insurance-calculator\">private health insurance calculator</a> page shows what that means for your case.</p>"
+    },
+    {
+      "id": "premium-growth",
+      "h": "Premium growth: what to ask for",
+      "html": "<p>Premiums in both systems rise over time, for different reasons. Public contribution rates and the ceiling are set by the government each year. Private premiums are adjusted when claims costs exceed the calculated level, and an independent trustee must approve each increase (§ 203 VVG). Do not rely on a single average figure. Ask any insurer for the premium history of the exact tariff you consider, over at least ten years, and compare it with the tariff's deductible and refund features. A tariff that has been stable is a better sign than a low starting price. Our <a href=\"/private-health-insurance-cost\">cost guide</a> and the <a href=\"/glossary/altersrueckstellung\">Altersrückstellung</a> entry explain the mechanics.</p>"
+    },
+    {
+      "id": "health-check",
+      "h": "The health check happens once",
+      "html": "<p><strong>Good to know:</strong> the health review takes place at application, not every year. If the insurer accepts you, your health in later years does not change the contract terms. Your answers must be complete and true, because a wrong answer can let the insurer withdraw later. See <a href=\"/glossary/vorvertragliche-anzeigepflicht\">pre-contractual disclosure</a> and the <a href=\"/guides/risikovoranfrage-anonymous-pre-check\">anonymous pre-check</a>.</p>"
+    },
+    {
+      "id": "return-55",
+      "h": "Returning to public insurance after 55",
+      "html": "<p>Going back to the public system gets difficult once you pass 55. If you become compulsorily insured after 55, you stay exempt where you were not publicly insured in the previous five years and were exempt or not compulsorily insured for at least half of that time (§ 6 Abs. 3a SGB V). In practice, many people over 55 cannot go back. Read our guide on <a href=\"/guides/switch-from-private-to-public-health-insurance-germany\">switching from private to public health insurance</a> before you decide to join.</p>"
+    },
+    {
+      "id": "steps",
+      "h": "The application in six steps",
+      "html": "<ol><li>Check that you are eligible, using the <a href=\"/private-health-insurance-eligibility\">Eligibility Check</a>.</li><li>Collect your medical history for the questionnaire.</li><li>Run an anonymous pre-check with a broker, if you have conditions.</li><li>Compare tariffs and choose benefits and deductible.</li><li>Submit the application and answer the health questions in full.</li><li>Receive the insurer decision, then cancel your public insurance within the notice period.</li></ol><p>All six steps are free with us. A <a href=\"/free-consultation\">free consultation</a> takes you through them.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is private health insurance only for high earners?",
+      "a": "No. Employees need a salary above the threshold, but freelancers and the self-employed can choose it at any income."
+    },
+    {
+      "q": "Do I pay a premium for my spouse and children?",
+      "a": "Yes. Each insured person has their own premium. Public insurance has family insurance for spouses and children without income."
+    },
+    {
+      "q": "Can the insurer cancel my contract if I get ill?",
+      "a": "In full health insurance that meets the duty to insure, the insurer cannot terminate the contract in the ordinary way (§ 206 VVG)."
+    }
+  ],
+  "related": [
+    "versicherungspflichtgrenze",
+    "basistarif",
+    "altersrueckstellung",
+    "gesundheitspruefung",
+    "beitragsanpassung",
+    "vorerkrankung",
+    "risikozuschlag"
+  ],
+  "sources": [
+    {
+      "name": "§ 193 VVG, Versicherungspflicht",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__193.html"
+    },
+    {
+      "name": "§ 203 VVG, Prämienänderung",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__203.html"
+    },
+    {
+      "name": "§ 206 VVG, Kündigung des Versicherers",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__206.html"
+    },
+    {
+      "name": "§ 6 SGB V, Versicherungsfreiheit",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+    },
+    {
+      "name": "§ 8 SGB V, Befreiung von der Versicherungspflicht",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__8.html"
+    },
+    {
+      "name": "Verband der Privaten Krankenversicherung, Branchenzahlen 2025",
+      "url": "https://www.pkv.de/verband/presse/pressemitteilungen/pkv-branchenzahlen-private-krankenversicherung-auch-2025-mit-stabilem-wachstum/"
+    }
+  ]
+}

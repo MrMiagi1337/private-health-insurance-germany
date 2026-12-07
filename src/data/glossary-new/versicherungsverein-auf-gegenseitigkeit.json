@@ -1,0 +1,69 @@
+{
+  "slug": "versicherungsverein-auf-gegenseitigkeit",
+  "term": "Versicherungsverein auf Gegenseitigkeit",
+  "en": "Mutual insurance association",
+  "title": "Mutual Insurer (VVaG): Versicherungsverein Explained",
+  "description": "A Versicherungsverein auf Gegenseitigkeit (VVaG) is a mutual insurer owned by its policyholders. See what it means for private health insurance.",
+  "short": "A Versicherungsverein auf Gegenseitigkeit (VVaG) is an insurer owned by its policyholders, who are its members. It has no outside shareholders. Several private health insurers in Germany are mutuals, and surplus benefits members, not investors.",
+  "keyFacts": [
+    "The legal form is regulated in the insurance supervision act (VAG), from § 171.",
+    "Policyholders are the members and owners. There are no shareholders.",
+    "A supreme body, usually a members' or delegates' meeting, controls the association.",
+    "Surplus stays in the company for members, for example in premium refunds.",
+    "A mutual is not automatically cheaper or better. Compare tariffs, not legal forms."
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "h": "What a mutual insurer is",
+      "html": "<p>A Versicherungsverein auf Gegenseitigkeit (often written VVaG or a.G.) is an association that insures its members on the principle of mutuality. It gains legal capacity when the supervisory authority permits it to operate as such (§ 171 VAG). The people who buy the insurance become members of the association. The members share the risk, and the insurer exists to serve them rather than to pay a dividend.</p>"
+    },
+    {
+      "id": "governance",
+      "h": "Ownership and governance by members",
+      "html": "<p>In a mutual, the members are the owners in a legal sense, but they do not hold tradable shares. They exercise their rights through the supreme body of the association, which can be a general meeting or a meeting of elected delegates. This body elects or confirms the supervisory board and approves key decisions, such as the use of surplus. In large mutuals, members rarely attend in person, so delegates act for them. When your membership ends, so does your stake.</p>"
+    },
+    {
+      "id": "stock-company",
+      "h": "Compared with a stock corporation",
+      "html": "<p>A stock corporation (Aktiengesellschaft) is owned by shareholders who expect a return on capital. A mutual has no shareholders, so profit is not paid out to outside owners. Both forms are supervised by BaFin and must meet the same solvency and reserve rules. Both can price risk well or badly. The legal form tells you who owns the company, not how good a tariff is.</p>"
+    },
+    {
+      "id": "private-health",
+      "h": "What it means for private health insurance",
+      "html": "<p>In <a href=\"/private-vs-public-health-insurance-germany\">private health insurance</a>, a mutual's surplus goes to its members through premium refunds, reserves and, in some cases, premium relief. See <a href=\"/glossary/beitragsrueckerstattung\">Beitragsrückerstattung</a> and <a href=\"/glossary/altersrueckstellung\">Altersrückstellung</a>. This is a structural advantage if the insurer is run well. It is not a promise.</p><ul><li>Ask how the surplus was used in recent years.</li><li>Ask whether refunds are binding in the tariff or only possible.</li><li>Do not choose by legal form alone. Premium, benefits and <a href=\"/glossary/beitragsanpassung\">premium adjustment</a> history matter more.</li></ul><p><strong>Membership</strong> in a mutual usually ends with the insurance contract. If you cancel, you lose your say in the association.</p>"
+    },
+    {
+      "id": "providers",
+      "h": "Mutual insurers among the providers we profile",
+      "html": "<p>Among the insurers on our site, several operate as mutuals or are part of a mutual group, including <a href=\"/health-insurance-companies-germany/debeka\">Debeka</a>, <a href=\"/health-insurance-companies-germany/continentale\">Continentale</a>, <a href=\"/health-insurance-companies-germany/hallesche\">Hallesche</a>, <a href=\"/health-insurance-companies-germany/lkh\">LKH</a> and <a href=\"/health-insurance-companies-germany/signal-iduna\">Signal Iduna</a>. Other insurers, such as <a href=\"/health-insurance-companies-germany/allianz\">Allianz</a>, <a href=\"/health-insurance-companies-germany/axa\">AXA</a> and <a href=\"/health-insurance-companies-germany/dkv\">DKV</a>, are stock corporations. Check the exact legal name of the company that carries the risk before you apply, because large groups use several legal entities. See the <a href=\"/health-insurance-companies-germany\">full list of insurers</a>.</p>"
+    },
+    {
+      "id": "good-to-know",
+      "h": "Good to know",
+      "html": "<p><strong>Tip:</strong> a mutual's motto is that members are the owners. For you as a customer, what counts is concrete: the tariff terms, the refund history and the price trend over ten years. Ask to see them. Our <a href=\"/best-health-insurance-germany\">best health insurance guide</a> explains how we compare.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I get paid out as a member?",
+      "a": "Not as a dividend. Surplus is used for members, for example as premium refunds or reserves, as the association decides."
+    },
+    {
+      "q": "Is a mutual safer?",
+      "a": "Both mutuals and stock corporations are supervised by BaFin and must meet the same reserve rules. Safety depends on the insurer, not only the legal form."
+    }
+  ],
+  "related": [
+    "beitragsrueckerstattung",
+    "altersrueckstellung",
+    "beitragsanpassung",
+    "private-krankenversicherung"
+  ],
+  "sources": [
+    {
+      "name": "§ 171 VAG, Rechtsfähigkeit des Versicherungsvereins",
+      "url": "https://www.gesetze-im-internet.de/vag_2016/__171.html"
+    }
+  ]
+}

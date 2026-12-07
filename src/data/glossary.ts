@@ -12,7 +12,7 @@ export interface GlossaryEntry {
   sources: { name: string; url: string }[];
 }
 
-export const glossary: GlossaryEntry[] = [
+const glossaryBase: GlossaryEntry[] = [
   {
     "slug": "anwartschaftsversicherung",
     "term": "Anwartschaftsversicherung",
@@ -219,7 +219,7 @@ export const glossary: GlossaryEntry[] = [
       {
         "id": "duty-to-disclose",
         "h": "The duty to disclose",
-        "html": "<p>Under § 19 VVG you must report every circumstance the insurer asked about. If you leave something out intentionally or through gross negligence, the insurer can withdraw from the contract. With gross negligence, it cannot withdraw if it would have accepted you on other terms; those terms then apply instead. If the breach was neither intentional nor grossly negligent, the insurer cannot withdraw, but it may adjust the terms. For full cover that meets the insurance duty, the insurer cannot terminate the contract (§ 206 (1) VVG). The insurer must first have told you of these consequences in text form.</p><p>For you this means: never guess, never \"forget\" an earlier treatment. Pull your records or ask your doctor.</p>"
+        "html": "<p>Under § 19 VVG you must report every circumstance the insurer asked about. If you leave something out intentionally or through gross negligence, the insurer can withdraw from the contract. Where you were grossly negligent, the insurer may not withdraw if it would still have insured you on different terms; in that case those different terms become part of your contract. If the breach was neither intentional nor grossly negligent, the insurer cannot withdraw, but it may adjust the terms. For full cover that meets the insurance duty, the insurer cannot terminate the contract (§ 206 (1) VVG). The insurer must first have told you of these consequences in text form.</p><p>For you this means: never guess, never \"forget\" an earlier treatment. Pull your records or ask your doctor.</p>"
       },
       {
         "id": "for-you",
@@ -1619,3 +1619,7 @@ export const glossary: GlossaryEntry[] = [
     ]
   }
 ];
+
+// Newer entries live as one JSON file each in ./glossary-new (written and fact-checked per file).
+const extra = import.meta.glob<{ default: GlossaryEntry }>('./glossary-new/*.json', { eager: true });
+export const glossary: GlossaryEntry[] = [...glossaryBase, ...Object.values(extra).map((m) => m.default)];

@@ -1,0 +1,86 @@
+---
+// "Your written comparison" block: checklist left, stacked sample document right (numbers blurred on purpose).
+interface Props { cta?: boolean }
+const { cta = true } = Astro.props;
+const cols = [
+  { t: 'Private plan A', sub: 'Tariff with hospital extras' },
+  { t: 'Private plan B', sub: 'Tariff with deductible' },
+  { t: 'Public health insurance', sub: 'Statutory fund' },
+];
+---
+<section class="sec warm cs" aria-labelledby="cs-t">
+  <div class="wrap cs-grid">
+    <div class="cs-l">
+      <span class="tag">After your call</span>
+      <h2 id="cs-t">Your <span class="acc">written comparison</span></h2>
+      <ul class="cs-checks">
+        <li>Private or public: which suits you</li>
+        <li>Your monthly cost after the employer share</li>
+        <li>The earliest date you can start</li>
+        <li>Answers to the questions you brought</li>
+      </ul>
+      {cta ? (
+        <a class="btn yel" href="/free-consultation">Book your free video call <span aria-hidden="true">&rarr;</span></a>
+      ) : (
+        <p class="cs-note">You get it by email after your call. Free, and you decide in your own time.</p>
+      )}
+    </div>
+    <figure class="cs-doc">
+      <div class="cs-page p3" aria-hidden="true"><span>Dental benefits</span></div>
+      <div class="cs-page p2" aria-hidden="true"><span>Outpatient benefits</span></div>
+      <div class="cs-page p1">
+        <div class="cs-top"><b>Private Health Insurance Germany</b><small>Benefit comparison</small></div>
+        <div class="cs-client"><b>Your name</b><small>Start date: 1 January 2027</small></div>
+        <div class="cs-bar">Monthly premium breakdown</div>
+        <div class="cs-cols">
+          {cols.map((c) => (
+            <div class="cs-col">
+              <b>{c.t}</b><small>{c.sub}</small>
+              <i></i><i class="s"></i><i></i><i class="s"></i>
+              <hr />
+              <em>Employer share</em><i class="num dim"></i>
+              <em>You pay</em><i class="num"></i>
+            </div>
+          ))}
+        </div>
+      </div>
+      <figcaption>Sample layout. Your own comparison shows your real figures.</figcaption>
+    </figure>
+  </div>
+</section>
+<style>
+  .cs-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:center}
+  .cs-l h2{margin:14px 0 22px}
+  .cs-l h2 .acc{color:var(--teal)}
+  .cs-checks{list-style:none;display:grid;gap:12px;margin-bottom:30px}
+  .cs-checks li{position:relative;padding-left:32px;font-size:18px;font-weight:600}
+  .cs-checks li::before{content:"";position:absolute;left:0;top:4px;width:20px;height:20px;border-radius:50%;background:var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%230A4D4A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
+  .cs-note{color:var(--muted)}
+  .cs-doc{position:relative;padding:56px 0 0 40px}
+  .cs-page{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(16,32,30,.12)}
+  .cs-page.p2,.cs-page.p3{position:absolute;height:70%;padding:14px 18px}
+  .cs-page.p3{top:0;right:-6px;width:70%;transform:rotate(4deg)}
+  .cs-page.p2{top:22px;right:40px;width:72%;transform:rotate(-2deg)}
+  .cs-page.p2 span,.cs-page.p3 span{display:inline-block;background:var(--teal);color:#fff;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:4px 10px;border-radius:999px}
+  .cs-page.p1{position:relative;padding:20px}
+  .cs-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}
+  .cs-top b{color:var(--teal);font-size:14px}
+  .cs-top small{color:var(--muted);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em}
+  .cs-client{margin-bottom:12px}
+  .cs-client b{display:block;font-size:17px}
+  .cs-client small{color:var(--muted);font-size:12px}
+  .cs-bar{background:var(--teal);color:#fff;border-radius:999px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:6px 12px;margin-bottom:12px}
+  .cs-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .cs-col{border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:6px}
+  .cs-col b{font-size:12px;line-height:1.25}
+  .cs-col small{font-size:10.5px;color:var(--muted);margin-top:-4px}
+  .cs-col i{display:block;height:7px;border-radius:4px;background:#e9ece9}
+  .cs-col i.s{width:62%}
+  .cs-col hr{border:0;border-top:1px solid var(--line)}
+  .cs-col em{font-style:normal;font-size:10.5px;color:var(--muted);font-weight:700}
+  .cs-col i.num{height:12px;width:72%;background:var(--yellow);opacity:.6;filter:blur(1.5px)}
+  .cs-col i.num.dim{background:var(--teal-t);opacity:1}
+  .cs-doc figcaption{margin-top:20px;font-size:14px;color:var(--muted);text-align:center}
+  @media (max-width:900px){.cs-grid{grid-template-columns:1fr;gap:36px}.cs-doc{padding:40px 0 0 12px}}
+  @media (max-width:520px){.cs-cols{grid-template-columns:1fr 1fr}.cs-col:last-child{display:none}}
+</style>

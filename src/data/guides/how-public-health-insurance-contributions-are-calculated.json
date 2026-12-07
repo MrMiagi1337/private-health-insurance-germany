@@ -1,0 +1,125 @@
+{
+  "slug": "how-public-health-insurance-contributions-are-calculated",
+  "title": "How Public Health Insurance Contributions Are Calculated",
+  "description": "How public health insurance contributions are calculated in Germany: rates, additional contribution, care surcharge, 2026 and 2027 ceilings. Free advice.",
+  "h1": "How Public Health Insurance Contributions Are Calculated in Germany (2026 and 2027)",
+  "tag": "Guide · Public insurance",
+  "short": "Public health insurance in Germany takes a percentage of your gross income, up to a ceiling. The general rate is 14.6% plus your fund's additional rate (average 2.9%), plus long-term care at 3.6%. In 2026 the ceiling is EUR 5,812.50 per month, in 2027 EUR 6,375.",
+  "keyFacts": [
+    "General rate 14.6% of income, plus the fund's additional rate: the 2026 average is 2.9% and the Federal Ministry of Health set the same average for 2027 on 30 October 2026.",
+    "Long-term care insurance: 3.6% in 2026, plus 0.6 percentage points for childless members over 23.",
+    "Income ceiling for health contributions: EUR 69,750 per year in 2026 (EUR 5,812.50 per month), EUR 76,500 per year in 2027 (EUR 6,375 per month), a rise of about 9.7%. The care ceiling follows in 2027 only if the planned care reform passes.",
+    "Maximum health contribution at the average rate: EUR 1,017.19 per month in 2026 and about EUR 1,115.63 in 2027.",
+    "The private health insurance threshold is higher than the ceiling: EUR 77,400 in 2026, EUR 84,150 in 2027."
+  ],
+  "sections": [
+    {
+      "id": "headline",
+      "h": "How much of your salary goes to public health insurance?",
+      "html": "<p>If you are an employee in public health insurance in Germany, health and long-term care insurance together take roughly one fifth of your gross salary, and you and your employer split most of it. For a rough idea, add the general rate of 14.6%, the average additional rate of 2.9% and care insurance at 3.6%: that is 21.1% before the childless surcharge, and an employee carries about half of it. The sections below show where each number comes from. Compare the result with private premiums in our <a href='/private-vs-public-health-insurance-germany'>private vs public guide</a>.</p>"
+    },
+    {
+      "id": "rate-stack",
+      "h": "What are the base rate and the extra contribution?",
+      "html": "<p>Public health insurance has two rate parts:</p><table><thead><tr><th>Part</th><th>Rate</th><th>Who sets it</th></tr></thead><tbody><tr><td>General contribution rate</td><td>14.6% (14.0% without a sickness-pay entitlement)</td><td>Law</td></tr><tr><td>Additional contribution (Zusatzbeitrag)</td><td>Fund-specific, average 2.9% in 2026</td><td>Each health fund</td></tr></tbody></table><p>The Federal Ministry of Health set the average additional rate at 2.9% for 2027 as well (30 October 2026). The average is a benchmark, not a guarantee: each fund sets its own rate, so what you pay depends on the fund. Stacked, the average total is 17.5% of income in the standard case.</p>"
+    },
+    {
+      "id": "care-childless",
+      "h": "How do long-term care insurance and the childless surcharge work?",
+      "html": "<p>Long-term care insurance (<em>Pflegeversicherung</em>) is a separate contribution of 3.6% in 2026, according to the Federal Ministry of Health and the GKV-Spitzenverband. Members who are childless pay a surcharge of 0.6 percentage points from the month after their 23rd birthday; employees carry it alone. Parents get a reduction of 0.25 points per child from the second to the fifth child, until the child turns 25. The care reform bill adopted by the federal cabinet on 30 September 2026 plans to raise the childless surcharge to 0.9 points from 1 January 2027. It was still in parliament in December 2026, so check the final law before you rely on it.</p><p>Everyone with public health insurance is also in the public care scheme. Private health insurance has its own, equivalent care insurance, see <a href='/glossary/pflegepflichtversicherung'>mandatory care insurance</a>.</p>"
+    },
+    {
+      "id": "split-ceiling",
+      "h": "How do the employer split, the income ceiling and the cost cap work?",
+      "html": "<p>For employees, you and your employer each pay half of the contribution calculated on your earnings (section 249 SGB V). That means 7.3% each for the general rate and half of the fund's additional rate. Care insurance is also split in half, except for the childless surcharge, which you pay alone (section 58 SGB XI); Saxony, which kept an extra public holiday, uses a different split (employee 2.3%, employer 1.3%).</p><p>Contributions are charged only on income up to the ceiling (<a href='/glossary/beitragsbemessungsgrenze'>Beitragsbemessungsgrenze</a>). Income above it is not charged. That creates a cost cap, which you can calculate with the average rate of 17.5%:</p><table><thead><tr><th></th><th>2026</th><th>2027</th></tr></thead><tbody><tr><td>Income ceiling per month</td><td>EUR 5,812.50</td><td>EUR 6,375.00</td></tr><tr><td>Income ceiling per year</td><td>EUR 69,750</td><td>EUR 76,500</td></tr><tr><td>Maximum health contribution (17.5%)</td><td>EUR 1,017.19</td><td>about EUR 1,115.63</td></tr><tr><td>Of which employee share</td><td>about EUR 508.59</td><td>about EUR 557.81</td></tr><tr><td>Maximum care contribution (3.6%)</td><td>about EUR 209.25</td><td>about EUR 229.50</td></tr></tbody></table><p>The 2026 maximum of EUR 1,017.19 is the figure published by the Federal Ministry of Health. The 2027 values follow from the 2027 ceiling at the same average rate. The 2027 ceiling is about 9.7% higher than the 2026 ceiling, because the ordinary wage-based adjustment is topped up by a further EUR 300 per month. The care row for 2027 assumes that the care reform still in parliament in December 2026 lifts the care ceiling to the health ceiling of EUR 6,375 a month, as planned. Without it, the care ceiling would be EUR 6,075 a month and the maximum care contribution EUR 218.70.</p><p>The ceiling is not the same as the threshold for private health insurance (<em>Versicherungspflichtgrenze</em>): EUR 77,400 in 2026 and EUR 84,150 in 2027. Between the ceiling and the threshold you stay in public insurance and pay the maximum. See the <a href='/private-health-insurance-salary-threshold'>salary threshold guide</a>.</p>"
+    },
+    {
+      "id": "self-employed",
+      "h": "How are contributions calculated for the self-employed?",
+      "html": "<p>Self-employed people who are voluntarily insured pay on their income from self-employment and other income such as rent or capital income, with a minimum basis of EUR 1,318.33 per month in 2026 and the same ceiling. Contributions are set provisionally and corrected once the tax assessment arrives, see our guide on <a href='/guides/self-employed-public-health-insurance-contributions-germany'>self-employed public health insurance contributions</a>. Example for 2026 with a sickness-pay entitlement: income of EUR 3,000 per month gives 17.5% = EUR 525.00 for health and 3.6% = EUR 108.00 for care, EUR 633.00 in total at the average rate. There is no employer share.</p>"
+    },
+    {
+      "id": "choose-fund",
+      "h": "How do you choose a health fund?",
+      "html": "<ul><li>Compare the additional rate: it is the main price difference between funds.</li><li>Check service and extras you actually use, such as bonus programmes and digital services.</li><li>Look at the rule on switching: you are bound to your fund for at least twelve months, with notice to the end of the second following month (section 175 SGB V).</li><li>Note your special right: if a fund raises its additional rate, you may leave until the end of the month in which the increase starts, without the twelve-month wait.</li></ul>"
+    },
+    {
+      "id": "retirement",
+      "h": "What are your options in retirement?",
+      "html": "<p>There are two routes. In the <strong>public pensioners' scheme</strong>, pension insurer and pensioner split the contributions calculated on the pension in half (section 249a SGB V). You qualify if you meet the requirements for a pension and were insured in public health insurance for at least nine tenths of the second half of your working life (section 5 SGB V). If you do not qualify, you can stay <strong>voluntarily insured</strong> in public or in private health insurance, and the pension insurer pays a subsidy of half the contribution calculated on your payable pension at the general plus average additional rate (section 106 SGB VI), capped at half of your premium for a private policy. See <a href='/guides/private-health-insurance-in-retirement-germany'>private health insurance in retirement</a>.</p>"
+    },
+    {
+      "id": "public-vs-private",
+      "h": "What does this mean for the public versus private decision?",
+      "html": "<ol><li><strong>Public cost follows income.</strong> It rises with your salary until the ceiling, then stops. At the ceiling, contribution is the same whether you earn slightly more or far more.</li><li><strong>Family insurance can lower the cost for families.</strong> Spouses and children can be insured without extra contributions if they qualify (from 2028 the member pays a surcharge for a co-insured spouse, with exceptions), see <a href='/family-health-insurance-germany'>family health insurance</a>.</li><li><strong>Private premiums are not income-based.</strong> They depend on age, health and tariff. Whether that is better depends on your situation. Check <a href='/private-health-insurance-eligibility'>eligibility</a> first.</li></ol><p>Our brokers, Bettina and Michael, compare both for you. The whole service is free. <a href='/free-consultation'>Book a free consultation</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the maximum monthly public health insurance contribution?",
+      "a": "At the average rate of 17.5%, EUR 1,017.19 per month in 2026 (Federal Ministry of Health). In 2027, with the ceiling at EUR 6,375, it is about EUR 1,115.63 plus care insurance."
+    },
+    {
+      "q": "What is the difference between the ceiling and the private health insurance threshold?",
+      "a": "The ceiling (2026: EUR 69,750; 2027: EUR 76,500) caps contributions. The threshold (2026: EUR 77,400; 2027: EUR 84,150) is the income above which employees can choose private health insurance."
+    },
+    {
+      "q": "Who pays the childless surcharge?",
+      "a": "Childless members over 23 pay 0.6 percentage points more for care insurance, and employees carry it alone. A care reform bill still in parliament in December 2026 plans 0.9 from 2027."
+    },
+    {
+      "q": "What is the minimum basis for the self-employed?",
+      "a": "EUR 1,318.33 per month in 2026 for self-employed members."
+    },
+    {
+      "q": "What are my choices after retirement?",
+      "a": "The public pensioners' scheme if you meet the nine-tenths rule, or voluntary public or private insurance with a pension subsidy of up to half your premium."
+    },
+    {
+      "q": "Do additional contributions differ between funds?",
+      "a": "Yes. The average is 2.9%, but each fund sets its own additional rate, and a rise gives you a special right to leave."
+    }
+  ],
+  "related": [
+    "/guides/self-employed-public-health-insurance-contributions-germany",
+    "/private-vs-public-health-insurance-germany",
+    "/private-health-insurance-salary-threshold",
+    "/glossary/beitragsbemessungsgrenze",
+    "/guides/health-insurance-changes-germany-2027"
+  ],
+  "sources": [
+    {
+      "name": "Contributions and rates 2026 (Federal Ministry of Health)",
+      "url": "https://www.bundesgesundheitsministerium.de/beitraege/seite"
+    },
+    {
+      "name": "Social insurance figures 2026 (Bundesregierung)",
+      "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/beitragsgemessungsgrenzen-2386514"
+    },
+    {
+      "name": "Social insurance figures 2027 (Techniker Krankenkasse)",
+      "url": "https://www.tk.de/firmenkunden/versicherung/jahreswechsel/jw-beitraege-und-rechengroessen/sv-rechengroessen-2027-2227000"
+    },
+    {
+      "name": "Pension insurance press release on the 2027 figures (Deutsche Rentenversicherung)",
+      "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Ueber-uns-und-Presse/Presse/Meldungen/2026/260922-sv-rechengroessen-vo-2027"
+    },
+    {
+      "name": "Care insurance contribution rate (GKV-Spitzenverband)",
+      "url": "https://www.gkv-spitzenverband.de/pflegeversicherung/pv_grundprinzipien/pflege_beitragssatz/beitragssatz.jsp"
+    },
+    {
+      "name": "SGB V section 175, choice of health fund (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__175.html"
+    },
+    {
+      "name": "Bundesministerium für Gesundheit, Kabinett beschließt Pflegeneuordnungsgesetz (30.09.2026)",
+      "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/kabinett-beschliesst-pflegeneuordnungsgesetz"
+    },
+    {
+      "name": "Bundesministerium für Gesundheit, Zusatzbeitragssatz 2027",
+      "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+    }
+  ],
+  "reviewer": 1
+}

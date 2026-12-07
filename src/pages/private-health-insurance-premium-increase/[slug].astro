@@ -1,0 +1,64 @@
+---
+// Insurer premium increase page: guide template plus a "2027 adjustment" status card.
+import LayoutV4 from '../../layouts/LayoutV4.astro';
+import PageHero from '../../components/v4/PageHero.astro';
+import Article from '../../components/v4/Article.astro';
+import KeyFacts from '../../components/v4/KeyFacts.astro';
+import Faq from '../../components/v4/Faq.astro';
+import ConsultBlock from '../../components/v4/ConsultBlock.astro';
+import ReviewSources from '../../components/v4/ReviewSources.astro';
+import { piInsurers, type PremiumIncrease } from '../../data/premium-increase';
+
+export function getStaticPaths() {
+  return piInsurers.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: PremiumIncrease };
+const base = '/private-health-insurance-premium-increase';
+const url = `https://private-health-insurance-germany.com${base}/${p.slug}`;
+const toc = [...p.sections.map((s) => ({ id: s.id, label: s.h })), { id: 'faq', label: 'FAQ' }];
+const checked = new Date(p.increase.checked + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const labelFor = (path: string) => path.replace(/^\/(glossary\/|guides\/|health-insurance-companies-germany\/|private-health-insurance-premium-increase\/)?/, '').replace(/-/g, ' ').replace(/^\w/, (c) => c.toUpperCase()) || 'Home';
+---
+<LayoutV4 title={p.title} description={p.description} canonicalUrl={url}>
+  <PageHero
+    crumbs={[{ name: 'Premium increases', href: base }, { name: p.insurer || p.h1, href: `${base}/${p.slug}` }]}
+    tag={p.tag}
+    primary={{ label: 'Get a free premium check', href: '/free-consultation' }}
+    secondary={{ label: 'All insurers', href: base }}
+  >{p.h1}</PageHero>
+
+  <Article toc={toc}>
+    <div class="pi-card">
+      <span class="pi-k">2027 premium adjustment</span>
+      <strong>{p.increase.figure ?? 'No official figure published yet'}</strong>
+      <p>{p.increase.summary}</p>
+      <small>Checked {checked}{p.increase.sourceUrl && <> &middot; <a href={p.increase.sourceUrl} rel="noopener nofollow" target="_blank">Source</a></>}</small>
+    </div>
+    <KeyFacts short={p.short} facts={p.keyFacts} updated={`Checked ${checked}`} />
+    {p.sections.map((s) => (<Fragment><h2 id={s.id}>{s.h}</h2><Fragment set:html={s.html} /></Fragment>))}
+    {p.related.length > 0 && (
+      <div class="gd-rel">
+        <b>Read next</b>
+        <div>{p.related.map((r) => <a href={r}>{labelFor(r)} <span aria-hidden="true">&rarr;</span></a>)}</div>
+      </div>
+    )}
+  </Article>
+
+  <Faq items={p.faq} />
+  <ConsultBlock source={`phig-premium-increase-${p.slug}`} />
+  <ReviewSources headline={p.title} description={p.description} url={url} reviewed={p.increase.checked} sources={p.sources} reviewer={p.reviewer === 1 ? 1 : 0} />
+</LayoutV4>
+<style>
+  .pi-card{background:var(--teal);color:#fff;border-radius:18px;padding:24px 26px;margin-bottom:28px}
+  .pi-k{display:block;font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--yellow)}
+  .pi-card strong{display:block;font-size:clamp(24px,3vw,32px);font-weight:900;margin:6px 0 8px;line-height:1.15}
+  .pi-card p{color:#d9e7e4}
+  .pi-card small{display:block;margin-top:10px;color:#b9d2cd}
+  .pi-card a{color:var(--yellow);font-weight:700}
+  .gd-rel{margin-top:56px}
+  .gd-rel b{display:block;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .gd-rel div{display:grid;gap:0}
+  .gd-rel a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--ink)}
+  .gd-rel a:last-child{border-bottom:1px solid var(--line)}
+  .gd-rel a:hover{color:var(--teal)}
+</style>

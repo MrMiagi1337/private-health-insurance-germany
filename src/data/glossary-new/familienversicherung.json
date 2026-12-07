@@ -1,0 +1,91 @@
+{
+  "slug": "familienversicherung",
+  "term": "Familienversicherung",
+  "en": "Family co-insurance",
+  "title": "Familienversicherung: Family Co-Insurance Explained",
+  "description": "Familienversicherung covers spouses and children in public health insurance at no extra premium, within income limits. See the 2028 change. Free advice.",
+  "short": "Familienversicherung is free co-insurance in public health insurance for a spouse and children, as long as their income stays below a legal limit. Private health insurance has no equivalent, so every family member needs their own premium.",
+  "keyFacts": [
+    "Legal basis: § 10 SGB V. Co-insured relatives pay no contribution of their own.",
+    "Income limit in 2026: EUR 565 a month, or EUR 603 with a mini-job.",
+    "Children are covered up to 18, up to 23 if not working, and up to 25 in education or a voluntary service. No age limit if a disability prevents self-support.",
+    "From 2028, members with a co-insured spouse pay a surcharge of 2.5 percentage points on their own contributory income, with exceptions.",
+    "Co-insured people have no claim to sick pay (Krankengeld)."
+  ],
+  "sections": [
+    {
+      "id": "legal-basis",
+      "h": "Legal basis",
+      "html": "<p>§ 10 SGB V lets spouses, registered partners and children of a public health insurance member be insured without paying their own contribution. The member keeps paying their normal contribution. It is a core reason why public insurance can be good value for families, see our <a href=\"/family-health-insurance-germany\">family health insurance guide</a>.</p>"
+    },
+    {
+      "id": "income",
+      "h": "Income thresholds",
+      "html": "<ul><li>Total income must not regularly exceed one seventh of the monthly reference value (Bezugsgröße), which is EUR 565 a month in 2026. One seventh of EUR 4,130 gives about EUR 590 for 2027.</li><li>With a mini-job the limit is the marginal-employment threshold, EUR 603 a month in 2026.</li><li>Spouses who are self-employed full-time are not eligible.</li></ul><p>A spouse who earns more must be insured on their own, and children of married or registered partners may lose co-insurance if the parent who is not publicly insured earns more than the member and more than one twelfth of the salary threshold (EUR 6,450 a month in 2026).</p>"
+    },
+    {
+      "id": "scope",
+      "h": "What is covered and the sick-pay gap",
+      "html": "<p>Co-insured relatives receive the same medical benefits as the member. They have no claim to Krankengeld, the sick pay that replaces income. For the insured person's own sick pay, see <a href=\"/glossary/krankengeld\">Krankengeld</a>.</p>"
+    },
+    {
+      "id": "surcharge-2028",
+      "h": "Spouse surcharge from 2028",
+      "html": "<p>Under the GKV contribution stabilisation law, passed in July 2026, a member with a co-insured spouse or registered partner pays an extra 2.5 percentage points on their own contributory income from 2028, up to the contribution ceiling. The member pays it alone. Exceptions named by the Federal Ministry of Health include parents of children up to age 12, spouses with care level 3, 4 or 5, spouses with a full disability pension and non-working recipients of basic income support. Children stay free. Check your fund's guidance before you plan around it.</p>"
+    },
+    {
+      "id": "private",
+      "h": "Why private insurance has no equivalent",
+      "html": "<p>Private health insurance is priced per person, so a spouse and each child need their own premium. Family cost is therefore a real factor when you compare. Use our <a href=\"/private-health-insurance-calculator\">private health insurance calculator</a> to price each person. An employer may subsidise relatives, see <a href=\"/glossary/arbeitgeberzuschuss\">Arbeitgeberzuschuss</a>. Children can often join without a new health check, see <a href=\"/glossary/kindernachversicherung\">Kindernachversicherung</a>.</p>"
+    },
+    {
+      "id": "mixed",
+      "h": "Mixed public and private arrangements",
+      "html": "<ol><li>Check who is above the salary threshold. Usually the main earner decides.</li><li>Check whether the partner qualifies for co-insurance under the income limit.</li><li>If the main earner is private and the partner low-income, public insurance for the partner may be possible. Children can be insured with the public partner only if the rule on higher earnings does not block it.</li></ol><p>Warning: if the parents are married or registered partners and the privately insured parent earns more than the public member and more than one twelfth of the salary threshold, the children cannot join family insurance. Ask before you decide.</p>"
+    },
+    {
+      "id": "arrivals",
+      "h": "Guidance for new arrivals",
+      "html": "<p>If you arrive with a spouse and children, compare both routes with the full family. For a household with one high income and a partner who does not work, public insurance can look cheaper before the 2028 surcharge. See <a href=\"/health-insurance-expats-germany\">health insurance for expats</a> and <a href=\"/private-vs-public-health-insurance-germany\">private vs public health insurance</a>.</p><p>A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is my spouse covered for free if I am in public insurance?",
+      "a": "Yes, if their income stays below the legal limit and they meet the rules of § 10 SGB V. From 2028 a surcharge applies in many cases."
+    },
+    {
+      "q": "Can my children be covered if I am privately insured?",
+      "a": "Not through family insurance. Children are insured under your private policy, or publicly through the other parent if the rules allow."
+    }
+  ],
+  "related": [
+    "krankengeld",
+    "kindernachversicherung",
+    "arbeitgeberzuschuss",
+    "gesetzliche-krankenversicherung",
+    "versicherungspflicht"
+  ],
+  "sources": [
+    {
+      "name": "§ 10 SGB V, Familienversicherung",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__10.html"
+    },
+    {
+      "name": "§ 44 SGB V, Krankengeld",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__44.html"
+    },
+    {
+      "name": "PKV-Verband, Private Krankenversicherung für Arbeitnehmer",
+      "url": "https://www.pkv.de/themen/krankenversicherung/so-funktioniert-die-pkv/private-krankenversicherung-arbeitnehmer/"
+    },
+    {
+      "name": "Bundesregierung, Gesundheitsreform",
+      "url": "https://www.bundesregierung.de/breg-de/bundesregierung/bundeskanzleramt/gesundheitsreform-kabinett-2425916"
+    },
+    {
+      "name": "TK, Sozialversicherungs-Rechengrößen 2027",
+      "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq-und-mehr/zahlen-und-grenzwerte/sv-rechengroessen-2027-2227000"
+    }
+  ]
+}

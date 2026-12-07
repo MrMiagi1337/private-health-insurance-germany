@@ -1,0 +1,82 @@
+{
+  "slug": "arbeitgeberzuschuss",
+  "term": "Arbeitgeberzuschuss",
+  "en": "Employer premium subsidy",
+  "title": "Arbeitgeberzuschuss: Employer Health Insurance Subsidy",
+  "description": "The Arbeitgeberzuschuss is your employer's share of private health insurance: half your premium, capped. See the 2026 and 2027 maximum. Free advice.",
+  "short": "The Arbeitgeberzuschuss is the share of your private health insurance and long-term care premium that your employer has to pay. It is half of your premium, but never more than the employer would pay for a publicly insured colleague.",
+  "keyFacts": [
+    "Legal basis: § 257 SGB V for health insurance and § 61 SGB XI for long-term care.",
+    "You get it if you are an employee who is exempt from compulsory public insurance, for example above the salary threshold, and privately insured.",
+    "The amount is half of your premium, capped at the employer share that would apply in public health insurance.",
+    "2026 maximum: EUR 508.59 per month for health insurance plus EUR 104.63 for long-term care (EUR 75.56 in Saxony).",
+    "Self-employed people and freelancers have no employer, so they receive no subsidy."
+  ],
+  "sections": [
+    {
+      "id": "who-qualifies",
+      "h": "Who gets the employer subsidy",
+      "html": "<p>The subsidy is for employees who are privately insured because they are not subject to compulsory public insurance. The most common case is earning above the <a href=\"/glossary/versicherungspflichtgrenze\">salary threshold</a> (EUR 77,400 in 2026, EUR 84,150 in 2027). Earnings from several jobs are added together, and mini-jobs are left out. If you are still below the threshold, you are compulsorily insured in public health insurance and the employer simply pays its half there. Check the rules in our guide to <a href=\"/private-health-insurance-eligibility\">private health insurance eligibility</a>.</p><p>Your insurer must also meet conditions set in § 257 (2a) SGB V. It has to run health insurance on the principles of life insurance, offer the <a href=\"/glossary/basistarif\">Basistarif</a>, and waive ordinary termination. Your insurer gives you a certificate that the supervisory authority has confirmed these conditions, and you show it to your employer every three years. Self-employed people, freelancers and students without an employer do not receive a subsidy, see <a href=\"/health-insurance-freelancers-germany\">health insurance for freelancers</a>.</p>"
+    },
+    {
+      "id": "calculation",
+      "h": "How the employer share is calculated",
+      "html": "<p>Two steps decide the amount:</p><ul><li>Take half of your actual premium.</li><li>Compare it with the maximum: half of the general rate (14.6%) plus half of the average additional rate (2.9% for 2026 and 2027), applied to the <a href=\"/glossary/beitragsbemessungsgrenze\">contribution ceiling</a>.</li><li>You receive the lower of the two.</li></ul><p>For 2026 the ceiling is EUR 5,812.50 per month, so the maximum is 8.75% of that, or EUR 508.59. For 2027 the ceiling rises to EUR 6,375 per month, which gives a maximum of EUR 557.81, because the average additional rate stays at 2.9% in 2027. Long-term care works the same way: half of your premium, capped at the employer share in the public system (EUR 104.63 in 2026, lower in Saxony). The <a href=\"/glossary/gesetzlicher-zuschlag\">10% statutory surcharge</a> counts as part of the premium that is subsidised.</p>"
+    },
+    {
+      "id": "example",
+      "h": "A worked example with round numbers",
+      "html": "<p>These figures are for illustration only and are not tariff prices.</p><ul><li>Your health premium is EUR 400 a month. Half is EUR 200, below the EUR 508.59 cap, so your employer pays EUR 200.</li><li>Your health premium is EUR 1,200 a month. Half is EUR 600, above the cap, so your employer pays EUR 508.59 and you carry the rest.</li></ul><p>The cap means that a very high premium is not shared equally. Only premiums you actually pay are subsidised. A <a href=\"/glossary/selbstbeteiligung\">deductible</a> you cover yourself is not.</p>"
+    },
+    {
+      "id": "family",
+      "h": "Spouse and children",
+      "html": "<p>Your employer can also subsidise premiums for family members who would be co-insured in public health insurance, up to half of their premium. In 2026 they may not earn more than EUR 565 a month (EUR 603 with a mini-job). Children count up to 18, up to 23 if not working, and up to 25 in education. The total subsidy for the family cannot exceed the maximum above. For the public-side rules, read about <a href=\"/glossary/familienversicherung\">Familienversicherung</a> and our <a href=\"/family-health-insurance-germany\">family health insurance guide</a>.</p>"
+    },
+    {
+      "id": "for-you",
+      "h": "What it means for you",
+      "html": "<p>The subsidy lowers the net cost of private health insurance, so compare tariffs by what you pay after the subsidy. If your salary falls under the threshold later, or you take unpaid leave, the picture changes. In some cases you can apply for an <a href=\"/glossary/befreiung-von-der-versicherungspflicht\">exemption from compulsory insurance</a> to stay private. See the <a href=\"/private-health-insurance-cost\">cost guide</a> for the full price.</p><p>A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does my employer have to pay the subsidy?",
+      "a": "Yes, if you are an employee, privately insured and your insurer meets the conditions in § 257 (2a) SGB V. It is a legal entitlement, not a bonus."
+    },
+    {
+      "q": "Is the subsidy the same as half of my premium?",
+      "a": "Only up to the cap. If half of your premium is higher than the maximum employer share in public insurance, you receive the maximum."
+    },
+    {
+      "q": "Do I get a subsidy as a freelancer?",
+      "a": "No. The subsidy comes from an employer, so freelancers and self-employed people do not receive it."
+    }
+  ],
+  "related": [
+    "versicherungspflichtgrenze",
+    "beitragsbemessungsgrenze",
+    "gesetzlicher-zuschlag",
+    "familienversicherung",
+    "befreiung-von-der-versicherungspflicht",
+    "pflegepflichtversicherung"
+  ],
+  "sources": [
+    {
+      "name": "§ 257 SGB V, Beitragszuschüsse für Beschäftigte",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__257.html"
+    },
+    {
+      "name": "§ 61 SGB XI, Beitragszuschüsse für Beschäftigte",
+      "url": "https://www.gesetze-im-internet.de/sgb_11/__61.html"
+    },
+    {
+      "name": "PKV-Verband, Private Krankenversicherung für Arbeitnehmer",
+      "url": "https://www.pkv.de/themen/krankenversicherung/so-funktioniert-die-pkv/private-krankenversicherung-arbeitnehmer/"
+    },
+    {
+      "name": "Bundesgesundheitsministerium, Zusatzbeitragssatz 2027",
+      "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+    }
+  ]
+}

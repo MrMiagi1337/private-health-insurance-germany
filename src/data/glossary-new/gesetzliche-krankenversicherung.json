@@ -1,0 +1,77 @@
+{
+  "slug": "gesetzliche-krankenversicherung",
+  "term": "Gesetzliche Krankenversicherung",
+  "en": "Public health insurance",
+  "title": "Gesetzliche Krankenversicherung: Public Health Insurance",
+  "description": "Gesetzliche Krankenversicherung is Germany's public health insurance: who joins, how contributions work and how it differs from private. Free advice.",
+  "short": "Gesetzliche Krankenversicherung is Germany's public health insurance. Employees below the salary threshold must join, contributions are a percentage of income, and benefits are set by law.",
+  "keyFacts": [
+    "Employees earning below the salary threshold (EUR 77,400 in 2026, EUR 84,150 in 2027) are compulsorily insured.",
+    "The general contribution rate is 14.6%, plus an additional rate set by each fund. The average is 2.9% for 2026 and 2027.",
+    "Employer and employee split the general rate and the additional rate equally.",
+    "Contributions are capped at the ceiling: EUR 69,750 a year in 2026 and EUR 76,500 in 2027.",
+    "Spouses and children may be co-insured at no extra premium."
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "h": "Definition and eligibility",
+      "html": "<p>The public system covers most people in Germany. Employees below the <a href=\"/glossary/versicherungspflichtgrenze\">salary threshold</a> are compulsorily insured, see <a href=\"/glossary/versicherungspflicht\">Versicherungspflicht</a>. Others, such as people above the threshold or the self-employed, can join as voluntary members if they meet the conditions. If you earn above the threshold you can choose private insurance, see <a href=\"/private-health-insurance-eligibility\">private health insurance eligibility</a>.</p>"
+    },
+    {
+      "id": "contributions",
+      "h": "How contributions are calculated",
+      "html": "<ul><li>General rate: 14.6% of income (§ 241 SGB V).</li><li>Additional rate: set by your fund, averaging 2.9% in 2026 and 2027.</li><li>Ceiling: income above the <a href=\"/glossary/beitragsbemessungsgrenze\">contribution ceiling</a> is not charged.</li></ul><p>Worked example with the 2026 average rates, for income at or above the ceiling of EUR 5,812.50 a month: 14.6% is EUR 848.63 and 2.9% is EUR 168.56, so EUR 1,017.19 in total. An employee pays half, EUR 508.59. Your own fund may charge a different additional rate. Voluntary members pay on all income types, see § 240 SGB V.</p>"
+    },
+    {
+      "id": "coverage",
+      "h": "What is covered",
+      "html": "<ul><li>Doctor and hospital treatment under the statutory catalogue.</li><li>Prescribed medicines and aids, with co-payments.</li><li>Maternity care and preventive care.</li><li>Sick pay after the employer's pay period, see <a href=\"/glossary/krankengeld\">Krankengeld</a>.</li><li>Family co-insurance, see <a href=\"/glossary/familienversicherung\">Familienversicherung</a>.</li></ul>"
+    },
+    {
+      "id": "public-vs-private",
+      "h": "Public and private compared",
+      "html": "<ul><li>Premium: public follows income. Private follows age, health and tariff.</li><li>Family: public can co-insure relatives. Private needs a premium for each person.</li><li>Benefits: public follows the statutory catalogue. Private follows your contract.</li><li>Change: leaving the public system is easy above the threshold. Returning is limited, see <a href=\"/guides/switch-from-private-to-public-health-insurance-germany\">switching back to public health insurance</a>.</li></ul><p>Add-on policies can improve public health insurance, see <a href=\"/glossary/krankenzusatzversicherung\">Krankenzusatzversicherung</a>.</p>"
+    },
+    {
+      "id": "cheaper",
+      "h": "Which is cheaper",
+      "html": "<p>It depends on income, age, health and family. A high earner who is young and single often finds private cheaper, while a family with one income often finds public cheaper. Run both through the <a href=\"/private-health-insurance-calculator\">calculator</a> and read <a href=\"/private-vs-public-health-insurance-germany\">private vs public health insurance</a>.</p><p>A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I choose my fund?",
+      "a": "Yes. Public funds share the same core benefits but differ in additional rates, extras and service."
+    },
+    {
+      "q": "Does my employer pay half?",
+      "a": "Yes, the employer pays half of the general and the additional rate for compulsorily insured employees, up to the contribution ceiling."
+    }
+  ],
+  "related": [
+    "versicherungspflicht",
+    "versicherungspflichtgrenze",
+    "beitragsbemessungsgrenze",
+    "familienversicherung",
+    "krankengeld"
+  ],
+  "sources": [
+    {
+      "name": "§ 241 SGB V, Allgemeiner Beitragssatz",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__241.html"
+    },
+    {
+      "name": "§ 240 SGB V, Beitragspflichtige Einnahmen freiwilliger Mitglieder",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__240.html"
+    },
+    {
+      "name": "§ 6 SGB V, Versicherungsfreiheit",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+    },
+    {
+      "name": "Bundesgesundheitsministerium, Zusatzbeitragssatz 2027",
+      "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zusatzbeitragssatz-gkv-2027-festgelegt"
+    }
+  ]
+}

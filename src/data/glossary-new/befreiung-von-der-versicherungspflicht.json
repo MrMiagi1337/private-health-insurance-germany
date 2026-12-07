@@ -1,0 +1,69 @@
+{
+  "slug": "befreiung-von-der-versicherungspflicht",
+  "term": "Befreiung von der Versicherungspflicht",
+  "en": "Exemption from compulsory insurance",
+  "title": "Befreiung von der Versicherungspflicht: Exemption",
+  "description": "A Befreiung von der Versicherungspflicht lets you stay in private health insurance when public insurance turns compulsory. 3-month deadline. Free advice.",
+  "short": "A Befreiung von der Versicherungspflicht is an exemption you apply for when you would otherwise become compulsorily insured in public health insurance, for example after a job change or part-time work. It must be requested within three months and cannot be withdrawn.",
+  "keyFacts": [
+    "Legal basis: § 8 SGB V. The exemption is granted only on application.",
+    "The application goes to the public health fund within three months of the start of compulsory insurance.",
+    "The exemption cannot be revoked, and it only takes effect once you prove you have other cover in case of illness.",
+    "Typical reasons: working hours cut to half or less, part-time work in parental leave, receiving a pension, or study.",
+    "If you miss the deadline, you stay in public insurance."
+  ],
+  "sections": [
+    {
+      "id": "what-it-is",
+      "h": "What the exemption does",
+      "html": "<p>Some life events make you compulsorily insured in public health insurance, even if you were privately insured before. The Befreiung von der Versicherungspflicht lets you stay with your private insurer instead. Compare it with being <a href=\"/glossary/versicherungspflicht\">versicherungspflichtig</a> from the start. The exemption is not automatic. You file a written request with the public fund that would otherwise take you in. Read our guide to <a href=\"/private-health-insurance-eligibility\">private health insurance eligibility</a> for the wider picture.</p>"
+    },
+    {
+      "id": "situations",
+      "h": "Situations in which you can apply",
+      "html": "<p>§ 8 SGB V lists the cases. The main ones:</p><ul><li>You become insured because the <a href=\"/glossary/versicherungspflichtgrenze\">salary threshold</a> changes.</li><li>You receive unemployment benefit and were not publicly insured in the previous five years, while holding comparable private health insurance.</li><li>You work part-time during parental leave. The exemption applies only to the leave period.</li><li>You reduce your hours during care leave or family care leave, again only for that period.</li><li>Your working hours fall to half or less of a comparable full-time employee, provided you had been exempt for at least five years because you earned above the threshold.</li><li>You draw a pension or have applied for one, or you are in a vocational rehabilitation programme.</li><li>You enrol as a student or do a practical professional activity.</li></ul><p>The right to apply does not depend on becoming insured for the first time.</p>"
+    },
+    {
+      "id": "deadline",
+      "h": "The three-month deadline",
+      "html": "<p>You have three months from the start of compulsory insurance. If you have not claimed any benefits since then, the exemption works from the start date. Otherwise it starts on the first day of the next calendar month after your application. Send the request in writing and keep proof of delivery. The exemption becomes effective only when you show proof of other cover, so your private policy must be in place.</p>"
+    },
+    {
+      "id": "duration",
+      "h": "Duration and job changes",
+      "html": "<p>The exemption cannot be withdrawn, so think about whether you may want to return to public insurance later. If it covers only a limited period, such as parental leave, public insurance can apply again afterwards. If your employer or hours change, ask the public fund in writing whether your exemption still applies, and apply again if a new reason arises.</p><p>If you may leave Germany or return later, look at the <a href=\"/glossary/anwartschaftsversicherung\">Anwartschaftsversicherung</a> too.</p>"
+    },
+    {
+      "id": "not-right",
+      "h": "When the exemption is not the right tool",
+      "html": "<ul><li>You earn above the threshold anyway. Then you are exempt by law and need no application.</li><li>You want to keep the option of public insurance. The exemption is final, see how to <a href=\"/guides/switch-from-private-to-public-health-insurance-germany\">switch from private to public health insurance</a>.</li><li>You are self-employed. You were not compulsorily insured as an employee, see <a href=\"/health-insurance-freelancers-germany\">health insurance for freelancers</a>.</li></ul><p>A <a href=\"/free-consultation\">free consultation</a> shows what applies to your situation. Advice, comparison, application and paperwork are all free.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What happens if I miss the three-month deadline?",
+      "a": "Compulsory public insurance stays in place. A new reason for exemption would have to arise before you can apply again."
+    },
+    {
+      "q": "Can I cancel the exemption later?",
+      "a": "No. § 8 SGB V states the exemption cannot be revoked, although changes in your life may allow a return to public insurance under other rules."
+    }
+  ],
+  "related": [
+    "versicherungspflicht",
+    "versicherungspflichtgrenze",
+    "anwartschaftsversicherung",
+    "arbeitgeberzuschuss",
+    "beamte"
+  ],
+  "sources": [
+    {
+      "name": "§ 8 SGB V, Befreiung von der Versicherungspflicht",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__8.html"
+    },
+    {
+      "name": "§ 6 SGB V, Versicherungsfreiheit",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+    }
+  ]
+}

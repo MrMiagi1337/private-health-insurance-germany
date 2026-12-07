@@ -1,0 +1,96 @@
+{
+  "slug": "private-health-insurance-check-ups-vaccinations-germany",
+  "title": "Private Health Insurance Check-Ups and Vaccinations",
+  "description": "Private health insurance check-ups and vaccinations in Germany: what is covered by age, how it differs from public, what to check. Free advice.",
+  "h1": "Private Health Insurance Check-Ups and Vaccinations in Germany",
+  "tag": "Guide · Benefits",
+  "short": "Private health insurance usually covers check-ups and vaccinations, but your tariff defines exactly what and how much. Public health insurance sets a legal list. Compare the wording of a tariff against that list before you sign.",
+  "keyFacts": [
+    "Public health insurance pays a general check-up once between 18 and 34 and every three years from age 35.",
+    "Skin cancer screening is offered every two years from age 35 in public health insurance.",
+    "Colorectal cancer screening starts at 50 for women and men in public health insurance.",
+    "Public health insurance covers protective vaccinations recommended by the STIKO.",
+    "Private health insurance is set by your tariff, so the list of check-ups and vaccinations can be wider or narrower."
+  ],
+  "sections": [
+    {
+      "id": "which-check-ups",
+      "h": "Which check-ups does private health insurance include?",
+      "html": "<p>Private health insurance in Germany pays for check-ups and screening according to your tariff. There is no single legal list for private tariffs. In practice, good tariffs cover at least the check-ups that public health insurance offers by law, and some add more, such as extra tests or shorter intervals. Cheaper tariffs can limit the list or the amount per test. The legal minimum for private health insurance exists only in the basic tariff, whose benefits match public health insurance.</p><p>For you this means one habit: read the preventive section of the tariff terms, not just the headline summary. Ask whether check-ups are paid in full, whether they count against your <a href='/glossary/selbstbeteiligung'>deductible</a> and whether they affect a <a href='/glossary/beitragsrueckerstattung'>premium refund</a>. The table below shows the legal public schedule as a yardstick.</p>"
+    },
+    {
+      "id": "schedule",
+      "h": "Check-up schedule by age: public versus private",
+      "html": "<table><thead><tr><th>Who and age</th><th>Check-up</th><th>Public health insurance</th><th>Private health insurance</th></tr></thead><tbody><tr><td>18 to 34</td><td>General check-up</td><td>Once</td><td>Per tariff</td></tr><tr><td>From 35</td><td>General check-up</td><td>Every 3 years</td><td>Per tariff</td></tr><tr><td>From 35</td><td>Skin cancer screening</td><td>Every 2 years</td><td>Per tariff</td></tr><tr><td>Women 20 to 34</td><td>Cervical cancer screening</td><td>Yearly, with Pap smear</td><td>Per tariff</td></tr><tr><td>Women from 35</td><td>Cervical cancer screening</td><td>Every 3 years, Pap smear plus HPV test</td><td>Per tariff</td></tr><tr><td>Women from 30</td><td>Breast examination</td><td>Yearly</td><td>Per tariff</td></tr><tr><td>Women 50 to 75</td><td>Mammography screening</td><td>Every 2 years (invited 50 to 69, may attend 70 to 75)</td><td>Per tariff</td></tr><tr><td>Men from 45</td><td>Prostate examination</td><td>Yearly</td><td>Per tariff</td></tr><tr><td>From 50</td><td>Colorectal cancer screening</td><td>Stool test every 2 years, or two colonoscopies 10 years apart</td><td>Per tariff</td></tr><tr><td>50 to 75, heavy smokers</td><td>Low-dose lung CT</td><td>Yearly, if smoking history criteria are met</td><td>Per tariff</td></tr><tr><td>All ages</td><td>Protective vaccinations</td><td>According to STIKO recommendations</td><td>Per tariff</td></tr><tr><td>All ages</td><td>Travel vaccinations</td><td>Only for work or special public health reasons</td><td>Per tariff</td></tr></tbody></table><p>Source: Federal Ministry of Health, Federal Joint Committee (G-BA), section 20i SGB V. Details of the lung screening are set by G-BA rules, ask your doctor if you qualify. Private tariffs are set by contract.</p>"
+    },
+    {
+      "id": "differences",
+      "h": "How do public and private health insurance differ here?",
+      "html": "<p>In public health insurance the list is fixed by law and the same for every fund. You show your card and the doctor bills the fund. In private health insurance the contract decides, and you are usually billed first and claim a refund, see the <a href='/glossary/kostenerstattungsprinzip'>cost reimbursement principle</a>. Doctors bill according to the fee schedule for physicians (<a href='/glossary/gebuehrenordnung-fuer-aerzte'>GOÄ</a>), which can result in higher bills than public fee levels, so check that your tariff covers the actual invoice, not only a fixed catalogue rate.</p><p>Many privately insured people value the ability to book specialists faster and to choose more freely. For a broader view see our <a href='/private-vs-public-health-insurance-germany'>private vs public guide</a> and the page about <a href='/guides/english-speaking-doctors-germany'>English-speaking doctors</a>.</p>"
+    },
+    {
+      "id": "self-paid",
+      "h": "Self-paid extra services: who pays?",
+      "html": "<p>In public health insurance, extras such as additional ultrasound or blood tests that are not on the legal list are often sold as self-paid services (IGeL) and you pay them yourself. In private health insurance the question is whether your tariff covers medically indicated tests or only a fixed list. A tariff that pays whatever is medically necessary is more flexible than one that lists specific tests. Services without a medical reason, for example some wellness packages, are normally not paid by either system. When a doctor suggests an extra test, ask what it is for and whether your insurer pays before you accept. For tariff terms, see our entry on <a href='/glossary/kostenerstattungsprinzip'>cost reimbursement</a>.</p>"
+    },
+    {
+      "id": "check-up-35",
+      "h": "General health check from age 35: what is covered and how to use it",
+      "html": "<p>From age 35, public health insurance covers a general health check every three years. It looks at risk factors such as blood pressure, blood sugar and cholesterol and is often combined with skin cancer screening. Between 18 and 34 you can use it once. If your private tariff mirrors this, you can use the same rhythm.</p><ol><li>Check the preventive section of your tariff and note interval and limits.</li><li>Book the appointment with a general practitioner and ask whether the skin screening can be done on the same visit.</li><li>Ask for the invoice with a clear diagnosis or screening code.</li><li>Submit it to your insurer promptly, see our <a href='/guides/how-to-submit-a-claim-private-health-insurance-germany'>claim guide</a>.</li><li>Keep the results for your own records.</li></ol>"
+    },
+    {
+      "id": "vaccinations",
+      "h": "How are vaccinations covered?",
+      "html": "<p>Under section 20i SGB V public health insurance members are entitled to protective vaccinations. The details follow the recommendations of the Standing Committee on Vaccination (STIKO). Travel vaccinations are only covered if the trip is required for work or training, or if there is a special public health interest. Private insurers usually pay for STIKO-recommended vaccinations, and many pay for travel vaccinations too, but this depends on the tariff. Keep your vaccination record up to date, and ask your insurer for approval before an expensive vaccination series. If you arrive from abroad, ask your doctor which of your earlier vaccinations are on record in Germany.</p>"
+    },
+    {
+      "id": "deductible-refund",
+      "h": "Do check-ups affect your deductible or premium refund?",
+      "html": "<p>They can, depending on the tariff. A <a href='/glossary/selbstbeteiligung'>deductible</a> is the amount you pay each year before the insurer pays. Some tariffs exempt preventive care from the deductible, others do not. A <a href='/glossary/beitragsrueckerstattung'>premium refund</a> is paid for years in which you submit no claims, and some insurers do not count preventive care as a claim. Never skip a check-up to protect a refund: early detection is worth more. Before you sign, ask the insurer in writing how preventive care is treated for both items.</p>"
+    },
+    {
+      "id": "choose-tariff",
+      "h": "How do you choose a tariff with good preventive cover?",
+      "html": "<p>Compare these points: the covered list of check-ups and the intervals, treatment of preventive care under the deductible, vaccination cover including travel, and the way the insurer handles invoices above standard fee levels. Do not compare only the price. See our <a href='/health-insurance-companies-germany'>insurer overview</a> to compare insurers.</p><p>Our licensed advisers compare tariffs against your needs at no cost. The whole service, from advice to paperwork, is free. Book a <a href='/free-consultation'>free consultation</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does private health insurance pay for a general check-up?",
+      "a": "Many tariffs do, but the exact interval and amount are set by your contract. Public health insurance pays one check-up between 18 and 34 and then every three years from 35."
+    },
+    {
+      "q": "Are vaccinations covered by private health insurance?",
+      "a": "Usually STIKO-recommended vaccinations are covered, and many tariffs also pay for travel vaccinations. Check the preventive section of your tariff."
+    },
+    {
+      "q": "Do check-ups reduce my premium refund?",
+      "a": "It depends on the insurer. Some do not count preventive care as a claim. Ask in writing before you sign and never skip a check-up for a refund."
+    }
+  ],
+  "related": [
+    "/private-vs-public-health-insurance-germany",
+    "/guides/english-speaking-doctors-germany",
+    "/guides/how-to-submit-a-claim-private-health-insurance-germany",
+    "/guides/private-health-insurance-health-assessment-germany"
+  ],
+  "sources": [
+    {
+      "name": "Federal Ministry of Health: cancer screening entitlements",
+      "url": "https://www.bundesgesundheitsministerium.de/krebsfrueherkennung"
+    },
+    {
+      "name": "G-BA: check-up and skin cancer screening",
+      "url": "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1357/"
+    },
+    {
+      "name": "SGB V section 20i, protective vaccinations (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__20i.html"
+    },
+    {
+      "name": "VAG section 152, basic tariff (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vag_2016/__152.html"
+    }
+  ],
+  "reviewer": 1
+}

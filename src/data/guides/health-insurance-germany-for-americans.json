@@ -4,12 +4,12 @@
   "description": "Health insurance Germany for Americans: how it differs from the US, why there are no networks, how deductibles work and why a US plan is not enough.",
   "h1": "Health Insurance in Germany for Americans: How It Works",
   "tag": "Guide · Americans",
-  "short": "Anyone living in Germany, including US citizens, must hold health insurance from an insurer licensed in Germany (section 193 of the Insurance Contract Act). You choose public or private cover based on your job and income, not your passport.",
+  "short": "Anyone living in Germany, including US citizens, must hold health insurance from an insurer licensed in Germany (section 193 of the Insurance Contract Act). You choose public or private health insurance based on your job and income, not your passport.",
   "keyFacts": [
     "Section 193 of the Insurance Contract Act requires every resident of Germany to have health insurance.",
     "The policy must come from an insurer licensed in Germany and cover outpatient and inpatient treatment.",
     "Public health insurance: 14.6% general rate plus an average additional rate of 2.9% for 2027, charged up to €6,375 of monthly income.",
-    "Employees can choose private cover above the 2027 income threshold of €84,150 a year.",
+    "Employees can choose private health insurance above the 2027 income threshold of €84,150 a year.",
     "Section 193 of the Insurance Contract Act limits deductibles in cover that meets the insurance duty to €5,000 per person per calendar year."
   ],
   "sections": [
@@ -26,22 +26,22 @@
     {
       "id": "differences",
       "h": "How is German health insurance different from the US?",
-      "html": "<ul><li><strong>No networks.</strong> In public health insurance you can see any doctor who accepts public patients. That includes an orthopaedist or a cardiologist. Private patients have free choice too.</li><li><strong>No standard deductible in public cover.</strong> You pay a small co-payment for some items, but there is no yearly deductible to meet first.</li><li><strong>Premiums depend on income in public cover.</strong> They are a percentage of your gross pay up to a ceiling, split with your employer.</li><li><strong>Premiums depend on age and health in private cover.</strong> They do not depend on your salary.</li><li><strong>Private cover often needs a health questionnaire.</strong> Public cover does not.</li></ul><p>Another difference is how you pay. In the US you often pay first and argue over a bill later. In public cover you show your insurance card and usually pay nothing at the desk. In private cover you typically pay the invoice and send it to your insurer for reimbursement, so keep your receipts. Compare the two systems in <a href=\"/private-vs-public-health-insurance-germany\">private vs public health insurance</a>.</p>"
+      "html": "<ul><li><strong>No networks.</strong> In public health insurance you can see any doctor who accepts public patients. That includes an orthopaedist or a cardiologist. Private patients have free choice too.</li><li><strong>No standard deductible in public health insurance.</strong> You pay a small co-payment for some items, but there is no yearly deductible to meet first.</li><li><strong>Premiums depend on income in public health insurance.</strong> They are a percentage of your gross pay up to a ceiling, split with your employer.</li><li><strong>Premiums depend on age and health in private health insurance.</strong> They do not depend on your salary.</li><li><strong>Private health insurance often needs a health questionnaire.</strong> Public health insurance does not.</li></ul><p>Another difference is how you pay. In the US you often pay first and argue over a bill later. In public health insurance you show your insurance card and usually pay nothing at the desk. In private health insurance you typically pay the invoice and send it to your insurer for reimbursement, so keep your receipts. Compare the two systems in <a href=\"/private-vs-public-health-insurance-germany\">private vs public health insurance</a>.</p>"
     },
     {
       "id": "public-or-private",
       "h": "Which should you choose, public or private?",
-      "html": "<p>Your job decides what is open to you. Employees with an annual salary below €84,150 in 2027 are in public health insurance. Above that line, you can choose private. Freelancers are not compulsorily insured, so private cover is open to them; whether they can join public cover as voluntary members depends on earlier insurance periods. Public insurance is the better fit if you have a large family, expect a career break, or earn near the lower end of the range, because a partner and children can be covered at no extra charge in the public system.</p><p>Think too about how long you will stay. Private contracts build up ageing reserves, so they suit people planning to stay in Germany for years; if you may leave soon, ask your adviser how each option works when you move away. Private cover can make sense if you are single or a couple without children and want broader choice of treatment options, for example around an MRI or a specialist visit. You pay with a deductible if you choose one, but section 193 limits it to €5,000 per person per year. For the cost side, see <a href=\"/private-health-insurance-cost\">private health insurance cost</a>.</p>"
+      "html": "<p>Your job decides what is open to you. Employees with an annual salary below €84,150 in 2027 are in public health insurance. Above that line, you can choose private. Freelancers are not compulsorily insured, so private health insurance is open to them; whether they can join public health insurance as voluntary members depends on earlier insurance periods. Public insurance is the better fit if you have a large family, expect a career break, or earn near the lower end of the range, because a partner and children can be covered at no extra charge in the public system.</p><p>Think too about how long you will stay. Private contracts build up ageing reserves, so they suit people planning to stay in Germany for years; if you may leave soon, ask your adviser how each option works when you move away. Private health insurance can make sense if you are single or a couple without children and want broader choice of treatment options, for example around an MRI or a specialist visit. You pay with a deductible if you choose one, but section 193 limits it to €5,000 per person per year. For the cost side, see <a href=\"/private-health-insurance-cost\">private health insurance cost</a>.</p>"
     },
     {
       "id": "costs-family",
       "h": "What does it cost, and what about my family?",
-      "html": "<p>Public premiums are a share of your pay, not a price for your age or medical history. For 2027 the general rate is 14.6% plus an average additional rate of 2.9%, charged on income up to €6,375 a month, and long-term care at 3.6% comes on top. As an employee you pay your half through payroll.</p><p>Private premiums are priced individually. Your age at entry, your health answers and the tariff you choose all matter, and a deductible lowers the monthly price. That is also why a private plan is not simply cheaper or dearer than public: it depends on who you are.</p><p>Families deserve a separate look. In public health insurance a spouse without income and children can be covered under the family insurance rules in section 10 of the social code book V, subject to income limits. In private insurance every person has their own contract and premium. For many American families with several children, that alone makes public cover the better fit. See <a href=\"/family-health-insurance-germany\">family health insurance</a>.</p>"
+      "html": "<p>Public premiums are a share of your pay, not a price for your age or medical history. For 2027 the general rate is 14.6% plus an average additional rate of 2.9%, charged on income up to €6,375 a month, and long-term care at 3.6% comes on top. As an employee you pay your half through payroll.</p><p>Private premiums are priced individually. Your age at entry, your health answers and the tariff you choose all matter, and a deductible lowers the monthly price. That is also why a private plan is not simply cheaper or dearer than public: it depends on who you are.</p><p>Families deserve a separate look. In public health insurance a spouse without income and children can be covered under the family insurance rules in section 10 of the social code book V, subject to income limits. In private insurance every person has their own contract and premium. For many American families with several children, that alone makes public health insurance the better fit. See <a href=\"/family-health-insurance-germany\">family health insurance</a>.</p>"
     },
     {
       "id": "tax-fatca",
       "h": "Do US taxes or FATCA affect my health insurance?",
-      "html": "<p>No. FATCA is a US reporting rule for banks and does not decide which German health insurance you can get. Your US tax filing is a separate matter that a tax adviser handles, and the same goes for any question about how premiums are treated for tax. German insurers decide on residence, employment status and, for private cover, your health answers.</p>"
+      "html": "<p>No. FATCA is a US reporting rule for banks and does not decide which German health insurance you can get. Your US tax filing is a separate matter that a tax adviser handles, and the same goes for any question about how premiums are treated for tax. German insurers decide on residence, employment status and, for private health insurance, your health answers.</p>"
     },
     {
       "id": "next-step",
@@ -60,11 +60,11 @@
     },
     {
       "q": "Are there deductibles in German health insurance?",
-      "a": "Not as standard in public cover, which has small co-payments. In private cover a deductible is optional, and section 193 limits it to €5,000 per person per calendar year."
+      "a": "Not as standard in public health insurance, which has small co-payments. In private health insurance a deductible is optional, and section 193 limits it to €5,000 per person per calendar year."
     },
     {
       "q": "Does being a US citizen change what I can buy?",
-      "a": "No. Eligibility depends on where you live, your job and income, and for private cover your health answers. FATCA does not affect it."
+      "a": "No. Eligibility depends on where you live, your job and income, and for private health insurance your health answers. FATCA does not affect it."
     },
     {
       "q": "When is private insurance open to American employees?",

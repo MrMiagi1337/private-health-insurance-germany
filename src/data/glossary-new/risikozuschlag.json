@@ -1,0 +1,98 @@
+{
+  "slug": "risikozuschlag",
+  "term": "Risikozuschlag",
+  "en": "Risk surcharge",
+  "title": "Risikozuschlag: Risk Surcharge in Private Insurance",
+  "description": "A Risikozuschlag is an extra premium for health risks in private insurance. See how it works and how to check it before you apply. Free advice.",
+  "short": "A Risikozuschlag is an extra amount added to your private health insurance premium when the insurer accepts you with a higher health risk. It is agreed at application and can differ a lot between insurers. An anonymous pre-check shows the likely decision first.",
+  "keyFacts": [
+    "The legal basis is § 203 Abs. 1 VVG: an appropriate surcharge or a benefit exclusion for higher risk.",
+    "The Basistarif does not allow a risk surcharge.",
+    "In the civil servant Öffnungsaktion the surcharge is capped at 30% of the tariff premium.",
+    "If the contract says so, the surcharge moves with general premium adjustments (§ 203 Abs. 2 VVG). If the reason for it disappears for good, you can ask for a reduction (§ 41 VVG).",
+    "Insurers decide differently on the same condition, so compare before you apply.",
+    "Incomplete answers on the health form can cost you your coverage (§ 19 VVG)."
+  ],
+  "sections": [
+    {
+      "id": "definition",
+      "h": "What a Risikozuschlag is",
+      "html": "<p>In private health insurance, the premium is built for an average person of your age. If your health history points to higher expected costs, the insurer may accept you with a surcharge instead of declining you. The law allows an appropriate Risikozuschlag or a benefit exclusion because of increased risk (§ 203 Abs. 1 VVG), and your answers on the questionnaire are governed by § 19 VVG. See <a href=\"/glossary/vorerkrankung\">pre-existing condition</a> for how conditions are judged. The surcharge is fixed in the offer, so you see it before you sign.</p>"
+    },
+    {
+      "id": "factors",
+      "h": "What raises or lowers the surcharge",
+      "html": "<ul><li>The diagnosis and how serious it is.</li><li>How recent the treatment was and whether it is finished.</li><li>Whether the condition is stable, with test results and a doctor's report.</li><li>The number of conditions together.</li><li>Your age, because the same condition weighs differently at 28 and at 48.</li><li>The tariff and the insurer's own underwriting rules.</li></ul>"
+    },
+    {
+      "id": "tiers",
+      "h": "Typical surcharge outcomes by tier",
+      "html": "<ul><li><strong>No surcharge:</strong> a minor, finished condition or a one-off event.</li><li><strong>Small surcharge:</strong> a mild condition that is stable and well documented.</li><li><strong>Larger surcharge:</strong> a long-term condition with ongoing treatment.</li><li><strong>Exclusion or decline:</strong> serious or active conditions where the cost cannot be priced.</li></ul><p>Surcharges are quoted as a percentage on top of the base premium. We do not publish typical percentages, because they depend on the insurer and the file and would mislead you. Ask for a written offer instead.</p>"
+    },
+    {
+      "id": "variation",
+      "h": "Insurers differ: why a pre-check pays",
+      "html": "<p>Each insurer prices risk with its own rules. For the same file, one may offer standard terms, another a surcharge and a third an exclusion. Examples of conditions where views differ include allergies, back problems, mild asthma and past psychotherapy.</p><p>An <a href=\"/guides/risikovoranfrage-anonymous-pre-check\">anonymous pre-check (Risikovoranfrage)</a> asks several insurers about your case without your name. A declined application is not stored against your name, and you learn the likely terms before a formal application. Without a pre-check, a rejection can follow you into later applications.</p>"
+    },
+    {
+      "id": "decisions",
+      "h": "The insurer's possible decisions",
+      "html": "<ul><li><strong>Standard terms:</strong> no surcharge and no exclusion.</li><li><strong>Risikozuschlag:</strong> you are insured for the condition, at a higher premium.</li><li><strong>Leistungsausschluss:</strong> the condition is excluded and you pay its costs yourself, with a normal premium.</li><li><strong>Decline:</strong> no contract.</li></ul><p>The trade-off: a surcharge costs money every month but keeps the condition covered. An exclusion lowers the premium but leaves a risk with you. If the condition is minor and rarely needs treatment, an exclusion may be fair. If it could become expensive, a surcharge is often safer.</p>"
+    },
+    {
+      "id": "reduce",
+      "h": "Reducing or removing a surcharge",
+      "html": "<p>If the contract says so, a surcharge is adjusted in line with general premium adjustments (§ 203 Abs. 2 VVG). If the health reason for the surcharge has disappeared for good, you can ask the insurer to lower or remove it (§ 41 VVG). You have to show this, usually with a doctor's report and test results. Look for these points before you sign:</p><ul><li>A written clause that the insurer will review the surcharge after a stable period.</li><li>The documents the insurer would need, such as a doctor's report and test results.</li><li>Whether the review can lower or remove the surcharge, not only confirm it.</li></ul><p>Without a review clause you can still rely on § 41 VVG, but the insurer will test your evidence closely. Ask other insurers for a different offer.</p>"
+    },
+    {
+      "id": "good-to-know",
+      "h": "Good to know",
+      "html": "<p><strong>Tip:</strong> do not apply to several insurers one after another. Use one pre-check across insurers, then apply to the best offer. The conditions in a surcharge offer apply from the start of the contract, so decide with the full written terms in front of you.</p>"
+    },
+    {
+      "id": "civil-servants",
+      "h": "Civil servants: the surcharge cap",
+      "html": "<p>For civil servants, the private insurers run an Öffnungsaktion. Within the first six months after appointment, insurers that take part accept the application without a health rejection and without benefit exclusions, with a surcharge of at most 30% of the tariff premium. The association of private health insurers announced a new window for 2027 on 17 November 2026. Not every insurer takes part.</p>"
+    },
+    {
+      "id": "disclosure",
+      "h": "Disclosure duties and consequences",
+      "html": "<p>You must answer the insurer's health questions fully and truthfully before you sign (§ 19 VVG). If you leave something out, the insurer can later withdraw, terminate or change the contract, depending on your degree of fault. See <a href=\"/glossary/vorvertragliche-anzeigepflicht\">pre-contractual disclosure</a>. A surcharge is the legal way to price a known risk. An omission is not.</p><p>A <a href=\"/free-consultation\">free consultation</a> starts with your health history and a pre-check.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can the insurer add a surcharge after the contract starts?",
+      "a": "Not because your health gets worse. Risk is assessed at application. An agreed surcharge can move with general premium adjustments if the contract says so, and you can ask for a reduction if its reason disappears for good (§ 41 VVG)."
+    },
+    {
+      "q": "Is a surcharge the same everywhere?",
+      "a": "No. Insurers use different underwriting rules, so the same condition can lead to different terms."
+    }
+  ],
+  "related": [
+    "vorerkrankung",
+    "gesundheitspruefung",
+    "vorvertragliche-anzeigepflicht",
+    "basistarif",
+    "beitragsanpassung"
+  ],
+  "sources": [
+    {
+      "name": "§ 203 VVG, Prämien- und Bedingungsanpassung",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__203.html"
+    },
+    {
+      "name": "§ 19 VVG, Anzeigepflicht",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
+    },
+    {
+      "name": "Verband der Privaten Krankenversicherung, Sonderöffnungsaktion für Beamte (17 Nov 2026)",
+      "url": "https://www.pkv.de/verband/presse/pressemitteilungen/sonderoeffnungsaktion-erleichtert-beamtinnen-und-beamten-den-wechsel-in-die-pkv/"
+    },
+    {
+      "name": "§ 41 VVG, Herabsetzung der Prämie",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__41.html"
+    }
+  ]
+}

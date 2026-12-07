@@ -1,0 +1,92 @@
+{
+  "slug": "studenten",
+  "term": "Studenten",
+  "en": "Students",
+  "title": "Student Health Insurance Germany: Public or Private?",
+  "description": "Student health insurance in Germany: the statutory student rate, opting out to private insurance, family insurance until 25 and life after graduation.",
+  "short": "Students in Germany are insured in the public system by default at a low flat rate. You can opt out within three months of enrolment and choose private insurance, but that decision is final for your studies. Check what happens after graduation first.",
+  "keyFacts": [
+    "Enrolled students are compulsorily insured, up to age 30 (§ 5 Abs. 1 Nr. 9 SGB V).",
+    "The 2026 student rate is EUR 87.38 a month, plus your fund's additional contribution and care insurance.",
+    "You can opt out within three months of enrolment, and the decision cannot be reversed (§ 8 SGB V).",
+    "Children are covered by family insurance up to 25 if they study (§ 10 SGB V).",
+    "Students with EU or EEA coverage under European law may stay with their home insurer.",
+    "After graduation, public or private insurance continues by new rules."
+  ],
+  "sections": [
+    {
+      "id": "overview",
+      "h": "Three ways to be insured as a student",
+      "html": "<ul><li><strong>Public student insurance:</strong> the default for enrolled students at German universities.</li><li><strong>Family insurance:</strong> free cover through a parent, if you meet the age and income limits.</li><li><strong>Private insurance:</strong> possible if you opt out of the public system within the deadline.</li></ul><p>Students from the EU or EEA with an EHIC or similar proof from their home system can be exempt from German compulsory insurance, because the rule applies only where there is no entitlement under European law (§ 5 Abs. 1 Nr. 9 SGB V). Non-EU students usually need German coverage for their visa. See <a href=\"/health-insurance-students-germany\">health insurance for students</a>.</p>"
+    },
+    {
+      "id": "public",
+      "h": "How public student insurance works",
+      "html": "<ul><li>The rate is calculated on the BAföG basic requirement of EUR 855 a month, even if you receive no BAföG. In winter semester 2025/26 the monthly base amount is EUR 87.38.</li><li>Each fund adds its own additional contribution on top.</li><li>Care insurance adds about EUR 35.91 a month for childless students aged 23 or older, and EUR 30.78 for younger students (2026).</li><li>Compulsory student insurance ends at the latest at age 30. Later it continues only if the type of study or personal reasons justify exceeding the limit, for example after a second-chance education route.</li></ul>"
+    },
+    {
+      "id": "opt-out",
+      "h": "Opting out to private insurance",
+      "html": "<ul><li>You apply for exemption (Befreiung) to your public fund within three months of the start of compulsory insurance (§ 8 Abs. 1 Nr. 5 SGB V).</li><li>You must show proof of other health protection, so arrange a private contract first.</li><li>The exemption applies from enrolment if you have not yet used services. Otherwise it starts the month after your request.</li><li>It cannot be withdrawn. Do not decide casually.</li></ul><p>The exemption applies to the student status. When you start a job under the salary threshold after graduation, you generally become compulsorily insured again. Read <a href=\"/glossary/versicherungspflicht\">Versicherungspflicht</a> for the rules.</p>"
+    },
+    {
+      "id": "costs",
+      "h": "Costs and what happens after graduation",
+      "html": "<p>Public student insurance is cheap and stable during studies. Private student tariffs are priced by your age and health, so only a personal quote shows the difference, and a private premium rises as you age. The real question is the time after.</p><ul><li><strong>Employed under the threshold:</strong> you become compulsorily insured in the public system, whatever you chose as a student.</li><li><strong>Employed above the threshold (EUR 77,400 in 2026, EUR 84,150 in 2027):</strong> private insurance is possible.</li><li><strong>Self-employed:</strong> you choose public or private. See <a href=\"/health-insurance-freelancers-germany\">freelancer insurance</a>.</li></ul><p><strong>Example:</strong> a student who joins private insurance at 24 and takes a job at EUR 50,000 after graduation must go back to the public system for that job. The private contract may then be kept as an <a href=\"/glossary/anwartschaftsversicherung\">Anwartschaftsversicherung</a> instead of being cancelled.</p>"
+    },
+    {
+      "id": "family",
+      "h": "Family insurance for students",
+      "html": "<ul><li>Up to 18: covered without further conditions.</li><li>Up to 23: covered if not employed.</li><li>Up to 25: covered while in school, training or university (§ 10 Abs. 2 SGB V).</li><li>Service or voluntary years can extend this beyond 25.</li><li>Income limit: one seventh of the monthly reference amount, which is EUR 565 a month in 2026, or the mini-job earnings limit.</li></ul><p>If you have your own income above the limit, family insurance does not apply. See <a href=\"/family-health-insurance-germany\">family insurance</a>.</p>"
+    },
+    {
+      "id": "situations",
+      "h": "Guidance by situation",
+      "html": "<ul><li><strong>EU student with home insurance:</strong> keep it and carry the proof.</li><li><strong>Non-EU student, no income:</strong> public student insurance is the simplest choice.</li><li><strong>Student with a planned high-paying job and good health:</strong> compare private insurance, but test the post-graduation outcome first.</li><li><strong>Student over 30:</strong> student rates may not apply, so check your options early.</li><li><strong>Student with a parent insured in Germany:</strong> check family insurance first.</li></ul>"
+    },
+    {
+      "id": "tip",
+      "h": "Check the post-graduation step first",
+      "html": "<p><strong>Tip:</strong> an opt-out cannot be reversed, so test the plan for the year after your degree before you apply. Ask whether the private insurer allows a switch to an <a href=\"/glossary/anwartschaftsversicherung\">expectancy contract</a>, and what the cost would be then. A <a href=\"/free-consultation\">free consultation</a> compares the routes for you.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I switch back to public insurance after opting out?",
+      "a": "Not during the same studies. The exemption cannot be revoked (§ 8 SGB V)."
+    },
+    {
+      "q": "What happens at age 30?",
+      "a": "Compulsory student insurance ends at the latest at 30, with exceptions for special educational routes."
+    }
+  ],
+  "related": [
+    "versicherungspflicht",
+    "anwartschaftsversicherung",
+    "kindernachversicherung",
+    "versicherungspflichtgrenze",
+    "basistarif"
+  ],
+  "sources": [
+    {
+      "name": "§ 5 SGB V, Versicherungspflichtige",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+    },
+    {
+      "name": "§ 8 SGB V, Befreiung von der Versicherungspflicht",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__8.html"
+    },
+    {
+      "name": "§ 10 SGB V, Familienversicherung",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__10.html"
+    },
+    {
+      "name": "AOK, Kosten und Beitrag zur studentischen Krankenversicherung",
+      "url": "https://www.aok.de/pp/rechengroessen/kostenueberblick-studentischen-krankenversicherung/"
+    },
+    {
+      "name": "TK, Bezugsgrößen 2026",
+      "url": "https://www.tk.de/firmenkunden/versicherung/beitraege-faq/zahlen-und-grenzwerte/bezugsgroessen-2033030"
+    }
+  ]
+}
