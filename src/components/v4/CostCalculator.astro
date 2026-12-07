@@ -34,7 +34,7 @@
         <p class="age-hint" id="ageh">Over 45, private health insurance needs a careful look at long-term premiums. Talk to us before you decide.</p>
       </div>
       <a class="btn yel calc-cta" id="calc-cta" href="/free-consultation" style="margin-top:18px;width:100%;justify-content:center">Get my exact quote, free <span aria-hidden="true">&rarr;</span></a>
-      <p class="fine">Illustrative 2027 estimate, your quote depends on age, health and plan. Private range shown for a person of your age starting a mid-range plan now; employer share capped at &euro;557.81 a month. No savings are guaranteed.</p>
+      <p class="fine">Illustrative 2027 estimate, your quote depends on age, health and plan. Private range shown for a person of your age starting a mid-range plan now; both include long-term care; employer share capped at &euro;672.56 a month. No savings are guaranteed.</p>
     </div>
   </div>
 </section>
@@ -42,9 +42,11 @@
 (function(){
   var inc=document.getElementById('inc'),incv=document.getElementById('incv'),mode='emp';
   var $=function(i){return document.getElementById(i)};
-  var CEIL=6375,MAXPUB=1200,EMPCAP=557.81,age=$('age');
+  var CEIL=6375,MAXPUB=1800,EMPCAP=672.56,age=$('age');
+  // Employer cap 2027: €557.81 health + €114.75 long-term care (1.8% of €6,375).
   // Illustrative age factors relative to a 32-year-old entering a mid-range plan (premium rises with entry age).
-  var AF=[[20,.8],[25,.88],[30,.95],[32,1],[35,1.1],[40,1.3],[45,1.55],[50,1.85],[55,2.15],[60,2.4]];
+  var AF=[[20,.82],[25,.9],[30,.96],[32,1],[35,1.1],[40,1.35],[45,1.7],[50,2.1],[55,2.6],[60,3.1]];
+  var PLO=280,PHI=550; // full monthly premium incl. long-term care, early 30s, depending on the level of cover
   function af(a){for(var i=1;i<AF.length;i++)if(a<=AF[i][0]){var p=AF[i-1],q=AF[i];return p[1]+(q[1]-p[1])*(a-p[0])/(q[0]-p[0])}return AF[AF.length-1][1]}
   function share(full){return full-Math.min(full/2,EMPCAP)}
   function eur(n){return '€'+Math.round(n).toLocaleString('en-US')}
@@ -58,20 +60,20 @@
   }
   function calc(){
     var y=+inc.value,m=y/12,a=+age.value,k=af(a);incv.textContent=eur(y);$('agev').textContent=a;
-    var pub,pl,ph,note,closed=false;
+    var pub,pub2,pl,ph,note,closed=false,b=Math.min(m,CEIL);
     if(mode==='self'){
-      pub=Math.min(Math.max(m,1376.67),CEIL)*0.175;pl=300*k;ph=450*k;
+      b=Math.min(Math.max(m,1376.67),CEIL);pub=b*0.211;pub2=b*0.217;pl=PLO*k;ph=PHI*k;
       $('pubn').innerHTML='Public<br>you pay all';$('privn').innerHTML='Private<br>you pay';
-      note='Public: 17.5% of income (14.6% general + 2.9% average additional rate for 2027), capped at the €6,375 monthly ceiling (2027).';
+      note='Public: 17.5% health (14.6% + 2.9% average additional rate) plus 3.6% long-term care (4.2% without children), on income up to the €6,375 monthly ceiling (2027).';
     }else{
-      pub=Math.min(m,CEIL)*0.0875;pl=share(300*k);ph=share(450*k);
+      pub=b*0.1055;pub2=b*0.1115;pl=share(PLO*k);ph=share(PHI*k);
       $('pubn').innerHTML='Public<br>employee share';$('privn').innerHTML='Private<br>employee share';
-      note='Private health insurance is open to employees earning over €84,150 a year. Your employer pays up to half of the premium.';
+      note='Both include long-term care. Public: your share is 10.55% of income (11.15% without children). Private: your employer pays half, up to €672.56 a month.';
       if(y<84150)closed=true;
     }
     $('closed').style.display=closed?'block':'none';
     $('bpriv').style.display=closed?'none':'grid';
-    bar('pub',pub,eur(pub)+' /mo');
+    bar('pub',pub2,eur(pub)+'–'+eur(pub2)+' /mo');
     bar('priv',ph,eur(pl)+'–'+eur(ph)+' /mo');
     $('note').textContent=note;
     $('ageh').style.display=a>45&&!closed?'block':'none';
@@ -81,7 +83,7 @@
     else if(incB==='below'){cta.href='/private-health-insurance-salary-threshold';cta.innerHTML='See the salary threshold <span aria-hidden="true">&rarr;</span>'}
     else cta.href='/free-consultation?status=employee&income='+incB+'&age='+ageB;
     if(mode==='self'||incB!=='below')cta.innerHTML='Get my exact quote, free <span aria-hidden="true">&rarr;</span>';
-    if(closed)$('note').textContent='Public: your share is 8.75% of income. '+'Private is not open yet at this income.';
+    if(closed)$('note').textContent='Public: your share is 10.55% of income incl. long-term care (11.15% without children). Private is not open yet at this income.';
   }
   inc.addEventListener('input',calc);age.addEventListener('input',calc);
   window.addEventListener('resize',calc);
