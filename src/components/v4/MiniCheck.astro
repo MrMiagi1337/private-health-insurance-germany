@@ -3,7 +3,7 @@
 interface Props { source?: string; title?: string; }
 const { source = 'phig-minicheck', title = 'Can you go private? Check in 20 seconds.' } = Astro.props;
 const opts = [
-  ['employee', 'Employee'], ['self-employed', 'Self-employed or freelancer'], ['civil-servant', 'Civil servant'], ['student', 'Student'], ['other', 'Other'],
+  ['employee', 'Employee'], ['self-employed', 'Self-employed or freelancer'], ['student', 'Student'], ['other', 'Other'],
 ];
 ---
 <aside class="mc" data-minicheck data-source={source} aria-label="Quick eligibility check">

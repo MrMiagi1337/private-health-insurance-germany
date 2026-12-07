@@ -6,7 +6,7 @@ const { source = 'phig-free-consultation' } = Astro.props;
 
 const steps = [
   { key: 'status', title: 'Which describes your situation best?', hint: 'This decides which route into private insurance is open to you.', name: 'status', options: [
-    ['Employee', 'Employee'], ['Self-employed', 'Self-employed or freelancer'], ['Student', 'Student'], ['Other', 'Civil servant'], ['Other', 'Other'],
+    ['Employee', 'Employee'], ['Self-employed', 'Self-employed or freelancer'], ['Student', 'Student'], ['Other', 'Other'],
   ] },
   { key: 'income', title: 'What is your approximate gross annual income?', hint: 'A rough band is enough. You can also skip this.', name: 'income', options: [
     ['Under 30,000 EUR', 'Under €30,000'], ['30,000 to 50,000 EUR', '€30,000 to €50,000'], ['50,000 to 84,150 EUR', '€50,000 to €84,150'],
