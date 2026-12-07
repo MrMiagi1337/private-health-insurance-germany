@@ -42,7 +42,14 @@ import LayoutV4 from '../layouts/LayoutV4.astro';
     const url = urls[Math.random() < 0.5 ? 0 : 1];
     (document.getElementById('ty-cal-link') as HTMLAnchorElement).href = url;
     const f = document.createElement('iframe');
-    f.src = url + '?hide_gdpr_banner=1&embed_domain=' + location.hostname + '&embed_type=Inline';
+    // Preselect the next working day (Berlin time) so the free slots show at once.
+    const berlin = (dt: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hour12: false, weekday: 'short' }).formatToParts(dt).reduce((o: any, p) => (o[p.type] = p.value, o), {});
+    let day = new Date();
+    let b = berlin(day);
+    if (+b.hour >= 16) { day = new Date(day.getTime() + 864e5); b = berlin(day); }
+    while (b.weekday === 'Sat' || b.weekday === 'Sun') { day = new Date(day.getTime() + 864e5); b = berlin(day); }
+    const ymd = `${b.year}-${b.month}-${b.day}`;
+    f.src = url + '?hide_gdpr_banner=1&month=' + ymd.slice(0, 7) + '&date=' + ymd + '&embed_domain=' + location.hostname + '&embed_type=Inline';
     f.title = 'Book your free consultation';
     document.getElementById('ty-cal')!.appendChild(f);
   }

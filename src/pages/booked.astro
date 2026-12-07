@@ -1,0 +1,261 @@
+---
+// Confirmation page after a Calendly booking. Calendly redirects here with
+// "pass event details" on: ?invitee_first_name=&event_start_time=&assigned_to=
+// Everything personal is filled in client-side; nothing is stored.
+import LayoutV4 from '../layouts/LayoutV4.astro';
+import data from '../data/advisors.json';
+const advisors = data.advisors;
+---
+<LayoutV4 title="Your call is booked | Private Health Insurance Germany" noindex={true} canonicalUrl="https://private-health-insurance-germany.com/booked">
+
+  <section class="bk-hero">
+    <div class="wrap bk-hero-grid">
+      <div>
+        <span class="tag">Call booked</span>
+        <h1 id="bk-h">You're booked<span id="bk-name"></span>.</h1>
+        <p class="bk-when" id="bk-when" hidden></p>
+        <p class="bk-lede">Your confirmation email is on its way. It holds the video link, the time and a button to reschedule. Check your spam folder if it is not there in a few minutes.</p>
+      </div>
+      <aside class="bk-trust" aria-label="Your advisor">
+        <div class="bk-adv" id="bk-adv">
+          {advisors.map((a, i) => (
+            <figure class="bk-person" data-name={a.name.split(' ')[0].toLowerCase()}>
+              <img src={a.photo} alt={a.name} width="72" height="72" decoding="async" />
+              <figcaption><b>{a.name}</b><small>{a.role}</small></figcaption>
+            </figure>
+          ))}
+        </div>
+        <ul class="bk-facts">
+          <li>Free advice, comparison and paperwork</li>
+          <li>Independent broker, the whole market compared</li>
+          <li>In English, no obligation to sign anything</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="bk-rv" aria-labelledby="bk-rv-h">
+    <div class="wrap">
+      <h2 id="bk-rv-h" class="bk-rv-h">What clients say about Bettina and Michael</h2>
+      <ul class="bk-rv-list">
+        <li><blockquote><p>“She was very patient with my questions and explained everything in detail with full transparency.”</p><cite>Rohan T. <span>for Bettina on LinkedIn, August 2024</span></cite></blockquote></li>
+        <li><blockquote><p>“He was very transparent about the different insurance plans, ensuring I understood all the options available.”</p><cite>Sharvesh P. <span>for Michael on LinkedIn, March 2024</span></cite></blockquote></li>
+        <li><blockquote><p>“Great service end to end from upfront selection and switching to on-going day to day support from Bettina and team.”</p><cite>Anish P. <span>for Bettina on LinkedIn, August 2024</span></cite></blockquote></li>
+      </ul>
+      <p class="bk-note">Public recommendations on LinkedIn, quoted word for word. Read them all for <a href={advisors[0].recommendations} rel="noopener" target="_blank">Bettina</a> and <a href={advisors[1].recommendations} rel="noopener" target="_blank">Michael</a>.</p>
+    </div>
+  </section>
+
+  <section class="bk-sec" aria-labelledby="bk-next">
+    <div class="wrap">
+      <h2 id="bk-next">What happens next</h2>
+      <ol class="bk-steps">
+        <li><span>1</span><h3>Confirmation email</h3><p>Arrives within a few minutes with your video link. Add it to your calendar from there.</p></li>
+        <li><span>2</span><h3>30-minute video call</h3><p>Your advisor goes through your situation with you. Camera on or off, as you like.</p></li>
+        <li><span>3</span><h3>An honest answer</h3><p>Whether private health insurance makes sense for you, what it would cost, and when you could start. If public health insurance fits you better, we tell you.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bk-sec warm" aria-labelledby="bk-why">
+    <div class="wrap">
+      <span class="tag">What you can expect</span>
+      <h2 id="bk-why" class="bk-h2">Why private health insurance can pay off</h2>
+      <div class="bk-bento">
+        <article class="bk-tile big">
+          <h3>See a specialist sooner</h3>
+          <p>Private patients usually get specialist appointments faster than public patients. Practices that only treat private patients are open to you too.</p>
+        </article>
+        <article class="bk-tile sand">
+          <h3>Single room, senior consultant</h3>
+          <p>If your plan includes hospital extras, you choose a single or two-bed room and treatment by the senior consultant.</p>
+        </article>
+        <article class="bk-tile sand">
+          <h3>Dental work covered</h3>
+          <p>Public health insurance pays a fixed subsidy for crowns and implants. A private plan pays the percentage of your real bill written in your contract.</p>
+        </article>
+        <article class="bk-tile dark">
+          <h3>Claim-free years pay back</h3>
+          <p>Many insurers refund part of your premiums for every year you make no claims.</p>
+        </article>
+      </div>
+      <p class="bk-note">What applies to you depends on the plan. Your advisor shows you the details on the call.</p>
+    </div>
+  </section>
+
+  <section class="bk-sec" aria-labelledby="bk-cmp">
+    <div class="wrap bk-cmp">
+      <div>
+        <span class="tag">After the call</span>
+        <h2 id="bk-cmp" class="bk-h2">Your comparison, in writing</h2>
+        <ul class="bk-checks">
+          <li>Which system fits you, private or public</li>
+          <li>What it costs you each month, after your employer's share</li>
+          <li>Your earliest start date</li>
+          <li>Answers to the questions you raised on the call</li>
+        </ul>
+        <p class="bk-note">You get it by email after your call. Free, and you decide in your own time.</p>
+      </div>
+      <figure class="bk-doc" aria-label="Sample layout of a written comparison">
+        <div class="doc back"></div>
+        <div class="doc">
+          <div class="doc-top"><b>Private Health Insurance Germany</b><small>Benefit comparison</small></div>
+          <div class="doc-bar">Monthly premium breakdown</div>
+          <div class="doc-cols">
+            {['Private plan A', 'Private plan B', 'Public health insurance'].map((t) => (
+              <div class="doc-col">
+                <b>{t}</b>
+                <i></i><i class="s"></i><i></i><i class="s"></i>
+                <hr />
+                <em>Your premium</em><i class="num"></i>
+              </div>
+            ))}
+          </div>
+        </div>
+        <figcaption>Sample layout. Your own comparison shows your real figures.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="bk-sec warm" aria-labelledby="bk-ready">
+    <div class="wrap">
+      <h2 id="bk-ready" class="bk-h2">What to have ready (if you have it)</h2>
+      <p class="bk-lede">None of this is required. The more you can tell us, the more precise your comparison gets.</p>
+      <ul class="bk-ready">
+        <li><b>Your current health insurance</b><span>Public or private, and with which insurer.</span></li>
+        <li><b>Your rough gross annual income</b><span>It decides whether private health insurance is open to you as an employee.</span></li>
+        <li><b>How you work</b><span>Employed, freelance, self-employed or studying.</span></li>
+        <li><b>Recent treatments and diagnoses</b><span>Insurers ask about your health history, so it helps to have it in mind.</span></li>
+        <li><b>Who else needs insurance</b><span>Partner and children, with their dates of birth.</span></li>
+        <li><b>Visa or residence permit</b><span>For non-EU citizens: which permit you hold or applied for.</span></li>
+        <li><b>When you want to start</b><span>A new job, a move to Germany or a switch date.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bk-sec bk-end">
+    <div class="wrap">
+      <h2 class="bk-h2">Need to move your call?</h2>
+      <p class="bk-lede">Use the reschedule link in your confirmation email. Questions before the call? Write to <a href="mailto:contact@private-health-insurance-germany.com">contact@private-health-insurance-germany.com</a>.</p>
+      <p class="bk-lede">Until then: <a href="/health-insurance-germany">read our guide to health insurance in Germany</a> or <a href="/private-health-insurance-calculator">compare costs in the calculator</a>.</p>
+    </div>
+  </section>
+</LayoutV4>
+
+<style>
+  .bk-hero{padding:64px 0 72px;background:var(--warm)}
+  .bk-hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center}
+  .bk-hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:900;margin:16px 0 18px}
+  .bk-when{font-size:clamp(20px,2.2vw,26px);font-weight:800;color:var(--teal);margin-bottom:14px}
+  .bk-lede{font-size:18px;color:var(--muted)}
+  .bk-lede a{color:var(--teal);font-weight:700}
+  .bk-trust{background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px}
+  .bk-adv{display:grid;gap:14px;margin-bottom:18px}
+  .bk-person{display:flex;gap:14px;align-items:center}
+  .bk-person img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:var(--sand-l)}
+  .bk-person b{display:block;font-size:17px}
+  .bk-person small{display:block;color:var(--muted);font-size:14px;line-height:1.4}
+  .bk-person[hidden]{display:none}
+  .bk-facts{list-style:none;display:grid;gap:8px;border-top:1px solid var(--line);padding-top:16px}
+  .bk-facts li{position:relative;padding-left:28px;font-weight:600;font-size:15.5px}
+  .bk-facts li::before,.bk-checks li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--yellow) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%230A4D4A' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+
+  .bk-rv{padding:56px 0 8px}
+  .bk-rv-h{font-size:clamp(24px,2.6vw,30px);margin-bottom:22px}
+  .bk-rv-list{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .bk-rv-list blockquote{height:100%;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:14px;justify-content:space-between}
+  .bk-rv-list p{font-size:17px;font-weight:600;line-height:1.5}
+  .bk-rv-list cite{font-style:normal;font-weight:800;font-size:15px}
+  .bk-rv-list cite span{display:block;font-weight:500;color:var(--muted);font-size:13.5px}
+  .bk-note a{color:var(--teal);font-weight:700}
+  .bk-sec{padding:88px 0}
+  .bk-sec.warm{background:var(--warm)}
+  .bk-h2{margin:14px 0 28px}
+  #bk-next{margin-bottom:32px}
+  .bk-steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .bk-steps li{border:1px solid var(--line);border-radius:16px;padding:26px;background:#fff}
+  .bk-steps span{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;margin-bottom:14px}
+  .bk-steps p{color:var(--muted);margin-top:8px;font-size:16px}
+
+  .bk-bento{display:grid;grid-template-columns:1.6fr 1fr;grid-auto-rows:minmax(160px,auto);gap:16px}
+  .bk-tile{border-radius:18px;padding:30px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px}
+  .bk-tile p{font-size:16.5px}
+  .bk-tile.big{grid-row:span 2;background:var(--teal);color:#fff;justify-content:flex-end}
+  .bk-tile.big h3{font-size:clamp(26px,3vw,36px)}
+  .bk-tile.big p{color:#d9e7e4;font-size:18px}
+  .bk-tile.sand{background:var(--sand)}
+  .bk-tile.sand p{color:#3d4644}
+  .bk-tile.dark{grid-column:1 / -1;background:var(--teal-d);color:#fff}
+  .bk-tile.dark h3{color:var(--yellow)}
+  .bk-tile.dark p{color:#d9e7e4}
+  .bk-note{margin-top:18px;color:var(--muted);font-size:15.5px}
+
+  .bk-cmp{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+  .bk-checks{list-style:none;display:grid;gap:12px;margin-bottom:8px}
+  .bk-checks li{position:relative;padding-left:30px;font-size:18px;font-weight:600}
+  .bk-doc{position:relative;padding:24px 0 0 24px}
+  .doc{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 18px 40px rgba(16,32,30,.12);padding:20px;transform:rotate(-1.5deg)}
+  .doc.back{position:absolute;inset:0 24px 40px 0;transform:rotate(3deg);background:var(--sand-l);box-shadow:none}
+  .doc-top{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:12px}
+  .doc-top b{color:var(--teal);font-size:14px}
+  .doc-top small{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+  .doc-bar{background:var(--teal);color:#fff;border-radius:999px;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:6px 12px;margin-bottom:12px}
+  .doc-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .doc-col{border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:7px}
+  .doc-col b{font-size:12px;line-height:1.25}
+  .doc-col i{display:block;height:7px;border-radius:4px;background:#e9ece9}
+  .doc-col i.s{width:65%}
+  .doc-col hr{border:0;border-top:1px solid var(--line)}
+  .doc-col em{font-style:normal;font-size:11px;color:var(--muted);font-weight:700}
+  .doc-col i.num{height:12px;width:70%;background:var(--yellow);opacity:.55;filter:blur(1.5px)}
+  .bk-doc figcaption{margin-top:22px;font-size:14px;color:var(--muted);text-align:center}
+
+  .bk-ready{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:24px}
+  .bk-ready li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .bk-ready b{display:block;font-size:17px}
+  .bk-ready span{display:block;color:var(--muted);font-size:15.5px;margin-top:4px}
+  .bk-end{padding-bottom:110px}
+
+  @media (max-width:900px){
+    .bk-hero-grid,.bk-cmp{grid-template-columns:1fr;gap:32px}
+    .bk-steps,.bk-ready,.bk-rv-list{grid-template-columns:1fr}
+    .bk-bento{grid-template-columns:1fr}
+    .bk-tile.big{grid-row:auto;min-height:240px}
+    .bk-sec{padding:64px 0}
+  }
+</style>
+
+<script>
+  const q = new URLSearchParams(location.search);
+  const clean = (s: string | null, max: number) => (s || '').replace(/[<>"]/g, '').trim().slice(0, max);
+
+  const first = clean(q.get('invitee_first_name'), 40);
+  if (first) document.getElementById('bk-name')!.textContent = ', ' + first;
+
+  const start = q.get('event_start_time');
+  const d = start ? new Date(start) : null;
+  if (d && !isNaN(d.getTime())) {
+    const tz = 'Europe/Berlin';
+    const day = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: tz });
+    const time = d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', timeZone: tz });
+    let txt = `${day}, ${time} (Berlin time)`;
+    const local = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    if (local && local !== tz) {
+      const lt = d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+      if (lt !== time) txt += `, ${lt} your time`;
+    }
+    const el = document.getElementById('bk-when')!;
+    el.textContent = txt;
+    el.hidden = false;
+  }
+
+  // Show only the assigned advisor if Calendly passes assigned_to; otherwise both.
+  const who = clean(q.get('assigned_to'), 80).toLowerCase();
+  const people = document.querySelectorAll<HTMLElement>('.bk-person');
+  if (who && [...people].some((p) => who.includes(p.dataset.name!))) {
+    people.forEach((p) => { p.hidden = !who.includes(p.dataset.name!); });
+  }
+
+  const w = window as any; w.dataLayer = w.dataLayer || [];
+  w.dataLayer.push({ event: 'booking_scheduled' });
+</script>
