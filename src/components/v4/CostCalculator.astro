@@ -62,13 +62,13 @@
     var y=+inc.value,m=y/12,a=+age.value,k=af(a);incv.textContent=eur(y);$('agev').textContent=a;
     var pub,pub2,pl,ph,note,closed=false,b=Math.min(m,CEIL);
     if(mode==='self'){
-      b=Math.min(Math.max(m,1376.67),CEIL);pub=b*0.211;pub2=b*0.217;pl=PLO*k;ph=PHI*k;
+      b=Math.min(Math.max(m,1376.67),CEIL);pub=b*0.211;pub2=b*0.22;pl=PLO*k;ph=PHI*k;
       $('pubn').innerHTML='Public<br>you pay all';$('privn').innerHTML='Private<br>you pay';
-      note='Public: 17.5% health (14.6% + 2.9% average additional rate) plus 3.6% long-term care (4.2% without children), on income up to the €6,375 monthly ceiling (2027).';
+      note='Public: 17.5% health (14.6% + 2.9% average additional rate) plus 3.6% long-term care (4.5% without children), on income up to the €6,375 monthly ceiling (2027).';
     }else{
-      pub=b*0.1055;pub2=b*0.1115;pl=share(PLO*k);ph=share(PHI*k);
+      pub=b*0.1055;pub2=b*0.1145;pl=share(PLO*k);ph=share(PHI*k);
       $('pubn').innerHTML='Public<br>employee share';$('privn').innerHTML='Private<br>employee share';
-      note='Both include long-term care. Public: your share is 10.55% of income (11.15% without children). Private: your employer pays half, up to €672.56 a month.';
+      note='Both include long-term care. Public: your share is 10.55% of income (11.45% without children). Private: your employer pays half, up to €672.56 a month.';
       if(y<84150)closed=true;
     }
     $('closed').style.display=closed?'block':'none';
@@ -83,7 +83,7 @@
     else if(incB==='below'){cta.href='/private-health-insurance-salary-threshold';cta.innerHTML='See the salary threshold <span aria-hidden="true">&rarr;</span>'}
     else cta.href='/free-consultation?status=employee&income='+incB+'&age='+ageB;
     if(mode==='self'||incB!=='below')cta.innerHTML='Get my exact quote, free <span aria-hidden="true">&rarr;</span>';
-    if(closed)$('note').textContent='Public: your share is 10.55% of income incl. long-term care (11.15% without children). Private is not open yet at this income.';
+    if(closed)$('note').textContent='Public: your share is 10.55% of income incl. long-term care (11.45% without children). Private is not open yet at this income.';
   }
   inc.addEventListener('input',calc);age.addEventListener('input',calc);
   window.addEventListener('resize',calc);
