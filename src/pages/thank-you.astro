@@ -28,7 +28,8 @@ import LayoutV4 from '../layouts/LayoutV4.astro';
   .ty-n{margin-top:20px;color:var(--muted)}
   .ty-n a{color:var(--teal);font-weight:700}
   .ty-cal{min-height:660px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-  .ty-cal iframe{width:100%;height:700px;border:0}
+  .ty-cal :global(iframe){display:block;width:100%;height:720px;border:0}
+  @media (max-width:720px){.ty-cal :global(iframe){height:1050px}}
 </style>
 <script>
   const q = new URLSearchParams(location.search);
