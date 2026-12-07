@@ -1,0 +1,83 @@
+---
+// Insurer profile template (T4): logo hero, answer-first key facts, tariff line, article body, other insurers, FAQ, reviewer + sources.
+import LayoutV4 from '../../layouts/LayoutV4.astro';
+import PageHero from '../../components/v4/PageHero.astro';
+import Article from '../../components/v4/Article.astro';
+import KeyFacts from '../../components/v4/KeyFacts.astro';
+import Faq from '../../components/v4/Faq.astro';
+import ConsultBlock from '../../components/v4/ConsultBlock.astro';
+import ReviewSources from '../../components/v4/ReviewSources.astro';
+import { insurerProfiles, type InsurerProfile } from '../../data/insurer-profiles';
+
+export function getStaticPaths() {
+  return insurerProfiles.map((p) => ({ params: { slug: p.slug }, props: { p } }));
+}
+const { p } = Astro.props as { p: InsurerProfile };
+const base = '/health-insurance-companies-germany';
+const url = `https://private-health-insurance-germany.com${base}/${p.slug}`;
+const toc = [...p.sections.map((s) => ({ id: s.id, label: s.h })), { id: 'faq', label: 'FAQ' }];
+const others = insurerProfiles.filter((o) => o.slug !== p.slug);
+const REVIEWED = '2026-12-07';
+---
+<LayoutV4 title={p.title} description={p.description} canonicalUrl={url}>
+  <PageHero
+    crumbs={[{ name: 'Health insurance companies', href: base }, { name: p.name, href: `${base}/${p.slug}` }]}
+    tag={[p.type, p.hq].filter(Boolean).join(' · ')}
+    primary={{ label: `Compare ${p.name} for me, free`, href: `/free-consultation?insurer=${p.slug}` }}
+    secondary={{ label: 'All insurers', href: base }}
+  >{p.name} private health insurance</PageHero>
+
+  <Article toc={toc}>
+    <div class="ip-top">
+      {p.logo
+        ? <div class="ip-logo"><img src={p.logo} alt={`${p.name} logo`} width="160" height="64" loading="eager" /></div>
+        : <div class="ip-logo ip-logo--txt" aria-hidden="true">{p.name}</div>}
+      <dl class="ip-dl">
+        {p.founded && <div><dt>Founded</dt><dd>{p.founded}</dd></div>}
+        {p.hq && <div><dt>Headquarters</dt><dd>{p.hq}</dd></div>}
+        {p.type && <div><dt>Type</dt><dd>{p.type}</dd></div>}
+        {p.group && <div><dt>Group</dt><dd>{p.group}</dd></div>}
+      </dl>
+    </div>
+    <KeyFacts short={p.short} facts={p.keyFacts} updated="Checked December 2026" />
+    {p.tariffs.length > 0 && (
+      <div class="ip-tar">
+        <b>Full-cover tariffs</b>
+        <ol>{p.tariffs.map((t, i) => <li><span>{String(i + 1).padStart(2, '0')}</span><div><strong>{t.name}</strong><p>{t.note}</p></div></li>)}</ol>
+      </div>
+    )}
+    {p.sections.map((s) => (<Fragment><h2 id={s.id}>{s.h}</h2><Fragment set:html={s.html} /></Fragment>))}
+    <div class="ip-suits"><b>Tends to suit</b><p>{p.suits}</p></div>
+    <div class="ip-oth">
+      <b>Other insurers we compare</b>
+      <div>{others.map((o) => <a href={`${base}/${o.slug}`}>{o.name}</a>)}</div>
+    </div>
+  </Article>
+
+  <Faq items={p.faq} title={`${p.name}: questions`} />
+  <ConsultBlock source={`phig-insurer-${p.slug}`} />
+  <ReviewSources headline={p.title} description={p.description} url={url} reviewed={REVIEWED} sources={p.sources} reviewer={1} />
+</LayoutV4>
+<style>
+  .ip-top{display:flex;gap:28px;align-items:center;flex-wrap:wrap;border:1px solid var(--line);border-radius:18px;padding:20px 24px;background:#fff}
+  .ip-logo{flex:none;width:160px;height:64px;display:flex;align-items:center}
+  .ip-logo img{max-width:160px;max-height:64px;object-fit:contain}
+  .ip-logo--txt{font-weight:900;font-size:24px;color:var(--teal)}
+  .ip-dl{display:flex;flex-wrap:wrap;gap:12px 32px;margin:0}
+  .ip-dl dt{font-size:12.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+  .ip-dl dd{margin:0;font-weight:700;color:var(--ink)}
+  .ip-tar{background:var(--warm);border-radius:18px;padding:24px 26px}
+  .ip-tar > b,.ip-suits b,.ip-oth b{display:block;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .ip-tar ol{list-style:none;padding:0;margin:0;display:grid;gap:0}
+  .ip-tar li{display:grid;grid-template-columns:44px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+  .ip-tar li:first-child{border-top:0;padding-top:0}
+  .ip-tar li > span{font-weight:900;color:var(--teal);font-size:20px;font-variant-numeric:tabular-nums}
+  .ip-tar strong{display:block;color:var(--ink)}
+  .ip-tar p{margin:2px 0 0;font-size:15.5px}
+  .ip-suits{margin-top:48px;background:var(--sand-l);border-radius:18px;padding:22px 26px}
+  .ip-suits p{font-size:18px;font-weight:600;color:var(--ink)}
+  .ip-oth{margin-top:40px}
+  .ip-oth div{display:flex;flex-wrap:wrap;gap:8px}
+  .ip-oth a{border:1px solid var(--line);border-radius:999px;padding:7px 14px;text-decoration:none;font-weight:700;font-size:14.5px;color:var(--ink);background:#fff}
+  .ip-oth a:hover{border-color:var(--teal);color:var(--teal)}
+</style>

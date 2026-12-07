@@ -1,0 +1,53 @@
+---
+// Glossary entry template (T3): answer-first definition + key facts, article body with TOC, related terms, FAQ, reviewer + sources.
+import LayoutV4 from '../../layouts/LayoutV4.astro';
+import PageHero from '../../components/v4/PageHero.astro';
+import Article from '../../components/v4/Article.astro';
+import KeyFacts from '../../components/v4/KeyFacts.astro';
+import Faq from '../../components/v4/Faq.astro';
+import ConsultBlock from '../../components/v4/ConsultBlock.astro';
+import ReviewSources from '../../components/v4/ReviewSources.astro';
+import { glossary, type GlossaryEntry } from '../../data/glossary';
+
+export function getStaticPaths() {
+  return glossary.map((e) => ({ params: { slug: e.slug }, props: { e } }));
+}
+const { e } = Astro.props as { e: GlossaryEntry };
+const url = `https://private-health-insurance-germany.com/glossary/${e.slug}`;
+const toc = [...e.sections.map((s) => ({ id: s.id, label: s.h })), { id: 'faq', label: 'FAQ' }];
+const rel = e.related.map((s) => glossary.find((g) => g.slug === s)).filter(Boolean) as GlossaryEntry[];
+const REVIEWED = '2026-12-07';
+---
+<LayoutV4 title={e.title} description={e.description} canonicalUrl={url}>
+  <PageHero
+    crumbs={[{ name: 'Glossary', href: '/glossary' }, { name: e.term, href: `/glossary/${e.slug}` }]}
+    tag={`Glossary · ${e.en}`}
+    primary={{ label: 'Ask a broker, free', href: '/free-consultation' }}
+    secondary={{ label: 'All terms', href: '/glossary' }}
+  >{e.term}<span class="g-en">{e.en}</span></PageHero>
+
+  <Article toc={toc}>
+    <KeyFacts short={e.short} facts={e.keyFacts} updated="Checked December 2026" />
+    {e.sections.map((s) => (<Fragment><h2 id={s.id}>{s.h}</h2><Fragment set:html={s.html} /></Fragment>))}
+    {rel.length > 0 && (
+      <div class="g-rel">
+        <b>Related terms</b>
+        <div class="g-rel-grid">{rel.map((r) => <a href={`/glossary/${r.slug}`}><strong>{r.term}</strong><span>{r.en}</span></a>)}</div>
+      </div>
+    )}
+  </Article>
+
+  <Faq items={e.faq} title={`${e.term}: questions`} />
+  <ConsultBlock source={`phig-glossary-${e.slug}`} />
+  <ReviewSources headline={e.title} description={e.description} url={url} reviewed={REVIEWED} sources={e.sources} type="DefinedTerm" />
+</LayoutV4>
+<style>
+  .g-en{display:block;font-size:.42em;font-weight:700;color:var(--teal);letter-spacing:-.01em;margin-top:10px}
+  .g-rel{margin-top:56px}
+  .g-rel b{display:block;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .g-rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+  .g-rel-grid a{display:block;border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;background:#fff;transition:border-color .2s,transform .2s}
+  .g-rel-grid a:hover{border-color:var(--teal);transform:translateY(-2px)}
+  .g-rel-grid strong{display:block;color:var(--ink);font-size:16px}
+  .g-rel-grid span{display:block;color:var(--muted);font-size:14px;font-weight:500}
+</style>

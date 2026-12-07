@@ -1,0 +1,104 @@
+{
+  "slug": "switch-from-private-to-public-health-insurance-germany",
+  "title": "Switch From Private to Public Health Insurance (2027)",
+  "description": "Can you switch from private to public health insurance in Germany? When it works (income at or below €84,150, job loss) and when the age 55 rule blocks it.",
+  "h1": "How to Switch From Private to Public Health Insurance in Germany",
+  "tag": "Guide · Health",
+  "short": "You can only return to public health insurance when a legal trigger puts you back into compulsory cover: an employee job at or below the €84,150 (2027) income threshold, or unemployment benefit I. After age 55 the door is mostly closed.",
+  "keyFacts": [
+    "2027 annual income threshold for employees: €84,150 (final, Bundesrat 20 Nov 2026)",
+    "Compulsory cover for employees follows § 5 Abs. 1 Nr. 1 SGB V; unemployment benefit I follows Nr. 2",
+    "Age 55 rule: § 6 Abs. 3a SGB V keeps most people over 55 out of compulsory public cover",
+    "Public contributions 2027: 14.6% general rate plus an average 2.9% additional rate (BMG, 30 Oct 2026)",
+    "Contribution ceiling 2027: €76,500 per year, or €6,375 per month"
+  ],
+  "sections": [
+    {
+      "id": "possible",
+      "h": "Can I switch from private to public health insurance in Germany?",
+      "html": "<p>Sometimes, but not by choice. Public health insurance is not a product you can simply buy back. You re-enter it only when the law places you in compulsory cover, or when you qualify for voluntary membership. Moving into private cover is a decision. Moving back is a legal event. Our page on <a href='/switching-from-public-to-private-health-insurance'>switching from public to private</a> covers the way in.</p><p>The most common routes back are an employee job paid at or below the income threshold, receiving unemployment benefit, and a few pension situations. If none of these applies, you stay private and your private contract keeps running.</p><p>The first step is to check which route, if any, applies to you before you cancel anything. Ending a private contract before public cover has actually started can leave you without insurance, and in Germany that is not allowed.</p>"
+    },
+    {
+      "id": "income",
+      "h": "What happens when my salary drops below the income threshold?",
+      "html": "<p>Employees whose regular annual earnings are above the income threshold are exempt from compulsory public insurance (§ 6 Abs. 1 Nr. 1 SGB V). For 2027 the threshold is <strong>€84,150</strong>. If your regular salary falls to or below that line, you are no longer exempt, and as an employee you become compulsorily insured under § 5 Abs. 1 Nr. 1 SGB V.</p><p>Typical triggers are a move to a lower paid job, a permanent cut in hours, or a salary that does not reach the threshold in the new calendar year. The test looks at your regular annual earnings, not at a single month.</p><p>Exemptions from the duty to join are narrow and listed in § 8 SGB V. There are exemptions for parental leave and for cutting hours to half of full-time or less, but the reduced-hours route also requires that you have been exempt because of high income for at least five years. Do not assume you can stay private just because you prefer it. Where an exemption exists, you must apply within three months of the obligation starting, and once granted it cannot be revoked.</p><p>See <a href='/private-health-insurance-salary-threshold'>the salary threshold page</a> for how the line works.</p>"
+    },
+    {
+      "id": "age55",
+      "h": "What is the age 55 rule?",
+      "html": "<p>The rule sits in § 6 Abs. 3a SGB V. If you become subject to compulsory insurance after your 55th birthday, you are exempt from it when two conditions are met:</p><ul><li>You were not publicly insured in the five years before the obligation would start.</li><li>For at least half of those five years you were exempt, released from compulsory insurance or outside it as described in the law.</li></ul><p>Marriage or a registered partnership with such a person counts the same way. In plain terms: someone who has been private for years and is over 55 generally cannot step back into public cover by taking a new employee job. The rule exists so that people cannot move into the public system only when they are older and costlier.</p><p>The rule has edge cases, for example around earlier public insurance periods. If you are approaching 55, ask before you act. It is also a reason to think hard around 50 about whether private cover still fits your plans. See <a href='/guides/private-health-insurance-in-retirement-germany'>private health insurance in retirement</a> for how premiums behave later in life.</p>"
+    },
+    {
+      "id": "unemployment",
+      "h": "Can I return to public cover after losing my job?",
+      "html": "<p>Often yes, if the age 55 rule does not block you. People who receive unemployment benefit I are compulsorily insured while they receive it (§ 5 Abs. 1 Nr. 1 and 2 SGB V). But if you were privately insured and not publicly insured in the five years before, you can apply to be exempt (§ 8 Abs. 1 Nr. 1a SGB V) and stay private, as long as your private contract gives you comparable benefits. The application must reach the public insurer within three months of the obligation starting (§ 8 Abs. 2 SGB V), and an exemption cannot be revoked.</p><p>Be careful with the basic income support benefit (formerly called Bürgergeld, now Grundsicherungsgeld in the law). Someone who was privately insured immediately before receiving it is generally excluded from the compulsory cover that comes with it (§ 5 Abs. 5a SGB V). Also, people whose main occupation is self-employment are excluded from most compulsory routes (§ 5 Abs. 5 SGB V). That matters for <a href='/health-insurance-freelancers-germany'>freelancers</a>, who usually cannot use a salary job to go back unless they truly change their occupation.</p><p>If you leave compulsory cover again later, you can continue voluntarily in public insurance when you had at least 24 months of membership in the last five years, or 12 months in a row directly before leaving, and you notify the insurer within three months (§ 9 SGB V).</p>"
+    },
+    {
+      "id": "cost",
+      "h": "What does public health insurance cost, and is it the better fit?",
+      "html": "<p>For 2027 the public general rate is 14.6% plus an average additional rate of 2.9% (Federal Ministry of Health, 30 October 2026). Long-term care is 3.6% on top. Contributions are calculated on income up to the ceiling of €76,500 per year, which is €6,375 per month. Employees and employers share the general and additional rate.</p><p>Public insurance can be the better fit in several cases: you have a spouse and children without income who would be covered at no extra charge (see <a href='/family-health-insurance-germany'>family health insurance</a>), your income is modest and stable, or you do not plan to stay in Germany long term. Private premiums are risk based and rise with age, while public premiums follow income. That is why for some people, a return is the right call and not a defeat.</p><p>For others the private tariff remains cheaper or offers better access. Use <a href='/private-vs-public-health-insurance-germany'>our private versus public comparison</a> to weigh both honestly.</p>"
+    },
+    {
+      "id": "leaving",
+      "h": "What do I lose when I leave a private contract?",
+      "html": "<p>When you cancel, the ageing reserves you built up (<em>Alterungsrückstellungen</em>) normally stay with the insurer. Most people cannot take them into public insurance. Check whether you can keep a small bridge, such as a <a href='/glossary/anwartschaftsversicherung'>standby policy</a>, if you expect to return to private cover later. For a fee it keeps your health status on file, and in its larger form also your entry age.</p><p>Without it, a later return to private insurance means a new health assessment and new premiums based on your age then. When you become compulsorily insured by law, you can cancel the private contract within three months, with effect back to the start of the obligation (§ 205 Abs. 2 VVG). Do not let that window pass, and do not cancel until the public insurer has confirmed your membership in writing.</p>"
+    },
+    {
+      "id": "next",
+      "h": "What is a sensible next step?",
+      "html": "<p>Write down your situation: employment status, expected annual salary, age, family members and years spent in public and private cover. With those facts, a broker can tell you which legal route applies and whether switching saves money or only looks like it does.</p><p>Bettina and Michael are licensed brokers who work with internationals every week. Book a <a href='/free-consultation'>free consultation</a>. You get a straight answer, including when public insurance is the better choice.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I go back to public health insurance whenever I want?",
+      "a": "No. You can only return when the law puts you into compulsory cover, for example through an employee job at or below the income threshold, or through unemployment benefit, or when you qualify for voluntary membership."
+    },
+    {
+      "q": "What is the income threshold for 2027?",
+      "a": "The annual income threshold for employees is €84,150 in 2027. Employees whose regular annual earnings stay at or below it are generally compulsorily insured in public health insurance."
+    },
+    {
+      "q": "Can I switch back after age 55?",
+      "a": "Usually not. Under § 6 Abs. 3a SGB V, a person who becomes subject to compulsory insurance after 55 is exempt if they were not publicly insured in the previous five years and were outside compulsory cover for at least half of that time."
+    },
+    {
+      "q": "Do I need to cancel my private contract myself?",
+      "a": "Yes. Public insurance does not cancel it for you. If you become compulsorily insured, you can cancel within three months of the obligation starting, with effect from its start (§ 205 Abs. 2 VVG). Get the public insurer's written confirmation first."
+    },
+    {
+      "q": "Does unemployment move me back to public insurance?",
+      "a": "In many cases yes. Recipients of unemployment benefit I are compulsorily insured under § 5 Abs. 1 Nr. 2 SGB V, subject to the age 55 rule, unless a former private member applies for an exemption within three months. The basic income support benefit (formerly Bürgergeld) is treated differently if you were private immediately before."
+    }
+  ],
+  "related": [
+    "/switching-from-public-to-private-health-insurance",
+    "/private-health-insurance-salary-threshold",
+    "/private-vs-public-health-insurance-germany",
+    "/health-insurance-germany",
+    "/free-consultation"
+  ],
+  "sources": [
+    {
+      "name": "§ 5 SGB V, Versicherungspflicht (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__5.html"
+    },
+    {
+      "name": "§ 6 SGB V, Versicherungsfreiheit (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__6.html"
+    },
+    {
+      "name": "§ 8 SGB V, Befreiung von der Versicherungspflicht (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__8.html"
+    },
+    {
+      "name": "§ 9 SGB V, Freiwillige Versicherung (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/sgb_5/__9.html"
+    },
+    {
+      "name": "§ 205 VVG, Kündigung des Versicherungsnehmers (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__205.html"
+    }
+  ],
+  "reviewer": 0
+}

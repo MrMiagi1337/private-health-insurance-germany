@@ -1,0 +1,100 @@
+{
+  "slug": "how-to-submit-a-claim-private-health-insurance-germany",
+  "title": "How to Submit a Claim to Private Health Insurance (2027)",
+  "description": "How to submit a claim to private health insurance in Germany: pay the bill, send the invoice by app, know the deadlines and the refund trade-off.",
+  "h1": "How to Submit a Claim to Private Health Insurance in Germany",
+  "tag": "Guide · Claims",
+  "short": "With private health insurance in Germany you usually pay the doctor first, then send the invoice to your insurer, often through its app. Undisputed parts of a bill are paid within one month, according to the association of private health insurers (§ 14 VVG).",
+  "keyFacts": [
+    "Doctor invoices must follow the fee schedule for doctors (GOÄ); dentists use GOZ",
+    "After one month without a finished review, you can demand advance payments of the minimum owed (§ 14 VVG)",
+    "The general legal limitation period is three years (§ 195 BGB); tariffs may set other terms",
+    "DiPag lets doctors deliver GOÄ and GOZ invoices digitally into your insurer app",
+    "Premium refunds usually need a benefit-free year; after three years four to six monthly premiums is an example (association of private health insurers)"
+  ],
+  "sections": [
+    {
+      "id": "how",
+      "h": "How does a claim with private health insurance work?",
+      "html": "<p>Private insurance works on a reimbursement basis. The doctor, therapist or hospital bills you. You pay, then you send the invoice to your insurer, which refunds the covered share according to your tariff. Public insurance works differently, because there the doctor settles directly with the system and you rarely see a bill.</p><p>For most people this is new. In practice it takes three steps: get a correct invoice, pay it, submit it. Many insurers let you photograph a paper invoice in their app, upload a PDF or send it by post. The refund arrives by bank transfer.</p><p>If you have a deductible, you pay bills up to that amount yourself and the insurer reimburses amounts above it. With a percentage tariff, the insurer refunds an agreed percentage of each bill. See the glossary entry on the <a href='/glossary/kostenerstattungsprinzip'>reimbursement principle</a> for the background.</p>"
+    },
+    {
+      "id": "invoice",
+      "h": "What does a valid invoice need?",
+      "html": "<p>The insurer reimburses what your invoice states, so the invoice has to be correct. Doctor invoices must follow the fee schedule for doctors, the <a href='/glossary/gebuehrenordnung-fuer-aerzte'>Gebührenordnung für Ärzte (GOÄ)</a>. Dentists bill under their own schedule, GOZ. A correct invoice lists the date of each service, the fee number and the amount.</p><ul><li>Keep the original or a clear digital copy of every invoice.</li><li>Check your name, date of birth and the treatment dates.</li><li>If you saw an orthopaedist, ask for a note on the diagnosis when the insurer may want a reason for an MRI or a referral.</li><li>Prescriptions and referrals can be required by your tariff for some services, so check your terms.</li></ul><p>If an invoice turns out to be formally wrong after you paid it, you can ask the provider to correct it and refund you. Physiotherapy and similar services have no single price list, so each insurer sets its own maximum reimbursement. Read your tariff before you book a long series.</p>"
+    },
+    {
+      "id": "app",
+      "h": "How do I submit through my insurer app?",
+      "html": "<p>Most insurers offer an app or online portal. Create your account, log in, take a photo of the invoice and send it. You will see the claim status and, after payment, a statement of what was refunded and what was not.</p><p>There is also a central platform called DiPag, the digital patient invoice. Doctors and dentists send GOÄ and GOZ invoices electronically, and the invoice appears in your insurer's app. You get an email, then review the bill and choose whether to submit it to your insurer. Use is voluntary, and it only works if your insurer offers it. Paper invoices are still accepted.</p><p>Tip: submit invoices in batches every few weeks. Many small bills are easier to lose than one monthly envelope. If you are covered for a spouse or children, submit their bills under their own names so the statements stay clear (see <a href='/family-health-insurance-germany'>family cover</a>).</p>"
+    },
+    {
+      "id": "deadlines",
+      "h": "What are the deadlines?",
+      "html": "<p>Two clocks matter. First, the insurer's: the association of private health insurers says undisputed parts of a bill are paid within one month of submission. Under § 14 VVG, if the insurer has not finished its review within one month of your notice, you can demand advance payments of the minimum amount it will probably owe. Disputed parts can take longer. If the insurer rejects part of a claim, ask your doctor for a statement explaining the treatment. You can also contact the private health insurance ombudsman, whose free out-of-court mediation is described by the association of private health insurers.</p><p>Second, your own. The general legal limitation period is three years (§ 195 BGB), but your contract terms may add practical conditions, and old invoices are harder to prove. The safe habit is to submit within weeks, not years. Check your policy terms for any specific submission deadline, since we cannot give one that fits every tariff.</p>"
+    },
+    {
+      "id": "refund",
+      "h": "Should I claim every bill or take the premium refund?",
+      "html": "<p>Many tariffs pay a premium refund if you make no claims for a year. According to the association of private health insurers, the refund usually grows the longer you stay claim-free. After three years, four to six monthly premiums is an example. The amount is set in your contract and applies per tariff. Some insurers also pay a smaller refund if you submit only one or two bills a year.</p><p>The trade-off is simple. Compare the refund with the bills you would not submit. If a bill is a few hundred euros and the refund is worth more, skipping the claim can pay. For a bigger bill, such as an MRI or a visit to a cardiologist with tests, claim it. Large costs should never be absorbed to protect a refund, because your health comes first and the insurer is there for exactly this.</p><p>A higher deductible also lowers the refund for claim-free years, because the refund is calculated from the monthly premium. Compare your own numbers in the <a href='/private-health-insurance-calculator'>private health insurance calculator</a>.</p>"
+    },
+    {
+      "id": "hospital",
+      "h": "What about hospital stays and the insurer card?",
+      "html": "<p>Most insurers issue a card. If you show it at admission, the hospital usually bills general ward services and single or double room surcharges directly to your insurer. Invoices from chief physicians come to you, and you forward them yourself. Show the card for planned stays, and ask the hospital which parts are billed directly.</p><p>For planned treatment, ask your insurer for a written cost confirmation first, especially for expensive procedures. For emergencies, see <a href='/guides/medical-emergency-germany'>what to do in a medical emergency</a>. Call the insurer on the next working day and ask what to send.</p>"
+    },
+    {
+      "id": "next",
+      "h": "What is a sensible next step?",
+      "html": "<p>Save your insurer's app, your policy number and the claims contact in one note, and keep a folder for invoices, statements and any cost confirmations so you can answer questions quickly. Then submit your next invoice the same week you pay it. If a claim is rejected or the process confuses you, bring the statement to us. Our licensed brokers Bettina and Michael can read it with you, free of charge, via a <a href='/free-consultation'>free consultation</a>.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I pay the doctor first with private health insurance?",
+      "a": "Usually yes. The provider bills you, you pay, and you then send the invoice to your insurer for reimbursement. In hospitals, services can be billed directly to the insurer if you show your card."
+    },
+    {
+      "q": "How long does the insurer have to pay?",
+      "a": "The association of private health insurers states that undisputed parts of a bill are paid within one month of submission. If the insurer's review takes longer than one month, § 14 VVG lets you demand advance payments of the minimum it will probably owe."
+    },
+    {
+      "q": "What invoice does a doctor need to issue?",
+      "a": "A correct invoice under the fee schedule for doctors (GOÄ). Dentists bill under GOZ. The insurer reimburses what the invoice states, so errors can lead to refusals."
+    },
+    {
+      "q": "Is there a deadline to submit invoices?",
+      "a": "The general legal limitation period is three years (§ 195 BGB). Your tariff terms may differ, so check them and submit within weeks to be safe."
+    },
+    {
+      "q": "Should I skip small claims to get the premium refund?",
+      "a": "It can pay off for small bills, because refunds usually require a benefit-free year. Never skip a large bill for the sake of a refund."
+    }
+  ],
+  "related": [
+    "/private-health-insurance-cost",
+    "/glossary/kostenerstattungsprinzip",
+    "/glossary/gebuehrenordnung-fuer-aerzte",
+    "/glossary/beitragsrueckerstattung",
+    "/free-consultation"
+  ],
+  "sources": [
+    {
+      "name": "Association of private insurers: Leistungen und Erstattung (pkv.de)",
+      "url": "https://www.pkv.de/wissen/private-krankenversicherung/leistungen-und-erstattung/"
+    },
+    {
+      "name": "Association of private insurers: Beitragsrückerstattung (pkv.de)",
+      "url": "https://www.pkv.de/wissen/beitraege/beitragskalkulation/beitragsrueckerstattung-in-der-pkv/"
+    },
+    {
+      "name": "Association of private insurers: DiPag (pkv.de)",
+      "url": "https://www.pkv.de/wissen/versorgung/digitale-medizin/dipag-die-zentrale-rechnungsplattform-fuer-privatversicherte/"
+    },
+    {
+      "name": "§ 14 VVG (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__14.html"
+    }
+  ],
+  "reviewer": 0
+}

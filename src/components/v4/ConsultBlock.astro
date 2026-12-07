@@ -1,0 +1,7 @@
+---
+// Free-consultation section: heading left, LeadFlow right (same grid as the FAQ). Use instead of a bare <LeadFlow />.
+import LeadFlow from './LeadFlow.astro';
+interface Props { source: string; title?: string }
+const { source, title = 'Get your free consultation' } = Astro.props;
+---
+<section class="sec warm"><div class="wrap faq-grid"><div><h2>{title}</h2><p style="color:var(--muted);margin-top:14px">Free and without obligation. A licensed broker calls you back, in English.</p></div><div><LeadFlow source={source} /></div></div></section>

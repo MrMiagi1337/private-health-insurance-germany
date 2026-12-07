@@ -1,0 +1,104 @@
+{
+  "slug": "risikovoranfrage-anonymous-pre-check",
+  "title": "Risikovoranfrage: Anonymous Pre-Check Explained (2027)",
+  "description": "What a risikovoranfrage is: an anonymous pre-check of your health history with several private insurers in Germany, run by a broker before you apply.",
+  "h1": "Risikovoranfrage: Anonymous Pre-Check for Private Health Insurance in Germany",
+  "tag": "Guide · Health",
+  "short": "A risikovoranfrage is an anonymous pre-check: a broker sends your health history, without your name, to several private health insurers and gets non-binding answers before you apply. A formal rejection can be recorded in a shared insurer database, so you test first.",
+  "keyFacts": [
+    "§19 VVG: you must answer every health question the insurer asks in text form.",
+    "The insurer database HIS (run by Besurance HIS GmbH) can hold reports of applications declined for pre-existing conditions.",
+    "HIS data is usually deleted after 4 calendar years (Verbraucherzentrale).",
+    "You can request a free HIS self-disclosure, once per year, since 2018.",
+    "Private health insurance is open to employees only above the 2027 income threshold of €84,150."
+  ],
+  "sections": [
+    {
+      "id": "what-is-it",
+      "h": "What is a risikovoranfrage?",
+      "html": "<p>A <em>risikovoranfrage</em> is a risk pre-inquiry. A broker describes your medical history to an insurer without giving your name, date of birth or address, and the insurer says how it would likely treat you: accept at the normal price, add a surcharge, exclude something, or decline.</p><p>It is non-binding on both sides. It does not start a contract, and it is not an application. Its purpose is to learn your options before anything is on record under your name. Anyone with a longer medical history, or anyone unsure what counts, should read the <a href=\"/guides/private-health-insurance-health-assessment-germany\">health assessment guide</a> first.</p>"
+    },
+    {
+      "id": "his",
+      "h": "Why does a rejection get recorded in the HIS?",
+      "html": "<p>The HIS is the insurance industry's shared notice and information system. It is run by Besurance HIS GmbH on behalf of the insurers' association, and it exists mainly to protect insurers against fraud. According to the Verbraucherzentrale, insurers can report not only suspicious claims but also applications they declined because of pre-existing conditions.</p><p>Such an entry can lead other insurers to look more closely at you, and it can mean higher premiums or refused contracts. The standard storage period is four calendar years. Because of this, a formal application that is declined can follow you into your next application.</p><p>There are two protections. Since 2018 you can request a free self-disclosure, once per year, to see what is stored and to ask for corrections. And an anonymous pre-check never creates an entry in your name, because no name is attached.</p>"
+    },
+    {
+      "id": "how-it-works",
+      "h": "How does a broker run the pre-check?",
+      "html": "<ol><li><strong>You share your history with the broker.</strong> Diagnoses, dates, treatments, medication, scans like an MRI, hospital stays, and any therapy.</li><li><strong>The broker writes an anonymous case.</strong> No name, no date of birth, only the facts the insurer needs, such as your age bracket and your health details.</li><li><strong>Several insurers receive the same case.</strong> They answer with a likely outcome and, where relevant, a surcharge or an exclusion.</li><li><strong>You compare.</strong> Insurers often differ sharply on the same history, so one answer can be much better than another.</li><li><strong>You apply only where the answer is acceptable,</strong> using the same facts, completely and truthfully.</li></ol><p>The answers are expectations, not promises. The insurer reviews your real application and can still decide differently if the facts differ from what was described.</p>"
+    },
+    {
+      "id": "what-goes-in",
+      "h": "What goes into the case, and what answers come back?",
+      "html": "<p>A good pre-check case is specific. Vague summaries get vague answers, and vague answers are worthless when you later fill in the real form. A broker will usually ask you for:</p><ul><li>Every diagnosis with the approximate month and year it was made</li><li>What treatment followed: medication, surgery, physiotherapy, therapy sessions</li><li>The name of the specialist type who treated you, for example an orthopaedist or a cardiologist</li><li>Scans and tests such as an MRI, and whether anything abnormal was found</li><li>Whether the condition is finished, ongoing or likely to return</li><li>Your age and your planned start date</li></ul><p>Documents help. Discharge letters, doctor letters and prescription lists let the broker describe the case precisely. If you have lived abroad, bring what you have in English, since many records can be explained without a formal translation at this stage.</p><p>The reply to a pre-check is usually one of four things: acceptance at the standard price, acceptance with a percentage surcharge, acceptance with an exclusion of a named condition, or a decline. Sometimes an insurer asks for more information first, for example a doctor's letter, or asks you to wait until a treatment is completed.</p><p>The spread between insurers can be wide. One company may treat a past knee operation as routine, while another excludes the knee. This is the main reason to ask several at once. A single decline, however, is not the end: it only tells you about one insurer's risk appetite, and only the pre-check keeps it out of your record.</p><p>Remember that an answer is only as good as the case you sent. If the later application contains a new diagnosis or a different date, the answer can change.</p>"
+    },
+    {
+      "id": "why-complete",
+      "h": "Why must the pre-check be complete and honest?",
+      "html": "<p>The duty of disclosure in §19 VVG applies to the real application. If the pre-check left out a diagnosis and the application does too, the same consequences follow as for any wrong answer: the insurer can withdraw from the contract or adjust it, within three years of the contract being concluded (§194 VVG), or ten years if you misled it on purpose (§21 VVG).</p><p>So do not trim your history to get a nicer pre-check result. A pre-check built on a cleaned-up story gives you an answer you cannot use. Give the broker everything, including things you consider small.</p><p>Common mistakes to avoid:</p><ul><li><strong>Applying directly to one insurer first.</strong> A decline on a real application can be recorded, as described above.</li><li><strong>Playing down a diagnosis.</strong> The pre-check looks better and the application becomes a risk under §19 VVG.</li><li><strong>Forgetting treatment you paid for yourself.</strong> Private therapy or a private scan still counts if the form asks about it.</li><li><strong>Waiting until you are already uninsured.</strong> Time pressure forces bad choices. Look at the <a href=\"/switching-from-public-to-private-health-insurance\">switching guide</a> for the order of steps and the notice periods that matter.</li><li><strong>Ignoring public health insurance.</strong> If you are eligible for both, compare honestly. See <a href=\"/private-vs-public-health-insurance-germany\">private vs public health insurance</a>.</li></ul>"
+    },
+    {
+      "id": "public-fit",
+      "h": "When is a pre-check not worth it, or public health insurance better?",
+      "html": "<p>If you are an employee below the income threshold, you are normally in public health insurance and there is nothing to test, see the <a href=\"/private-health-insurance-salary-threshold\">income threshold guide</a>. If your history is serious and every insurer answers with large surcharges or exclusions, public health insurance can be the better fit where you qualify: it takes you without a health assessment.</p><p>If you do end up declined everywhere, the basic tariff is the legal fallback, but check the options in the <a href=\"/glossary/basistarif\">glossary</a> before you rely on it.</p>"
+    },
+    {
+      "id": "next-step",
+      "h": "What should you do next?",
+      "html": "<p>Do not send an application to a single insurer on your own and hope. Prepare your medical list, then have the pre-check run first.</p><p>Bettina and Michael run anonymous pre-checks with several insurers for internationals. <a href=\"/free-consultation\">Book a free consultation</a>, share your history, and decide only after you see the answers.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does risikovoranfrage mean?",
+      "a": "It is German for a risk pre-inquiry. A broker asks insurers anonymously how they would treat your health history, before you make a formal application."
+    },
+    {
+      "q": "Is an anonymous pre-check binding?",
+      "a": "No. It is non-binding for you and the insurer. The final decision is made on your real application."
+    },
+    {
+      "q": "Why can a rejection hurt me?",
+      "a": "Insurers can report applications declined for pre-existing conditions to the shared HIS database. Such an entry is usually deleted after four calendar years."
+    },
+    {
+      "q": "Can I see what the HIS holds about me?",
+      "a": "Yes. Since 2018 you can request a free self-disclosure once per year and ask for corrections."
+    },
+    {
+      "q": "Can I leave out health details in the pre-check?",
+      "a": "No. The real application must be complete under §19 VVG, so an incomplete pre-check gives you an answer you cannot rely on."
+    }
+  ],
+  "related": [
+    "/guides/private-health-insurance-health-assessment-germany",
+    "/glossary/his",
+    "/glossary/gesundheitspruefung",
+    "/health-insurance-companies-germany",
+    "/free-consultation"
+  ],
+  "sources": [
+    {
+      "name": "HIS: consumers should use their free self-disclosure (Verbraucherzentrale)",
+      "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/his-verbraucherinnen-sollten-recht-auf-kostenlose-selbstauskunft-nutzen-11503"
+    },
+    {
+      "name": "§19 VVG, Duty of disclosure (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
+    },
+    {
+      "name": "§21 VVG, Deadlines for the insurer (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__21.html"
+    },
+    {
+      "name": "§194 VVG, 3-year period in health insurance (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__194.html"
+    },
+    {
+      "name": "Rejection and cancellation in private health insurance (pkv.de)",
+      "url": "https://www.pkv.de/wissen/private-krankenversicherung/ablehnung-und-kuendigung/"
+    }
+  ],
+  "reviewer": 1
+}

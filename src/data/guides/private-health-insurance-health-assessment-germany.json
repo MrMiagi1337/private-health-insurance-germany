@@ -1,0 +1,104 @@
+{
+  "slug": "private-health-insurance-health-assessment-germany",
+  "title": "Private Health Insurance Health Assessment Germany (2027)",
+  "description": "How the health assessment for private health insurance in Germany works: questions, look-back periods, surcharges, exclusions and wrong-answer risks.",
+  "h1": "Private Health Insurance Health Assessment in Germany: What You Must Answer",
+  "tag": "Guide · Health",
+  "short": "Private health insurers in Germany ask written health questions before they accept you. Answer every question fully and truthfully (§19 VVG): the insurer can accept, add a surcharge or exclusion, or decline, and wrong answers can cost you the contract.",
+  "keyFacts": [
+    "Duty of disclosure: §19 VVG covers every health question the insurer asks in text form.",
+    "In health insurance, insurer rights after a wrong answer expire 3 years after the contract is concluded (§194 VVG), or 10 years if the breach was intentional or fraudulent (§21 VVG).",
+    "An insurer must act within 1 month of learning of the breach (§21 VVG).",
+    "If the insurer changes the contract after a disclosure breach and the premium rises by more than 10% or the risk is excluded, you may cancel within 1 month (§19 para. 6 VVG).",
+    "Employees can choose private health insurance only above the 2027 income threshold of €84,150."
+  ],
+  "sections": [
+    {
+      "id": "what-is-it",
+      "h": "What is the health assessment?",
+      "html": "<p>Before a private insurer offers you a contract, it wants to know how likely you are to need treatment. You answer this in a written questionnaire attached to the application. German insurers call this step the <em>Gesundheitsprüfung</em>. In plain terms it is a health assessment, and it decides your price and your cover.</p><p>This is the biggest difference from public health insurance. Public insurers take you in regardless of your medical history, as long as you qualify. A private insurer is allowed to look at your history and decide. If you want the background first, read <a href=\"/private-vs-public-health-insurance-germany\">private vs public health insurance in Germany</a>.</p><p>The assessment happens once, at the start. After you are in, your health no longer changes your contract terms, and later illnesses do not raise your premium individually.</p>"
+    },
+    {
+      "id": "questions",
+      "h": "What do the health questions cover, and how far back?",
+      "html": "<p>The questionnaire asks about illnesses, treatments, medication, hospital stays, and often about psychotherapy, dental status and missing teeth, plus things like height and weight. Insurers set separate look-back periods for different areas: outpatient treatment, hospital stays and psychotherapy are usually asked over different spans.</p><p>The length of these periods differs from insurer to insurer and tariff to tariff, so check the exact wording in your application. Only conditions or treatments that fall inside the period asked count, as the association of private health insurers confirms. Typical things you will be asked to list:</p><ul><li>Diagnoses and treatments by a doctor, for example an orthopaedist, a cardiologist or a general practitioner</li><li>Scans such as an MRI, and any follow-up that was recommended</li><li>Medication you take regularly</li><li>Operations and hospital stays</li><li>Psychotherapy or counselling, including treatment you paid yourself</li></ul><p>Tell the whole story, including diagnoses you consider minor. A cold with no follow-up usually does not matter. A knee complaint that needed an MRI does. If you are not sure whether something belongs on the form, ask before you submit. See also the <a href=\"/glossary/gesundheitspruefung\">glossary entry on the health assessment</a>.</p>"
+    },
+    {
+      "id": "outcomes",
+      "h": "What can the insurer decide?",
+      "html": "<p>After reading your answers, the insurer has four options:</p><ol><li><strong>Accept as normal.</strong> You get the tariff at the standard price.</li><li><strong>Accept with a risk surcharge.</strong> A percentage is added to your premium because of a higher expected cost.</li><li><strong>Accept with an exclusion.</strong> A specific condition or body area is not covered. The association of private health insurers notes you can ask for an exclusion to be reviewed after some years if the risk has gone.</li><li><strong>Decline.</strong> Most declines are due to serious pre-existing conditions, according to the association of private health insurers.</li></ol><p>Different insurers judge the same history differently. One may add a surcharge where another declines or accepts at the normal price. That is why comparing several insurers matters, and why the way you approach them matters too: see our guide on the <a href=\"/guides/risikovoranfrage-anonymous-pre-check\">anonymous pre-check</a>.</p><p>A decline is not necessarily the end. The <a href=\"/glossary/basistarif\">basic tariff</a> offers cover similar to public health insurance, but it is open only under certain conditions, so treat it as a fallback and not as a plan.</p>"
+    },
+    {
+      "id": "disclosure",
+      "h": "What does the duty of disclosure mean (§19 VVG)?",
+      "html": "<p>Under §19 of the Insurance Contract Act (VVG), you must tell the insurer every circumstance you know about that matters to its decision and that it asked about in text form. The duty only covers what you are asked. You do not have to volunteer unrelated facts.</p><p>The insurer must also warn you separately, in text form, about the consequences of wrong answers. If it did not, it generally cannot use those consequences against you. Do not answer from memory alone. If you are unsure about dates or diagnoses, request your records from your doctors, because the insurer can ask for the same information later.</p><p>If you used a broker, the broker should write down your answers as you give them. Do not let anyone shorten a diagnosis to make the form look cleaner.</p>"
+    },
+    {
+      "id": "wrong-answers",
+      "h": "What happens if you give wrong or incomplete answers?",
+      "html": "<p>The law scales the consequence to how serious the mistake was (§19 and §21 VVG):</p><ul><li><strong>Intent or gross negligence:</strong> the insurer may withdraw from the contract. For gross negligence, if it would still have accepted you on other terms, for example with a surcharge, the contract continues on those terms instead.</li><li><strong>Neither intent nor gross negligence:</strong> no withdrawal, and a full health policy cannot be cancelled by the insurer (§206 VVG). If it would have accepted you on other terms, it can make those terms part of the contract, unless you were not at fault at all (§194 VVG).</li><li><strong>Insurer already knew the truth:</strong> it cannot rely on the breach.</li></ul><p>If the insurer raises your premium by more than 10% or excludes the missing condition, you may cancel within one month, with no notice period (§19 para. 6). The insurer must act within one month of finding out, and in health insurance its rights end three years after the contract is concluded (§194), or ten years if you breached the duty intentionally or fraudulently (§21). Claims for insured events that happened earlier are not affected by that cut-off.</p><p>In practice the insurer usually checks the facts when you make a large claim. At that point a hidden diagnosis can mean the insurer withdraws, you lose cover while you are ill, and you may struggle to find a new insurer. A surcharge you accept today is far cheaper.</p>"
+    },
+    {
+      "id": "public-better",
+      "h": "When is public health insurance the better choice?",
+      "html": "<p>If your history is long or serious, public health insurance is often the safer route. It accepts you without a health assessment, and it covers family members under the family insurance rules. If you can choose either system, the question is whether a surcharge or an exclusion still leaves private cover worth the money. Sometimes it does not. Our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a> shows who can choose, and the <a href=\"/private-health-insurance-cost\">cost guide</a> shows what you are comparing.</p><p>If you are leaving the public system for the first time, also read <a href=\"/switching-from-public-to-private-health-insurance\">switching from public to private health insurance</a> before you cancel anything.</p>"
+    },
+    {
+      "id": "next-step",
+      "h": "What should you do next?",
+      "html": "<p>Before you fill in any application, write down your diagnoses, treatments and medication for the look-back periods and gather the dates. Do not submit anything yet. A broker can test your history with several insurers without your name, so no decline is recorded against your name. Then you decide with real offers in hand.</p><p>Bettina and Michael, our licensed brokers, do this for internationals every week. <a href=\"/free-consultation\">Book a free consultation</a> and bring your list.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I have to answer health questions for private health insurance in Germany?",
+      "a": "Yes. Private insurers ask written health questions and you must answer them fully and truthfully under §19 VVG. Public health insurance does not ask them."
+    },
+    {
+      "q": "How far back do the health questions go?",
+      "a": "It depends on the insurer and the topic. Outpatient treatment, hospital stays and psychotherapy are asked over different periods. Check the exact wording in your application. Only conditions inside the period asked count."
+    },
+    {
+      "q": "What happens if I forget a diagnosis?",
+      "a": "It depends on fault. For intent or gross negligence the insurer can withdraw from the contract. Otherwise it cannot withdraw, and it cannot cancel a full health policy, but it may change the terms if it would have accepted you differently. Its rights end 3 years after the contract is concluded, or 10 years for intent (§194 and §21 VVG)."
+    },
+    {
+      "q": "Can a private insurer refuse me?",
+      "a": "Yes, mostly because of serious pre-existing conditions. Alternatives are a surcharge, an exclusion, another insurer, public health insurance if you qualify, or the basic tariff as a fallback."
+    },
+    {
+      "q": "Is public health insurance easier to get into?",
+      "a": "Yes. It has no health assessment, so your history does not change your eligibility or contribution."
+    }
+  ],
+  "related": [
+    "/glossary/gesundheitspruefung",
+    "/guides/risikovoranfrage-anonymous-pre-check",
+    "/private-vs-public-health-insurance-germany",
+    "/private-health-insurance-eligibility",
+    "/free-consultation"
+  ],
+  "sources": [
+    {
+      "name": "§19 VVG, Duty of disclosure (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
+    },
+    {
+      "name": "§21 VVG, Deadlines for the insurer (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__21.html"
+    },
+    {
+      "name": "§194 VVG, health insurance rules incl. 3-year period (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__194.html"
+    },
+    {
+      "name": "§206 VVG, no cancellation by the insurer (gesetze-im-internet.de)",
+      "url": "https://www.gesetze-im-internet.de/vvg_2008/__206.html"
+    },
+    {
+      "name": "Rejection and cancellation in private health insurance (pkv.de)",
+      "url": "https://www.pkv.de/wissen/private-krankenversicherung/ablehnung-und-kuendigung/"
+    }
+  ],
+  "reviewer": 1
+}

@@ -59,7 +59,7 @@
 .faq-sec{padding:20px 0 90px}
 @media (max-width:960px){
   .ph-grid,.art-grid,.bento-grid{grid-template-columns:minmax(0,1fr)}
-  .art-aside{position:static;order:-1}
+  .art-aside{display:none}
   .toc{display:none}
   .ph-img{aspect-ratio:16/10}
 }

@@ -1,0 +1,58 @@
+---
+// "Reviewed by + sources" strip at the end of content pages, plus Article schema with author / reviewer (E-E-A-T).
+import data from '../../data/advisors.json';
+interface Props {
+  headline: string; description: string; url: string; reviewed: string; // ISO date
+  sources: { name: string; url: string }[]; reviewer?: 0 | 1; type?: 'Article' | 'DefinedTerm';
+}
+const { headline, description, url, reviewed, sources, reviewer = 0, type = 'Article' } = Astro.props;
+const a = data.advisors[reviewer];
+const d = new Date(reviewed + 'T12:00:00Z');
+const human = d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const person = { '@type': 'Person', name: a.name, jobTitle: a.role, sameAs: [a.profile] };
+const ld = {
+  '@context': 'https://schema.org', '@type': 'Article', headline, description, url,
+  dateModified: reviewed, author: person, reviewedBy: person, inLanguage: 'en',
+  publisher: { '@type': 'Organization', name: 'Private Health Insurance Germany', url: 'https://private-health-insurance-germany.com' },
+  citation: sources.map((s) => s.url),
+  ...(type === 'DefinedTerm' ? { about: { '@type': 'DefinedTerm', name: headline.split(':')[0] } } : {}),
+};
+---
+<section class="rs" aria-label="Review and sources">
+  <div class="wrap rs-grid">
+    <div class="rs-who">
+      <img src={a.photo} alt={a.name} width="64" height="64" loading="lazy" decoding="async" />
+      <div>
+        <span>Reviewed by</span>
+        <a href={a.profile} rel="noopener" target="_blank"><b>{a.name}</b></a>
+        <small>{a.role}</small>
+      </div>
+    </div>
+    <div class="rs-meta">
+      <span>Last checked</span>
+      <b><time datetime={reviewed}>{human}</time></b>
+      <small>We update this page when the law or the 2027 figures change.</small>
+    </div>
+    <details class="rs-src">
+      <summary>Sources ({sources.length})</summary>
+      <ol>{sources.map((s) => <li><a href={s.url} rel="noopener nofollow" target="_blank">{s.name}</a></li>)}</ol>
+    </details>
+  </div>
+</section>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
+<style>
+  .rs{padding:0 0 72px}
+  .rs-grid{display:grid;grid-template-columns:1.2fr 1fr 1.3fr;gap:20px;align-items:start;border-top:1px solid var(--line);padding-top:32px}
+  .rs-who{display:flex;gap:14px;align-items:center}
+  .rs-who img{width:64px;height:64px;border-radius:50%;object-fit:cover;background:var(--sand-l)}
+  .rs span{display:block;font-size:12.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700}
+  .rs-who a{text-decoration:none;color:var(--ink)}
+  .rs-who a:hover b{color:var(--teal)}
+  .rs b{display:block;font-size:17px;color:var(--ink)}
+  .rs small{display:block;font-size:13.5px;color:var(--muted);line-height:1.4;margin-top:2px}
+  .rs-src{border:1px solid var(--line);border-radius:14px;padding:14px 18px;background:#fff}
+  .rs-src summary{cursor:pointer;font-weight:800;font-size:15px}
+  .rs-src ol{margin:10px 0 0;padding-left:20px;display:grid;gap:6px;font-size:14.5px}
+  .rs-src a{color:var(--teal);font-weight:600;word-break:break-word}
+  @media(max-width:900px){.rs-grid{grid-template-columns:1fr}}
+</style>

@@ -1,0 +1,57 @@
+---
+// Guide template (T2): answer-first hero, key facts, article with TOC, related links, FAQ, lead form, reviewer + sources.
+import LayoutV4 from '../../layouts/LayoutV4.astro';
+import PageHero from '../../components/v4/PageHero.astro';
+import Article from '../../components/v4/Article.astro';
+import KeyFacts from '../../components/v4/KeyFacts.astro';
+import Faq from '../../components/v4/Faq.astro';
+import ConsultBlock from '../../components/v4/ConsultBlock.astro';
+import ReviewSources from '../../components/v4/ReviewSources.astro';
+import { guides, type Guide } from '../../data/guides';
+
+export function getStaticPaths() {
+  return guides.map((g) => ({ params: { slug: g.slug }, props: { g } }));
+}
+const { g } = Astro.props as { g: Guide };
+const url = `https://private-health-insurance-germany.com/guides/${g.slug}`;
+const toc = [...g.sections.map((s) => ({ id: s.id, label: s.h })), { id: 'faq', label: 'FAQ' }];
+const words = g.sections.map((s) => s.html.replace(/<[^>]+>/g, ' ')).join(' ').split(/\s+/).filter(Boolean).length;
+const mins = Math.max(3, Math.round(words / 220));
+const labelFor = (p: string) => {
+  const gd = guides.find((x) => `/guides/${x.slug}` === p);
+  if (gd) return gd.h1;
+  return p.replace(/^\/(glossary\/|guides\/)?/, '').replace(/-/g, ' ').replace(/^\w/, (c) => c.toUpperCase()) || 'Home';
+};
+const REVIEWED = '2026-12-07';
+---
+<LayoutV4 title={g.title} description={g.description} canonicalUrl={url}>
+  <PageHero
+    crumbs={[{ name: 'Guides', href: '/guides' }, { name: g.h1, href: `/guides/${g.slug}` }]}
+    tag={`${g.tag} · ${mins} min read`}
+    primary={{ label: 'Get a free consultation', href: '/free-consultation' }}
+    secondary={{ label: 'All guides', href: '/guides' }}
+  >{g.h1}</PageHero>
+
+  <Article toc={toc}>
+    <KeyFacts short={g.short} facts={g.keyFacts} updated="Checked December 2026" />
+    {g.sections.map((s) => (<Fragment><h2 id={s.id}>{s.h}</h2><Fragment set:html={s.html} /></Fragment>))}
+    {g.related.length > 0 && (
+      <div class="gd-rel">
+        <b>Read next</b>
+        <div>{g.related.map((p) => <a href={p}>{labelFor(p)} <span aria-hidden="true">&rarr;</span></a>)}</div>
+      </div>
+    )}
+  </Article>
+
+  <Faq items={g.faq} />
+  <ConsultBlock source={`phig-guide-${g.slug}`} />
+  <ReviewSources headline={g.title} description={g.description} url={url} reviewed={REVIEWED} sources={g.sources} reviewer={g.reviewer === 1 ? 1 : 0} />
+</LayoutV4>
+<style>
+  .gd-rel{margin-top:56px}
+  .gd-rel b{display:block;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+  .gd-rel div{display:grid;gap:0}
+  .gd-rel a{display:flex;justify-content:space-between;gap:16px;padding:14px 0;border-top:1px solid var(--line);text-decoration:none;font-weight:700;color:var(--ink)}
+  .gd-rel a:last-child{border-bottom:1px solid var(--line)}
+  .gd-rel a:hover{color:var(--teal)}
+</style>

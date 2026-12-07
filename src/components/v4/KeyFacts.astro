@@ -1,0 +1,24 @@
+---
+// Answer-first block: one-line answer (quotable by AI search) + dark "Key facts" box. Used on glossary and insurer pages.
+interface Props { short: string; facts: string[]; label?: string; updated?: string }
+const { short, facts, label = 'Key facts', updated } = Astro.props;
+---
+<div class="kf">
+  <p class="kf-short" set:html={short} />
+  <div class="kf-box">
+    <div class="kf-top"><b>{label}</b>{updated && <span>{updated}</span>}</div>
+    <ul>{facts.map((f) => <li set:html={f} />)}</ul>
+  </div>
+</div>
+<style>
+  .kf{display:grid;gap:22px}
+  .kf-short{font-size:clamp(19px,2vw,22px);line-height:1.5;color:var(--ink);font-weight:600}
+  .kf-box{background:var(--teal-d);color:#e3eeec;border-radius:18px;padding:24px 28px}
+  .kf-top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;margin-bottom:14px}
+  .kf-top b{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow)}
+  .kf-top span{font-size:13px;color:#a9c4bf}
+  .kf-box ul{list-style:none;padding:0;margin:0;display:grid;gap:0}
+  .kf-box li{padding:11px 0;border-top:1px solid rgba(255,255,255,.12);color:#fff;font-weight:600;font-size:16.5px;line-height:1.45}
+  .kf-box li:first-child{border-top:0;padding-top:0}
+  .kf-box li :global(a){color:var(--yellow)}
+</style>

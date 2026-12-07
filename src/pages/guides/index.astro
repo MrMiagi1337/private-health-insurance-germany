@@ -1,0 +1,71 @@
+---
+// Guides hub: every guide as a card, plus the main topic pages. ItemList schema.
+import LayoutV4 from '../../layouts/LayoutV4.astro';
+import PageHero from '../../components/v4/PageHero.astro';
+import ConsultBlock from '../../components/v4/ConsultBlock.astro';
+import { guides } from '../../data/guides';
+
+const url = 'https://private-health-insurance-germany.com/guides';
+const core = [
+  { href: '/health-insurance-germany', t: 'Health insurance in Germany', s: 'How the two systems work and who can choose.' },
+  { href: '/private-vs-public-health-insurance-germany', t: 'Private vs public', s: 'The long-term differences, side by side.' },
+  { href: '/private-health-insurance-cost', t: 'What private costs', s: 'Premiums, employer share and what moves the price.' },
+  { href: '/switching-from-public-to-private-health-insurance', t: 'Switching to private', s: 'Steps, timing and notice periods.' },
+];
+const ld = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: 'Guides to health insurance in Germany', url,
+  itemListElement: guides.map((g, i) => ({ '@type': 'ListItem', position: i + 1, name: g.h1, url: `${url}/${g.slug}` })),
+};
+---
+<LayoutV4
+  title="Health Insurance Guides for Germany (2027)"
+  description="Practical guides to health insurance in Germany, in English: emergencies, doctors, claims, pregnancy, Blue Card, retirement and the 2027 changes."
+  canonicalUrl={url}
+>
+  <PageHero
+    crumbs={[{ name: 'Guides', href: '/guides' }]}
+    tag="Guides"
+    lede="Plain-English guides for life with health insurance in Germany, checked against the 2027 rules. Start with the basics or jump to your situation."
+    primary={{ label: 'Get a free consultation', href: '/free-consultation' }}
+    secondary={{ label: 'Glossary', href: '/glossary' }}
+  >Guides to health insurance in Germany</PageHero>
+
+  <section class="gh">
+    <div class="wrap">
+      <h2 class="gh-h">Start here</h2>
+      <div class="gh-core">{core.map((c) => <a href={c.href}><strong>{c.t}</strong><span>{c.s}</span></a>)}</div>
+      <h2 class="gh-h">All guides</h2>
+      <div class="gh-grid">
+        {guides.map((g) => (
+          <a class="gh-c" href={`/guides/${g.slug}`}>
+            <span class="tag">{g.tag}</span>
+            <strong>{g.h1}</strong>
+            <span class="gh-s" set:html={g.short.replace(/<[^>]+>/g, '')} />
+            <span class="gh-more">Read the guide <span aria-hidden="true">&rarr;</span></span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <ConsultBlock source="phig-guides" />
+</LayoutV4>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />
+<style>
+  .gh{padding:24px 0 96px}
+  .gh-h{font-size:clamp(24px,2.6vw,32px);margin:40px 0 18px}
+  .gh-h:first-child{margin-top:8px}
+  .gh-core{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .gh-core a{background:var(--teal-d);color:#fff;border-radius:18px;padding:20px 22px;text-decoration:none;display:flex;flex-direction:column;gap:6px;transition:transform .2s}
+  .gh-core a:hover{transform:translateY(-2px)}
+  .gh-core strong{font-size:18px}
+  .gh-core span{color:#bcd3cf;font-size:15px;line-height:1.45}
+  .gh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+  .gh-c{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);border-radius:18px;padding:22px 24px;text-decoration:none;background:#fff;transition:border-color .2s,transform .2s,box-shadow .2s}
+  .gh-c:hover{border-color:var(--teal);transform:translateY(-2px);box-shadow:0 14px 28px -20px rgba(16,32,30,.4)}
+  .gh-c .tag{align-self:start}
+  .gh-c strong{font-size:20px;line-height:1.25;color:var(--ink)}
+  .gh-s{color:var(--muted);font-size:15.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .gh-more{margin-top:auto;font-weight:800;color:var(--teal);font-size:15px}
+  @media(max-width:900px){.gh-core{grid-template-columns:1fr 1fr}}
+  @media(max-width:520px){.gh-core{grid-template-columns:1fr}}
+</style>

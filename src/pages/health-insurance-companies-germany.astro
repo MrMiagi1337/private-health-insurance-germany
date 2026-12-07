@@ -4,7 +4,7 @@ import PageHero from '../components/v4/PageHero.astro';
 import Article from '../components/v4/Article.astro';
 import Faq from '../components/v4/Faq.astro';
 import CtaBento from '../components/v4/CtaBento.astro';
-import LeadFlow from '../components/v4/LeadFlow.astro';
+import ConsultBlock from '../components/v4/ConsultBlock.astro';
 import MiniCheck from '../components/v4/MiniCheck.astro';
 
 // Primary keyword: health insurance companies in germany
@@ -101,7 +101,7 @@ const faq = [
         {profiles.map((i) => <tr><td><a href={`#${i.slug}`}>{i.name}</a></td><td>{i.type}</td><td>{i.hq}</td></tr>)}
       </tbody>
     </table></div>
-    <p>The market includes further private health insurers, among others ARAG. A broker can include them in your comparison when they fit your case.</p>
+    <p>The market includes further private health insurers. We also have profiles of <a href="/health-insurance-companies-germany/arag">ARAG</a>, <a href="/health-insurance-companies-germany/lkh">Landeskrankenhilfe (LKH)</a> and <a href="/health-insurance-companies-germany/ottonova">ottonova</a>, and a broker can include any of them in your comparison when they fit your case.</p>
 
     <MiniCheck source="phig-health-insurance-companies-germany" />
 
@@ -121,6 +121,7 @@ const faq = [
           </header>
           <ul>{i.facts.map((f) => <li>{f}</li>)}</ul>
           <p class="ins-suits"><strong>Suits:</strong> {i.suits}</p>
+          <a class="ins-more" href={`/health-insurance-companies-germany/${i.slug}`}>Full {i.name} profile <span aria-hidden="true">&rarr;</span></a>
         </article>
       ))}
     </div>
@@ -147,7 +148,7 @@ const faq = [
     <p><strong>Which of these would accept you?</strong> A licensed broker checks it for your profile, free of charge, and sends you a shortlist. Fill in the short form below or <a href="/free-consultation">book a free consultation</a>.</p>
   </Article>
 
-  <LeadFlow source="phig-health-insurance-companies-germany" />
+  <ConsultBlock source="phig-health-insurance-companies-germany" />
   <Faq items={faq} />
   <CtaBento />
 </LayoutV4>
@@ -162,5 +163,7 @@ const faq = [
   .ins-logo--txt { display: flex; align-items: center; font-weight: 800; font-size: 17px; color: var(--ink); }
   .ins ul { margin: 0 0 10px; padding-left: 20px; }
   .ins-suits { margin: 0; }
+  .ins-more { display: inline-block; margin-top: 12px; font-weight: 800; color: var(--teal); text-decoration: none; }
+  .ins-more:hover { text-decoration: underline; }
   @media (max-width: 560px) { .ins-head { flex-direction: column; align-items: flex-start; gap: 8px; } }
 </style>
