@@ -102,6 +102,23 @@ const logo = (s: number) => `<svg width="${s}" height="${s}" viewBox="0 0 34 34"
     })();
   </script>
 
+  <!-- ProvenExpert seal of Myhealthcarebroker (same widget as myhealthcarebroker.com). Desktop only, loaded on idle. -->
+  <noscript><a href="https://www.provenexpert.com/myhealthcarebroker/?utm_source=seals&utm_campaign=proseal&utm_medium=profile&utm_content=99e5d2db-9694-4674-ac27-2b0c51567233" target="_blank" rel="nofollow noreferrer" title="Customer reviews & experiences for Myhealthcarebroker" class="pe-pro-seal-more-infos">More info</a></noscript>
+  <script is:inline>
+    (function(){
+      var mq=window.matchMedia('only screen and (max-width: 600px)'),done=false;
+      function load(){
+        if(done||mq.matches)return;done=true;
+        var s=document.createElement('script');s.src='https://s.provenexpert.net/seals/proseal-v2.js';s.async=true;
+        s.onload=function(){var pe=window.provenExpert;pe&&pe.proSeal&&pe.proSeal({widgetId:'99e5d2db-9694-4674-ac27-2b0c51567233',language:'en-US',usePageLanguage:false,bannerColor:'#444444',textColor:'#FFFFFF',showReviews:false,hideDate:true,hideName:false,hideOnMobile:true,bottom:'30px',stickyToSide:'right',googleStars:false,zIndex:'40',displayReviewerLastName:false})};
+        document.body.appendChild(s);
+      }
+      function idle(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(load)}
+      if(document.readyState==='complete')idle();else window.addEventListener('load',idle);
+      mq.addEventListener('change',function(){if(!mq.matches)load()});
+    })();
+  </script>
+
   <script is:inline>
     (function(){
       var bg=document.querySelector('.burger'),mn=document.getElementById('mnav');
