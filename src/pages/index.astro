@@ -128,6 +128,69 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
   </div>
 </section>
 
+<section class="sec vs" id="with-a-broker" aria-labelledby="vs-t">
+  <div class="wrap">
+    <div class="vs-head reveal">
+      <span class="vs-eyebrow">With or without a broker</span>
+      <h2 id="vs-t">Private health insurance <span class="acc">with a broker</span> or on your own?</h2>
+      <p>The premium is the same either way. The difference is who does the work: <strong>we compare leading German insurers for you, explain every line in English and stay your contact after you sign.</strong> <a href="/insurance-broker-germany">How we work</a></p>
+    </div>
+    <div class="vs-scroll reveal">
+      <table class="vs-t">
+        <thead><tr><td></td><th scope="col" class="us">With us</th><th scope="col">On your own</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Comparing insurers</th><td class="us">Leading insurers side by side</td><td>One by one, in German</td></tr>
+          <tr><th scope="row">Choosing a plan</th><td class="us">A licensed broker matches it to you</td><td>You decide alone</td></tr>
+          <tr><th scope="row">Health questions</th><td class="us">We go through them with you</td><td>You answer them alone</td></tr>
+          <tr><th scope="row">Paperwork</th><td class="us">Handled for you</td><td>Forms and calls in German</td></tr>
+          <tr><th scope="row">After you sign</th><td class="us">Same broker for claims and changes</td><td>Insurer hotline</td></tr>
+          <tr><th scope="row">Cost to you</th><td class="us">&euro;0</td><td>&euro;0, plus your time</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="vs-list reveal">
+      <li><strong>Anonymous pre-check:</strong> we can ask insurers about your medical history before your name is on any application. <a href="/guides/risikovoranfrage-anonymous-pre-check">How it works</a></li>
+      <li><strong>Honest answer:</strong> if public health insurance suits you better, we tell you so.</li>
+      <li><strong>No obligation:</strong> the call is free, and you decide afterwards.</li>
+    </ul>
+    <div class="vs-cta reveal"><a class="btn" href="/free-consultation">Get your free consultation</a></div>
+  </div>
+</section>
+<style>
+  .vs{background:var(--teal-d);color:#cfe0dc}
+  .vs-head{max-width:none}
+  .vs-eyebrow{display:block;font-size:13.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow)}
+  .vs-head h2{color:#fff;margin-top:14px}
+  .vs-head h2 .acc{color:var(--yellow)}
+  .vs-head p{margin-top:18px;font-size:18px;line-height:1.6}
+  .vs-head p strong{color:#fff}
+  .vs-head a,.vs-list a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--yellow);text-underline-offset:4px}
+  .vs-scroll{margin-top:44px;padding-bottom:6px}
+  .vs-t{width:100%;border-collapse:separate;border-spacing:0;font-size:17px}
+  .vs-t th,.vs-t td{padding:16px 20px;border-bottom:1px solid rgba(255,255,255,.12);vertical-align:middle}
+  .vs-t thead th{font-size:22px;font-weight:900;color:#fff;text-align:center;border-bottom-color:rgba(255,255,255,.12)}
+  .vs-t thead td{border-bottom-color:rgba(255,255,255,.12)}
+  .vs-t tbody th{text-align:left;font-weight:600;color:#fff;width:34%}
+  .vs-t tbody td{text-align:center;font-weight:700;color:#fff;width:33%}
+  .vs-t .us,.vs-t tbody td.us,.vs-t thead th.us{background:#fff;color:var(--ink);border-bottom-color:var(--line)}
+  .vs-t thead th.us{color:var(--ink);border-radius:18px 18px 0 0;box-shadow:0 -1px 0 #fff}
+  .vs-t tbody tr:last-child .us{border-radius:0 0 18px 18px;border-bottom:0}
+  .vs-t tbody tr:last-child th,.vs-t tbody tr:last-child td{border-bottom:0}
+  .vs-list{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:12px;font-size:17px;line-height:1.55}
+  .vs-list li{position:relative;padding-left:22px}
+  .vs-list li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:50%;background:var(--yellow)}
+  .vs-list strong{color:#fff}
+  .vs-cta{margin-top:36px}
+  .vs-cta .btn{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+  .vs-cta .btn:hover{background:#fff;border-color:#fff}
+  @media (max-width:720px){
+    .vs-t{font-size:15px}
+    .vs-t th,.vs-t td{padding:12px 8px}
+    .vs-t thead th{font-size:17px}
+    .vs-t tbody th{width:32%}
+  }
+</style>
+
 <BrokerCost />
 
 <section class="sec warm" id="insurers" style="padding-top:0">
