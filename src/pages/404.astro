@@ -1,0 +1,28 @@
+---
+// Real 404 page: Cloudflare Pages serves /404.html with status 404 for unknown URLs (fixes the soft-404 to the homepage).
+import LayoutV4 from '../layouts/LayoutV4.astro';
+---
+<LayoutV4 title="Page not found | Private Health Insurance Germany" noindex={true} canonicalUrl="https://private-health-insurance-germany.com/404">
+  <section class="nf">
+    <div class="wrap">
+      <span class="tag">Error 404</span>
+      <h1>This page does not exist</h1>
+      <p>The link may be old, or the address has a typo. These pages are a good place to start:</p>
+      <ul class="nf-links">
+        <li><a href="/health-insurance-germany">Health insurance in Germany</a></li>
+        <li><a href="/private-health-insurance-calculator">Cost calculator</a></li>
+        <li><a href="/health-insurance-companies-germany">Health insurance companies</a></li>
+        <li><a href="/glossary">Glossary of German terms</a></li>
+      </ul>
+      <a class="btn yel" href="/free-consultation">Get a free consultation <span aria-hidden="true">&rarr;</span></a>
+    </div>
+  </section>
+</LayoutV4>
+<style>
+  .nf{padding:72px 0 104px;background:var(--warm)}
+  .nf h1{font-size:clamp(32px,4.4vw,52px);font-weight:900;margin:16px 0 14px}
+  .nf p{font-size:19px;color:var(--muted)}
+  .nf-links{list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px;margin:26px 0 32px}
+  .nf-links a{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-weight:700;text-decoration:none;color:var(--ink)}
+  .nf-links a:hover{border-color:var(--teal);color:var(--teal)}
+</style>
