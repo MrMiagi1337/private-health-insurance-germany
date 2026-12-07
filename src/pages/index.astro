@@ -1,6 +1,7 @@
 ---
 import Layout from '../layouts/LayoutV4.astro';
 import CostCalculator from '../components/v4/CostCalculator.astro';
+import BrokerCost from '../components/v4/BrokerCost.astro';
 ---
 <Layout
   title="Private Health Insurance Germany: Free Advice for Expats"
@@ -184,16 +185,11 @@ import CostCalculator from '../components/v4/CostCalculator.astro';
   }
 </style>
 
-<section class="sec warm" id="insurers">
+<BrokerCost />
+
+<section class="sec warm" id="insurers" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head reveal"><h2>How it works: four steps, <span class="acc">no obligation</span></h2></div>
-    <ol class="steps reveal" style="list-style:none">
-      <li class="step"><h3>Tell us your situation</h3><p>A short form: income, job, family.</p></li>
-      <li class="step"><h3>A broker calls you back</h3><p>In English. You talk to a person, not a chatbot.</p></li>
-      <li class="step"><h3>Compare and decide</h3><p>Options side by side. Public may still be your answer.</p></li>
-      <li class="step"><h3>We handle the paperwork</h3><p>Applications, forms and the switch are on us.</p></li>
-    </ol>
-    <div class="adv reveal" style="margin-top:72px">
+    <div class="adv reveal">
       <div class="person"><img class="mono" src="/images/photos/advisor-bettina-ostermann.webp" alt="Bettina Ostermann, senior insurance advisor" width="96" height="96" loading="lazy"><div><h3>Bettina Ostermann</h3><div class="role">Senior insurance advisor</div><div class="lic">IHK-licensed broker &sect; 34d GewO</div></div></div>
       <div class="person"><img class="mono" src="/images/photos/advisor-michael-kammerer.webp" alt="Michael Kammerer, senior insurance advisor" width="96" height="96" loading="lazy"><div><h3>Michael Kammerer</h3><div class="role">Senior insurance advisor</div><div class="lic">IHK-licensed broker &sect; 34d GewO</div></div></div>
       <div class="adv-note"><b>Your advisors speak English and call you back themselves.</b><a class="btn yel sm" href="/free-consultation">Free consultation <span aria-hidden="true">&rarr;</span></a></div>
