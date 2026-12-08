@@ -12,7 +12,7 @@ const toc = [
   { id: 'who-can', label: 'Who can get private health insurance' },
   { id: 'employees', label: 'Employees' },
   { id: 'self-employed', label: 'Self-employed and freelancers' },
-  { id: 'civil-servants-students', label: 'Civil servants and students' },
+  { id: 'students', label: 'Students' },
   { id: 'who-cannot', label: 'Who cannot' },
   { id: 'age', label: 'Age and the 55 rule' },
   { id: 'health', label: 'Health questions and pre-existing conditions' },
@@ -22,7 +22,7 @@ const toc = [
 
 const faq = [
   { q: 'Can I get private health insurance in Germany as a foreigner?', a: 'Yes. Nationality does not matter. What counts is your work status and, for employees, your salary. You also need to live in Germany or be about to move here, with a residence permit that allows you to stay.' },
-  { q: 'What are the requirements for private health insurance in Germany?', a: 'Employees need a regular gross salary above €84,150 a year in 2027. Self-employed people, freelancers and civil servants can choose at any income. Students can be exempted from public student insurance. Everyone also has to pass the insurer\'s health questions.' },
+  { q: 'What are the requirements for private health insurance in Germany?', a: 'Employees need a regular gross salary above €84,150 a year in 2027. Self-employed people and freelancers can choose at any income. Students can be exempted from public student insurance. Everyone also has to pass the insurer\'s health questions.' },
   { q: 'Can I get private health insurance with a pre-existing condition?', a: 'Often yes, but the insurer may add a premium surcharge or exclude the condition. In rare cases an application is declined. A free anonymous pre-check with insurers shows you the likely outcome before you apply, so nothing is recorded against your name.' },
   { q: 'Can I get private health insurance if I am over 55?', a: 'Employees over 55 can usually only take private health insurance if they were not publicly insured in the last five years. Self-employed people and others without that restriction can still apply, but premiums are high at that age and insurers are strict.' },
   { q: 'Does my visa affect eligibility?', a: 'It affects whether insurers can cover you and which plans suit you. If your visa needs proof of health insurance, private health insurance is accepted for most work and freelance routes. Details depend on the visa, so ask us before you apply.' },
@@ -32,7 +32,7 @@ const faq = [
 ---
 <LayoutV4
   title="Private Health Insurance Germany Eligibility 2027"
-  description="Private health insurance Germany eligibility in 2027: salary threshold €84,150, freelancers, civil servants, age and health questions. Free check in English."
+  description="Private health insurance Germany eligibility in 2027: salary threshold €84,150, freelancers, students, age and health questions. Free check in English."
 >
   <PageHero
     crumbs={[{ name: 'Private health insurance', href: '/' }, { name: 'Eligibility', href: '/private-health-insurance-eligibility' }]}
@@ -50,21 +50,20 @@ const faq = [
       <b>In short</b>
       <ul>
         <li>Employees: regular gross salary above <strong>€84,150</strong> (€7,012.50 a month) in 2027.</li>
-        <li>Self-employed, freelancers and civil servants: no salary threshold.</li>
+        <li>Self-employed and freelancers: no salary threshold.</li>
         <li>Students can be exempted from public student insurance at the start of their studies.</li>
         <li>Every applicant answers health questions. A free anonymous pre-check shows the likely result first.</li>
       </ul>
     </div>
 
     <h2 id="who-can">Who can get private health insurance in Germany</h2>
-    <p>Not everyone in Germany can choose private health insurance. The law keeps lower earners in public health insurance and lets higher earners, the self-employed and civil servants opt out. Your <strong>eligibility</strong> depends on four things: your work status, your salary, your age and your health.</p>
+    <p>Not everyone in Germany can choose private health insurance. The law keeps lower earners in public health insurance and lets higher earners and the self-employed opt out. Your <strong>eligibility</strong> depends on four things: your work status, your salary, your age and your health.</p>
     <div class="tbl-wrap"><table class="tbl">
       <thead><tr><th>Your situation</th><th>Can you choose private health insurance?</th></tr></thead>
       <tbody>
         <tr><td>Employee above €84,150 a year</td><td>Yes</td></tr>
         <tr><td>Employee below €84,150 a year</td><td>No, public health insurance is compulsory</td></tr>
         <tr><td>Self-employed or freelancer</td><td>Yes, at any income</td></tr>
-        <tr><td>Civil servant (<em>Beamte</em>)</td><td>Yes, combined with state aid</td></tr>
         <tr><td>Student</td><td>Yes, through an exemption at the start of studies</td></tr>
         <tr><td>Registered job seeker receiving unemployment benefit</td><td>Generally no, public health insurance applies</td></tr>
       </tbody>
@@ -78,8 +77,7 @@ const faq = [
     <p>If you work for yourself, there is no income test. A freelancer earning €40,000 can choose private health insurance, while an employee on the same income cannot. You need to be registered as self-employed (<em>Freiberufler</em> or <em>Gewerbetreibende</em>) and your self-employment must be your main occupation.</p>
     <p>Public health insurance charges self-employed people on at least a minimum income base of <strong>€1,376.67 a month</strong> in 2027, even if they earn less, and nobody shares the bill. That is why private health insurance is often the cheaper choice for freelancers. See <a href="/health-insurance-freelancers-germany">health insurance for freelancers</a> for details.</p>
 
-    <h2 id="civil-servants-students">Civil servants and students</h2>
-    <p><strong>Civil servants</strong> receive state aid (<em>Beihilfe</em>) for a large share of their medical costs, usually 50 to 80 percent. Private health insurance covers the rest, so premiums are low and private is almost always the logical choice.</p>
+    <h2 id="students">Students</h2>
     <p><strong>Students</strong> normally start in public student insurance, but can apply for an exemption at the start of their studies, whatever their income. The decision is binding for the whole time you study, so it deserves a careful look. See <a href="/health-insurance-students-germany">health insurance for students</a>.</p>
 
     <h3>A worked example</h3>
@@ -88,7 +86,7 @@ const faq = [
 
     <h2 id="who-cannot">Who cannot get private health insurance</h2>
     <ul>
-      <li><strong>Employees below the threshold</strong>, unless they are exempt for another reason such as being a civil servant or having had an earlier exemption.</li>
+      <li><strong>Employees below the threshold</strong>, unless they have an earlier exemption.</li>
       <li><strong>People receiving unemployment benefit</strong> (<em>Arbeitslosengeld I</em>), who are covered by public health insurance while they receive it.</li>
       <li><strong>Employees under the threshold who want to try private "for a while"</strong>. There is no such option: the choice is only open when you meet the rules above.</li>
     </ul>

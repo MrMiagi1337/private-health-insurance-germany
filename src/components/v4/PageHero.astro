@@ -2,7 +2,7 @@
 // Subpage hero: breadcrumbs (with BreadcrumbList schema), H1 (slot), lede, CTAs, optional photo.
 interface Crumb { name: string; href: string }
 interface Props {
-  crumbs: Crumb[]; tag?: string; lede?: string; img?: string; imgAlt?: string; facts?: string[]; prefillStatus?: 'employee' | 'self-employed' | 'civil-servant' | 'student' | 'other';
+  crumbs: Crumb[]; tag?: string; lede?: string; img?: string; imgAlt?: string; facts?: string[]; prefillStatus?: 'employee' | 'self-employed' | 'student' | 'other';
   primary?: { label: string; href: string }; secondary?: { label: string; href: string };
 }
 const {

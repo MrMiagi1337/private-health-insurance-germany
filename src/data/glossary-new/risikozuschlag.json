@@ -8,7 +8,6 @@
   "keyFacts": [
     "The legal basis is § 203 Abs. 1 VVG: an appropriate surcharge or a benefit exclusion for higher risk.",
     "The Basistarif does not allow a risk surcharge.",
-    "In the civil servant Öffnungsaktion the surcharge is capped at 30% of the tariff premium.",
     "If the contract says so, the surcharge moves with general premium adjustments (§ 203 Abs. 2 VVG). If the reason for it disappears for good, you can ask for a reduction (§ 41 VVG).",
     "Insurers decide differently on the same condition, so compare before you apply.",
     "Incomplete answers on the health form can cost you your coverage (§ 19 VVG)."
@@ -50,11 +49,6 @@
       "html": "<p><strong>Tip:</strong> do not apply to several insurers one after another. Use one pre-check across insurers, then apply to the best offer. The conditions in a surcharge offer apply from the start of the contract, so decide with the full written terms in front of you.</p>"
     },
     {
-      "id": "civil-servants",
-      "h": "Civil servants: the surcharge cap",
-      "html": "<p>For civil servants, the private insurers run an Öffnungsaktion. Within the first six months after appointment, insurers that take part accept the application without a health rejection and without benefit exclusions, with a surcharge of at most 30% of the tariff premium. The association of private health insurers announced a new window for 2027 on 17 November 2026. Not every insurer takes part.</p>"
-    },
-    {
       "id": "disclosure",
       "h": "Disclosure duties and consequences",
       "html": "<p>You must answer the insurer's health questions fully and truthfully before you sign (§ 19 VVG). If you leave something out, the insurer can later withdraw, terminate or change the contract, depending on your degree of fault. See <a href=\"/glossary/vorvertragliche-anzeigepflicht\">pre-contractual disclosure</a>. A surcharge is the legal way to price a known risk. An omission is not.</p><p>A <a href=\"/free-consultation\">free consultation</a> starts with your health history and a pre-check.</p>"
@@ -85,10 +79,6 @@
     {
       "name": "§ 19 VVG, Anzeigepflicht",
       "url": "https://www.gesetze-im-internet.de/vvg_2008/__19.html"
-    },
-    {
-      "name": "Verband der Privaten Krankenversicherung, Sonderöffnungsaktion für Beamte (17 Nov 2026)",
-      "url": "https://www.pkv.de/verband/presse/pressemitteilungen/sonderoeffnungsaktion-erleichtert-beamtinnen-und-beamten-den-wechsel-in-die-pkv/"
     },
     {
       "name": "§ 41 VVG, Herabsetzung der Prämie",

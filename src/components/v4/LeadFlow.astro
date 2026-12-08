@@ -1,8 +1,8 @@
 ---
-// One lead funnel for the whole site. Usage: <LeadFlow source="phig-<slug>" status="employee|self-employed|civil-servant|student|other" />
+// One lead funnel for the whole site. Usage: <LeadFlow source="phig-<slug>" status="employee|self-employed|student|other" />
 // Reads ?status=&income=&age=&gclid=&utm_* from the URL. Posts to /api/lead, redirects to /thank-you?g=A|B|C.
 // Tier data goes into the existing `recommendedPath` field: "status=...; income=...; age=...; tier=A; gclid=..."
-interface Props { source?: string; status?: 'employee' | 'self-employed' | 'civil-servant' | 'student' | 'other'; }
+interface Props { source?: string; status?: 'employee' | 'self-employed' | 'student' | 'other'; }
 const { source = 'phig-free-consultation', status = '' } = Astro.props;
 ---
 <section class="lf" id="leadflow" data-source={source} data-status={status} aria-label="Free consultation request">
@@ -112,7 +112,7 @@ const { source = 'phig-free-consultation', status = '' } = Astro.props;
   if (root) {
     const q = new URLSearchParams(location.search);
     const S = (n: string) => root.querySelector<HTMLElement>(`[data-s="${n}"]`)!;
-    const STATUS_LABEL: Record<string, string> = { employee: 'Employee', 'self-employed': 'Self-employed', 'civil-servant': 'Civil servant', student: 'Student', other: 'Other' };
+    const STATUS_LABEL: Record<string, string> = { employee: 'Employee', 'self-employed': 'Self-employed', student: 'Student', other: 'Other' };
     const INCOME = ['above100', 'above', 'below'], AGE = ['u30', '30-39', '40-45', '46-54', '55p'];
     const INCOME_LABEL: Record<string, string> = { above100: 'above-100000', above: '84150-100000', below: 'below-84150' };
     const pick = (v: string | null | undefined, list: string[]) => (v && list.includes(v) ? v : '');
@@ -136,7 +136,7 @@ const { source = 'phig-free-consultation', status = '' } = Astro.props;
       return 'contact';
     };
     const tier = () => {
-      const eligible = st.status === 'self-employed' || st.status === 'civil-servant' || (st.status === 'employee' && (st.income === 'above' || st.income === 'above100'));
+      const eligible = st.status === 'self-employed' || (st.status === 'employee' && (st.income === 'above' || st.income === 'above100'));
       const young = ['u30', '30-39', '40-45'].includes(st.age);
       if (eligible) return young ? 'A' : 'B';
       if (st.status === 'student') return 'B';

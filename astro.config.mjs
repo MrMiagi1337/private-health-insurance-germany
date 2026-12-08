@@ -32,6 +32,34 @@ export default defineConfig({
   // optimizer is disabled entirely. cacheDir stays configurable so several dev
   // servers can run side by side; on Linux/Netlify the OS temp dir is used.
   vite: {
+    // Dev only: /api/lead is a Cloudflare Pages Function (functions/api/lead.js) that
+    // `astro dev` does not serve. This mock answers it on localhost so the lead forms
+    // can be tested end to end. It never forwards anything, so no lead reaches Pipedrive.
+    // apply:'serve' keeps it out of the production build.
+    plugins: [
+      {
+        name: 'dev-lead-mock',
+        apply: 'serve',
+        configureServer(server) {
+          server.middlewares.use('/api/lead', (req, res) => {
+            const send = (status, body) => {
+              res.statusCode = status;
+              res.setHeader('content-type', 'application/json');
+              res.end(JSON.stringify(body));
+            };
+            if (req.method !== 'POST') return send(405, { ok: false, error: 'Method not allowed' });
+            let raw = '';
+            req.on('data', (c) => (raw += c));
+            req.on('end', () => {
+              let data = {};
+              try { data = JSON.parse(raw || '{}'); } catch { return send(400, { ok: false, error: 'Invalid JSON' }); }
+              console.log(`[dev-lead-mock] test lead received, not forwarded (source=${data.source || '-'})`);
+              send(200, { ok: true, mock: true });
+            });
+          });
+        },
+      },
+    ],
     optimizeDeps: {
       noDiscovery: true,
       include: [],

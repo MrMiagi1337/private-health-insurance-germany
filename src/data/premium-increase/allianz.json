@@ -8,7 +8,7 @@
   "short": "Allianz has not published a single percentage for its 2027 private health insurance adjustment. Customers whose tariff changes get a personal letter. You can react with a tariff change, a different deductible or, as a last step, a cancellation.",
   "keyFacts": [
     "No Allianz-wide percentage for 2027 is published; your letter shows your tariff figure.",
-    "Allianz says most health tariffs are adjusted on 1 January, tariffs for Beihilfe customers on 1 May.",
+    "Allianz says most health tariffs are adjusted on 1 January.",
     "Allianz is announcing changes to deductible amounts in some tariffs from 1 January 2027.",
     "Current full-coverage line: MeinGesundheitsschutz (Plus and Best), launched in May 2024.",
     "You can switch tariff inside Allianz under section 204 VVG and keep your ageing provisions."
@@ -17,7 +17,7 @@
     {
       "id": "what-is-known",
       "h": "Allianz premium increase 2027: what is known",
-      "html": "<p>As of 2026-12-07, Allianz Private Krankenversicherungs-AG does not publish an average increase for 2027. Its service page on premium adjustments refers to the Association of Private Health Insurers statement that premiums rise on 1 January 2027 for about half of all privately insured people, and it tells customers to look at the personal letter for their tariff, the reasons and the online information event it mentions.</p><p>Two dates on the Allianz page are worth knowing. Most health and long-term care tariffs are adjusted on 1 January. Tariffs for customers with Beihilfe, mainly civil servants, follow on 1 May. Allianz also states that some deductible amounts change from 1 January 2027. A changed deductible is a premium adjustment in disguise, so check it in your letter even if the monthly premium looks stable.</p><p>We found no Allianz-wide percentage from a press release or from reputable news, so we do not quote one. Individual customers can see very different results: the adjustment is set per tariff.</p>"
+      "html": "<p>As of 2026-12-07, Allianz Private Krankenversicherungs-AG does not publish an average increase for 2027. Its service page on premium adjustments refers to the Association of Private Health Insurers statement that premiums rise on 1 January 2027 for about half of all privately insured people, and it tells customers to look at the personal letter for their tariff, the reasons and the online information event it mentions.</p><p>Two points on the Allianz page are worth knowing. Most health and long-term care tariffs are adjusted on 1 January. Allianz also states that some deductible amounts change from 1 January 2027. A changed deductible is a premium adjustment in disguise, so check it in your letter even if the monthly premium looks stable.</p><p>We found no Allianz-wide percentage from a press release or from reputable news, so we do not quote one. Individual customers can see very different results: the adjustment is set per tariff.</p>"
     },
     {
       "id": "allianz-tariffs",
@@ -47,7 +47,7 @@
     },
     {
       "q": "When does the Allianz increase take effect?",
-      "a": "Allianz states that most tariffs are adjusted on 1 January and tariffs for Beihilfe customers on 1 May. By law the new premium applies from the beginning of the second month after you were informed."
+      "a": "Allianz states that most tariffs are adjusted on 1 January. By law the new premium applies from the beginning of the second month after you were informed."
     },
     {
       "q": "Can I move from Aktimed to MeinGesundheitsschutz?",
@@ -96,7 +96,7 @@
   ],
   "reviewer": 1,
   "increase": {
-    "summary": "Allianz publishes no average figure for its 2027 adjustment; affected customers receive a personal letter, and Beihilfe tariffs follow on 1 May.",
+    "summary": "Allianz publishes no average figure for its 2027 adjustment; affected customers receive a personal letter.",
     "figure": null,
     "sourceUrl": "https://www.allianz.de/service/gesundheit/beitragsanpassung/",
     "checked": "2026-12-07"
