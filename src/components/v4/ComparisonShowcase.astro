@@ -1,11 +1,12 @@
 ---
-// "Your written comparison" block: checklist left, stacked sample document right (numbers blurred on purpose).
+// "Your written comparison" block: checklist left, stacked sample document right with illustrative 2027 sample figures
+// (public = max. contributions 2027: 17.5 % health + 3.6 % care on BBG 6,375; employer share = 672.56 cap).
 interface Props { cta?: boolean }
 const { cta = true } = Astro.props;
 const cols = [
-  { t: 'Private plan A', sub: 'Tariff with hospital extras' },
-  { t: 'Private plan B', sub: 'Tariff with deductible' },
-  { t: 'Public health insurance', sub: 'Statutory fund' },
+  { t: 'Private plan A', sub: 'Tariff with hospital extras', h: '€548.00', c: '€42.00', e: '€295.00', y: '€295.00' },
+  { t: 'Private plan B', sub: 'Tariff with deductible', h: '€418.00', c: '€42.00', e: '€230.00', y: '€230.00' },
+  { t: 'Public health insurance', sub: 'Statutory fund', h: '€1,115.63', c: '€229.50', e: '€672.56', y: '€672.57' },
 ];
 ---
 <section class="sec warm cs" aria-labelledby="cs-t">
@@ -36,10 +37,11 @@ const cols = [
           {cols.map((c) => (
             <div class="cs-col">
               <b>{c.t}</b><small>{c.sub}</small>
-              <i></i><i class="s"></i><i></i><i class="s"></i>
+              <p class="ln"><span>Health</span><span>{c.h}</span></p>
+              <p class="ln"><span>Long-term care</span><span>{c.c}</span></p>
               <hr />
-              <em>Employer share</em><i class="num dim"></i>
-              <em>You pay</em><i class="num"></i>
+              <em>Employer share</em><span class="num dim">{c.e}</span>
+              <em>You pay</em><span class="num">{c.y}</span>
             </div>
           ))}
         </div>
@@ -74,12 +76,13 @@ const cols = [
   .cs-col{border:1px solid var(--line);border-radius:10px;padding:10px;display:grid;gap:6px}
   .cs-col b{font-size:12px;line-height:1.25}
   .cs-col small{font-size:10.5px;color:var(--muted);margin-top:-4px}
-  .cs-col i{display:block;height:7px;border-radius:4px;background:#e9ece9}
-  .cs-col i.s{width:62%}
+  .cs-col .ln{display:flex;justify-content:space-between;gap:6px;font-size:10.5px;color:var(--ink,#10201e)}
+  .cs-col .ln span:first-child{color:var(--muted)}
+  .cs-col .ln span:last-child{font-weight:700;white-space:nowrap}
   .cs-col hr{border:0;border-top:1px solid var(--line)}
   .cs-col em{font-style:normal;font-size:10.5px;color:var(--muted);font-weight:700}
-  .cs-col i.num{height:12px;width:72%;background:var(--yellow);opacity:.6;filter:blur(1.5px)}
-  .cs-col i.num.dim{background:var(--teal-t);opacity:1}
+  .cs-col .num{display:block;font-size:15px;font-weight:800;padding:5px 8px;border-radius:6px;background:var(--yellow);color:var(--teal)}
+  .cs-col .num.dim{background:var(--teal-t);font-size:13px}
   .cs-doc figcaption{margin-top:20px;font-size:14px;color:var(--muted);text-align:center}
   @media (max-width:900px){.cs-grid{grid-template-columns:1fr;gap:36px}.cs-doc{padding:40px 0 0 12px}}
   @media (max-width:520px){.cs-cols{grid-template-columns:1fr 1fr}.cs-col:last-child{display:none}}
