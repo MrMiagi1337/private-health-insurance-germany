@@ -59,9 +59,9 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
             <h3 tabindex="-1">What is your gross salary per year?</h3>
             <p class="q-sub">&euro;84,150 is the 2027 threshold for employees.</p>
             <div class="opts">
-              <button type="button" class="opt" data-a="above">Above &euro;84,150</button>
-              <button type="button" class="opt" data-a="mid">&euro;70,000 to &euro;84,150</button>
-              <button type="button" class="opt" data-a="below">Below &euro;70,000</button>
+              <button type="button" class="opt" data-a="below">Below &euro;84,150</button>
+              <button type="button" class="opt" data-a="above">&euro;84,150 to &euro;100,000</button>
+              <button type="button" class="opt" data-a="above100">Above &euro;100,000</button>
             </div>
           </div>
           <div class="estep" data-s="r" hidden aria-live="polite">
@@ -328,7 +328,7 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
     root.querySelectorAll('.estep').forEach(function(e){steps[e.dataset.s]=e});
     var R={
       'emp-above':['Private health insurance is open to you.','Above \u20ac84,150 a year (2027 threshold) you can leave public insurance. Your employer pays up to half of the premium.'],
-      'emp-mid':['You are close. Let us check your contract.','The 2027 threshold is \u20ac84,150 gross a year. Between \u20ac70,000 and \u20ac84,150, bonuses or a raise can make the difference. A broker can check your case with you.'],
+      'emp-above100':['Private health insurance is open to you.','Above \u20ac84,150 a year (2027 threshold) you can leave public insurance. Your employer pays up to half of the premium.'],
       'emp-below':['Not open to you yet: you stay in public insurance for now.','Employees need a salary above \u20ac84,150 in 2027 to choose private health insurance. Below that, public health insurance is the right choice for now.'],
       'self':['Private health insurance is open to you, from day one.','Self-employed people and freelancers can choose private health insurance at any income. The question is whether it fits your plans.'],
       'civ':['Private health insurance is open to you.','Civil servants can choose private health insurance at any income, and the state pays part of your medical costs. A broker can show you what that means for you.'],
