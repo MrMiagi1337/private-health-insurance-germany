@@ -220,13 +220,13 @@ input[type=range]{width:100%;accent-color:var(--teal);margin-top:6px;height:24px
 .g .more{font-weight:700;color:var(--teal);font-size:15px}
 
 /* faq */
-.faq-grid{display:grid;grid-template-columns:360px 1fr;gap:80px}
+.faq-grid{display:grid;grid-template-columns:1fr;gap:28px}
 details{border-bottom:1px solid var(--line)}
 summary{list-style:none;cursor:pointer;padding:24px 0;font-weight:800;font-size:19px;display:flex;justify-content:space-between;gap:20px}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-size:26px;line-height:1;color:var(--teal);transition:transform .25s}
 details[open] summary::after{transform:rotate(45deg)}
-details p{color:var(--muted);padding:0 0 24px;max-width:640px}
+details p{color:var(--muted);padding:0 0 24px}
 
 /* cta */
 .cta{padding:0 0 110px}
