@@ -1,10 +1,10 @@
 ---
-// "What does a broker cost?" block: answer + 3-step path on one side, "what's included" card with a who-pays split on the other.
+// "What does a broker cost?" block: answer + 3-step path on the left, itemised quote (all €0) on the right.
 const groups = [
-  { t: 'Advice', items: ['30-minute video call in English', 'Your situation: work, income, family, plans', 'Honest answer if public health insurance suits you better'] },
-  { t: 'Comparison', items: ['Plans from the whole market, not one insurer', 'A shortlist with the reasons behind each plan', 'Written comparison by email'] },
-  { t: 'Application', items: ['Health questions answered together', 'Talking to the insurer in German for you', 'Timing your switch from public health insurance'] },
-  { t: 'Support for years', items: ['Insurer letters translated and explained', 'Claims that stall, followed up', 'Plan review when your life changes'] },
+  { n: 'A', t: 'Advice', items: ['30-minute video call in English', 'Your situation: work, income, family, plans', 'Honest answer if public health insurance suits you better'] },
+  { n: 'B', t: 'Comparison', items: ['Plans from the whole market, not one insurer', 'A shortlist with the reasons behind each plan', 'Written comparison by email'] },
+  { n: 'C', t: 'Application', items: ['Health questions answered together', 'Talking to the insurer in German for you', 'Timing your switch from public health insurance'] },
+  { n: 'D', t: 'Support for years', items: ['Insurer letters translated and explained', 'Claims that stall, followed up', 'Plan review when your life changes'] },
 ];
 const steps = ['Have one call with us', 'Choose your plan', 'Sign the application'];
 ---
@@ -23,27 +23,21 @@ const steps = ['Have one call with us', 'Choose your plan', 'Sign the applicatio
       <a class="btn yel" href="/free-consultation">Book your free call <span aria-hidden="true">&rarr;</span></a>
       <p class="bc-sub">Independent brokers &middot; Free &middot; No obligation</p>
     </div>
-    <div class="bc-card reveal">
+    <div class="bc-doc reveal" role="table" aria-label="Quote for our private health insurance service">
       <div class="bc-head">
-        <div><strong>What's included</strong><small>Bettina Ostermann and Michael Kammerer, independent brokers</small></div>
-        <span class="bc-price"><small>Your price</small>&euro;0</span>
+        <div><strong>Your quote</strong><small>Independent private health insurance brokers</small></div>
+        <span class="bc-stamp">&euro;0</span>
       </div>
-      <div class="bc-tiles">
-        {groups.map(g => (
-          <div class="bc-tile">
-            <h3>{g.t}</h3>
-            <ul>{g.items.map(i => <li><svg class="bc-ck" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>{i}</span></li>)}</ul>
-          </div>
-        ))}
-      </div>
-      <div class="bc-split" aria-label="Who pays the broker">
-        <p>Who pays the broker?</p>
-        <div class="bc-bar">
-          <div class="bc-you"><span>You</span><b>&euro;0</b></div>
-          <div class="bc-ins"><span>Your insurer</span><b>the commission</b></div>
+      <div class="bc-meta"><span>Client: you</span><span>Brokers: Bettina Ostermann, Michael Kammerer</span></div>
+      {groups.map(g => (
+        <div class="bc-g" role="rowgroup">
+          <div class="bc-gt"><span>{g.n}</span>{g.t}</div>
+          {g.items.map(i => <div class="bc-row" role="row"><span role="cell">{i}</span><i aria-hidden="true"></i><b role="cell">&euro;0.00</b></div>)}
         </div>
-        <p class="bc-note">Your premium is the same with or without us.</p>
-      </div>
+      ))}
+      <div class="bc-row bc-fee" role="row"><span role="cell">Our commission</span><i aria-hidden="true"></i><b role="cell">paid by the insurer</b></div>
+      <div class="bc-total"><span>You pay</span><strong>&euro;0</strong></div>
+      <p class="bc-note"><b>Same price as if you signed directly.</b> Your premium does not change because you used a broker.</p>
     </div>
   </div>
 </section>
@@ -59,27 +53,24 @@ const steps = ['Have one call with us', 'Choose your plan', 'Sign the applicatio
   .bc-steps-f{margin-top:12px;font-size:15px;color:var(--muted)}
   .bc-steps-f b{color:var(--teal)}
   .bc-sub{margin-top:14px;font-size:15px;color:var(--muted)}
-  .bc-card{background:#fff;border-radius:22px;border:1px solid var(--line);box-shadow:0 24px 48px -32px rgba(16,32,30,.35);padding:28px}
-  .bc-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+  .bc-doc{background:linear-gradient(var(--teal),var(--teal)) top/100% 8px no-repeat,#fff;border-radius:18px;box-shadow:0 30px 60px -30px rgba(16,32,30,.35);padding:28px 28px 24px;font-variant-numeric:tabular-nums}
+  .bc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
   .bc-head strong{display:block;font-size:24px;font-weight:900;color:var(--ink)}
   .bc-head small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
-  .bc-price{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;width:86px;height:86px;border-radius:50%;background:var(--teal);color:#fff;font-size:30px;font-weight:900;line-height:1}
-  .bc-head .bc-price small{display:block;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--yellow);margin-bottom:4px}
-  .bc-tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-  .bc-tile{background:var(--sand-l);border-radius:14px;padding:16px}
-  .bc-tile h3{font-size:16px;font-weight:900;margin-bottom:8px;color:var(--ink)}
-  .bc-tile ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
-  .bc-tile li{display:flex;align-items:flex-start;text-align:left;gap:8px;font-size:14.5px;line-height:1.35;color:var(--ink)}
-  .bc-tile .bc-ck{flex:none;width:18px;height:18px;margin-top:1px;color:var(--teal)}
-  .bc-split{margin-top:20px}
-  .bc-split>p:first-child{font-weight:800;font-size:16px;margin-bottom:8px}
-  .bc-bar{display:grid;grid-template-columns:1fr 2.2fr;border-radius:12px;overflow:hidden;font-size:14.5px}
-  .bc-bar>div{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 14px}
-  .bc-you{background:var(--yellow);color:var(--ink)}
-  .bc-you b{font-size:20px;font-weight:900}
-  .bc-ins{background:var(--teal);color:#fff}
-  .bc-ins b{font-weight:800}
-  .bc-note{font-size:14.5px;color:var(--muted);margin-top:10px}
+  .bc-stamp{border:2px solid var(--teal);color:var(--teal);font-weight:900;font-size:15px;padding:4px 12px;border-radius:6px;transform:rotate(-6deg)}
+  .bc-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px;color:var(--muted);border-top:1px dashed var(--line);border-bottom:1px dashed var(--line);padding:10px 0;margin:18px 0 6px}
+  .bc-g{padding:12px 0 4px}
+  .bc-gt{display:flex;align-items:center;gap:10px;font-weight:800;font-size:16px;margin-bottom:6px}
+  .bc-gt span{width:26px;height:26px;border-radius:50%;background:var(--sand);color:var(--ink);display:grid;place-items:center;font-size:13px}
+  .bc-row{display:flex;align-items:baseline;gap:8px;font-size:15px;color:var(--ink);padding:3px 0 3px 36px}
+  .bc-row i{flex:1;border-bottom:1px dotted #b8b2a6;transform:translateY(-4px);min-width:16px}
+  .bc-row b{font-weight:700;white-space:nowrap}
+  .bc-fee{padding-left:0;margin-top:12px;border-top:1px dashed var(--line);padding-top:14px}
+  .bc-fee b{color:var(--teal)}
+  .bc-total{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:14px 16px;background:var(--sand-l);border-radius:10px}
+  .bc-total span{font-weight:800;font-size:17px}
+  .bc-total strong{font-size:40px;font-weight:900;color:var(--teal);line-height:1}
+  .bc-note{font-size:14.5px;color:var(--muted);margin-top:12px}.bc-note b{color:var(--teal)}
   @media(max-width:900px){.bc-grid{grid-template-columns:1fr;gap:40px}}
-  @media(max-width:560px){.bc-card{padding:20px 16px}.bc-tiles{grid-template-columns:1fr}.bc-steps ol{grid-template-columns:1fr}.bc-steps li{display:flex;align-items:center;gap:12px;padding:12px 14px}.bc-steps li span{margin:0}.bc-bar{grid-template-columns:1fr}.bc-price{width:72px;height:72px;font-size:24px}}
+  @media(max-width:560px){.bc-doc{padding:22px 16px 18px}.bc-row{padding-left:0;font-size:14px}.bc-meta{flex-direction:column;gap:2px}.bc-total strong{font-size:32px}.bc-steps ol{grid-template-columns:1fr}.bc-steps li{display:flex;align-items:center;gap:12px;padding:12px 14px}.bc-steps li span{margin:0}}
 </style>

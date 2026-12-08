@@ -374,7 +374,13 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
   }else els.forEach(function(e){e.classList.add('in')});
 })();
 document.querySelectorAll('.rv-body').forEach(d=>{d.classList.add('clamp');if(d.scrollHeight<=d.clientHeight+2){d.classList.remove('clamp');return}const m=document.createElement('button');m.type='button';m.className='rv-more';m.textContent='Read more';m.setAttribute('aria-expanded','false');m.onclick=()=>{const o=d.classList.toggle('clamp');m.textContent=o?'Read more':'Show less';m.setAttribute('aria-expanded',String(!o))};d.after(m)});
-{const t=document.querySelector('.rv-track'),s=d=>t.scrollBy({left:d*400});document.querySelector('.rv-prev').onclick=()=>s(-1);document.querySelector('.rv-next').onclick=()=>s(1)}
+{const t=document.querySelector('.rv-track'),run=t.querySelector('.rv-run'),list=run.querySelector('.rv-list');
+const moving=!matchMedia('(prefers-reduced-motion: reduce)').matches;let paused=false,resume=0,half=0,last=0;
+if(moving){const c=list.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('a,button').forEach(e=>e.tabIndex=-1);list.style.paddingRight='20px';c.style.paddingRight='20px';run.appendChild(c);t.style.scrollSnapType='none';t.style.scrollBehavior='auto';half=list.offsetWidth+20;addEventListener('resize',()=>{half=list.offsetWidth+20})}
+const hold=ms=>{paused=true;clearTimeout(resume);if(ms)resume=setTimeout(()=>paused=false,ms)};
+t.addEventListener('mouseenter',()=>hold());t.addEventListener('mouseleave',()=>hold(400));t.addEventListener('focusin',()=>hold());t.addEventListener('focusout',()=>hold(1500));t.addEventListener('touchstart',()=>hold(),{passive:true});t.addEventListener('touchend',()=>hold(3000),{passive:true});
+const s=d=>{hold(4000);t.scrollTo({left:t.scrollLeft+d*400,behavior:'smooth'})};document.querySelector('.rv-prev').onclick=()=>s(-1);document.querySelector('.rv-next').onclick=()=>s(1);
+if(moving){const step=ts=>{const dt=last?Math.min(ts-last,50):0;last=ts;if(!paused&&!document.hidden){if(Math.abs(t.scrollLeft-pos)>2)pos=t.scrollLeft;pos+=dt*0.04;if(pos>=half)pos-=half;t.scrollLeft=pos}else{pos=t.scrollLeft;if(pos>=half){pos-=half;t.scrollLeft=pos}}requestAnimationFrame(step)};let pos=t.scrollLeft;requestAnimationFrame(step)}}
 (()=>{const els=document.querySelectorAll('.cu');if(!els.length||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
 const fmt=(v,d)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 els.forEach(e=>{const to=+e.dataset.to,d=+(e.dataset.dec||0);e.textContent=fmt(0,d);
