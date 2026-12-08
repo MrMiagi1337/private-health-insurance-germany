@@ -25,9 +25,9 @@ const { source = 'phig-free-consultation', status = '' } = Astro.props;
     <h2 tabindex="-1">What is your gross salary per year?</h2>
     <p class="lf-sub">Employees can choose private health insurance above &euro;84,150 a year (2027).</p>
     <div class="lf-opts">
-      <button type="button" class="lf-opt" data-v="above">Above &euro;84,150</button>
-      <button type="button" class="lf-opt" data-v="mid">&euro;70,000 to &euro;84,150</button>
-      <button type="button" class="lf-opt" data-v="below">Below &euro;70,000</button>
+      <button type="button" class="lf-opt" data-v="below">Below &euro;84,150</button>
+      <button type="button" class="lf-opt" data-v="above">&euro;84,150 to &euro;100,000</button>
+      <button type="button" class="lf-opt" data-v="above100">Above &euro;100,000</button>
     </div>
   </div>
 
@@ -113,8 +113,8 @@ const { source = 'phig-free-consultation', status = '' } = Astro.props;
     const q = new URLSearchParams(location.search);
     const S = (n: string) => root.querySelector<HTMLElement>(`[data-s="${n}"]`)!;
     const STATUS_LABEL: Record<string, string> = { employee: 'Employee', 'self-employed': 'Self-employed', 'civil-servant': 'Civil servant', student: 'Student', other: 'Other' };
-    const INCOME = ['above', 'mid', 'below'], AGE = ['u30', '30-39', '40-45', '46-54', '55p'];
-    const INCOME_LABEL: Record<string, string> = { above: 'above-84150', mid: '70000-84150', below: 'below-70000' };
+    const INCOME = ['above100', 'above', 'below'], AGE = ['u30', '30-39', '40-45', '46-54', '55p'];
+    const INCOME_LABEL: Record<string, string> = { above100: 'above-100000', above: '84150-100000', below: 'below-84150' };
     const pick = (v: string | null | undefined, list: string[]) => (v && list.includes(v) ? v : '');
     const src = root.dataset.source || 'phig-free-consultation';
     const st: { status: string; income: string; age: string } = {
@@ -136,10 +136,10 @@ const { source = 'phig-free-consultation', status = '' } = Astro.props;
       return 'contact';
     };
     const tier = () => {
-      const eligible = st.status === 'self-employed' || st.status === 'civil-servant' || (st.status === 'employee' && st.income === 'above');
+      const eligible = st.status === 'self-employed' || st.status === 'civil-servant' || (st.status === 'employee' && (st.income === 'above' || st.income === 'above100'));
       const young = ['u30', '30-39', '40-45'].includes(st.age);
       if (eligible) return young ? 'A' : 'B';
-      if ((st.status === 'employee' && st.income === 'mid') || st.status === 'student') return 'B';
+      if (st.status === 'student') return 'B';
       return 'C';
     };
     const show = (name: string, user: boolean) => {
