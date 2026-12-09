@@ -224,8 +224,11 @@ const { source = 'phig-free-consultation', status = '' } = Astro.props;
       try {
         const res = await fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
         if (!res.ok) throw new Error(String(res.status));
-        push({ event: 'lead_submit', status: st.status, income: st.income || 'n/a', age: st.age, tier: t, source: src });
-        setTimeout(() => { location.href = `/thank-you?g=${t}`; }, 250);
+        // Wait for GTM to flush the event (eventCallback), with a fallback timeout.
+        let redirected = false;
+        const redirect = () => { if (redirected) return; redirected = true; location.href = `/thank-you?g=${t}`; };
+        push({ event: 'lead_submit', status: st.status, income: st.income || 'n/a', age: st.age, tier: t, source: src, eventCallback: redirect, eventTimeout: 1500 });
+        setTimeout(redirect, w.google_tag_manager ? 1800 : 250);
       } catch {
         ferr.textContent = 'Sorry, we could not send your request. Your details are still here, please try again in a moment.';
         ferr.hidden = false; btn.disabled = false;
