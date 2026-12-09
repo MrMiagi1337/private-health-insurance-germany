@@ -273,6 +273,12 @@ footer{background:var(--warm);padding:72px 0 36px;font-size:15px}
   .burger{display:block}
   .hero{padding-top:40px}
   .hero-grid{grid-template-columns:1fr;gap:40px}
+  .hero-grid > div:first-child{text-align:center}
+  .hero .lede{margin-left:auto;margin-right:auto;text-wrap:balance}
+  .hero .checks{width:fit-content;max-width:100%;margin-left:auto;margin-right:auto;text-align:left}
+  .hero .cta-row{justify-content:center}
+  .hero .cta-row .btn{width:100%;justify-content:center}
+  .hero-note{text-wrap:balance}
   .hero-vis{padding:0 0 30px;margin:0 8px}
   .float.q{left:-8px;max-width:260px}
   .float.free{right:-8px;top:20px}
