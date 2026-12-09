@@ -1,0 +1,84 @@
+---
+// Cookie banner (Google Consent Mode v2). Renders nothing without PUBLIC_GTM_ID.
+const id = (import.meta.env.PUBLIC_GTM_ID || '').trim();
+---
+{id && (
+  <>
+    <noscript><iframe src={`https://www.googletagmanager.com/ns.html?id=${id}`} height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+    <div class="cmp" id="cmp" role="dialog" aria-modal="false" aria-labelledby="cmp-t" hidden>
+      <div class="cmp-in">
+        <div class="cmp-txt">
+          <b id="cmp-t">Cookies on this site</b>
+          <p>We use analytics and marketing cookies to see which pages help and to measure our ads. You decide. Details in our <a href="/privacy">privacy policy</a>.</p>
+          <div class="cmp-opts" id="cmp-opts" hidden>
+            <label><input type="checkbox" checked disabled /> Necessary (always on)</label>
+            <label><input type="checkbox" id="cmp-an" /> Analytics</label>
+            <label><input type="checkbox" id="cmp-mk" /> Marketing</label>
+          </div>
+        </div>
+        <div class="cmp-btns">
+          <button type="button" class="btn sm" id="cmp-acc">Accept all</button>
+          <button type="button" class="btn sm" id="cmp-rej">Reject all</button>
+          <button type="button" class="cmp-set" id="cmp-set" aria-expanded="false">Settings</button>
+          <button type="button" class="btn sm ghost" id="cmp-save" hidden>Save choice</button>
+        </div>
+      </div>
+    </div>
+    <style is:global>
+      .cmp{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:2px solid var(--teal);box-shadow:0 -6px 24px rgba(16,32,30,.12);font-family:var(--f);color:var(--ink)}
+      .cmp[hidden]{display:none}
+      .cmp-in{display:flex;gap:24px;align-items:center;justify-content:space-between;padding:16px 24px;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+      .cmp-txt{flex:1;min-width:0}
+      .cmp-txt b{font-size:16px;color:var(--teal)}
+      .cmp-txt p{margin:4px 0 0;font-size:14.5px;line-height:1.45;color:var(--ink)}
+      .cmp-txt a{color:var(--teal);text-decoration:underline}
+      .cmp-opts{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:10px;font-size:14.5px}
+      .cmp-opts label{display:flex;align-items:center;gap:8px}
+      .cmp-opts input{width:18px;height:18px;accent-color:var(--teal)}
+      .cmp-btns{display:flex;gap:10px;align-items:center;flex-shrink:0}
+      .cmp-btns .btn{justify-content:center;white-space:nowrap}
+      .cmp-btns .btn[hidden],.cmp-set[hidden]{display:none}
+      .cmp-set{background:none;border:0;color:var(--teal);font:600 14.5px var(--f);text-decoration:underline;cursor:pointer;padding:8px}
+      .cookie-settings-link{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;cursor:pointer;text-align:left}
+      .foot .cookie-settings-link{color:var(--muted)}
+      .foot .cookie-settings-link:hover{color:var(--teal);text-decoration:none}
+      .cookie-settings-link:hover{text-decoration:underline}
+      @media(max-width:767px){
+        .cmp{max-height:35vh;overflow-y:auto}
+        .cmp-in{flex-direction:column;align-items:stretch;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom))}
+        .cmp-txt b{font-size:15px}
+        .cmp-txt p{font-size:13.5px;line-height:1.35}
+        .cmp-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+        .cmp-btns .btn{padding:11px 8px;font-size:15px}
+        .cmp-set{grid-column:1/-1;padding:2px;font-size:13.5px}
+        .cmp-btns .btn.ghost{grid-column:1/-1}
+      }
+    </style>
+    <script is:inline>
+      (function(){
+        var K='phig_consent_v1',bar=document.getElementById('cmp');if(!bar)return;
+        var an=document.getElementById('cmp-an'),mk=document.getElementById('cmp-mk'),opts=document.getElementById('cmp-opts'),
+            set=document.getElementById('cmp-set'),save=document.getElementById('cmp-save'),root=document.documentElement;
+        function gt(){window.dataLayer=window.dataLayer||[];window.dataLayer.push(arguments)}
+        function stored(){try{var c=JSON.parse(localStorage.getItem(K)||'null');return c&&c.v===1?c:null}catch(e){return null}}
+        function height(){root.style.setProperty('--cookie-bar-h',bar.hidden?'0px':bar.offsetHeight+'px')}
+        function open(){var c=stored();an.checked=!!(c&&c.analytics);mk.checked=!!(c&&c.marketing);bar.hidden=false;height()}
+        function close(){bar.hidden=true;height()}
+        function apply(a,m){
+          try{localStorage.setItem(K,JSON.stringify({v:1,analytics:a,marketing:m,ts:Date.now()}))}catch(e){}
+          var g=function(x){return x?'granted':'denied'};
+          gt('consent','update',{analytics_storage:g(a),ad_storage:g(m),ad_user_data:g(m),ad_personalization:g(m)});
+          window.dataLayer.push({event:'cookie_consent_update'});
+          close();
+        }
+        document.getElementById('cmp-acc').addEventListener('click',function(){apply(true,true)});
+        document.getElementById('cmp-rej').addEventListener('click',function(){apply(false,false)});
+        save.addEventListener('click',function(){apply(an.checked,mk.checked)});
+        set.addEventListener('click',function(){var o=opts.hidden;opts.hidden=!o;save.hidden=!o;set.setAttribute('aria-expanded',o);height()});
+        document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-cookie-settings]');if(t){e.preventDefault();opts.hidden=false;save.hidden=false;set.setAttribute('aria-expanded','true');open()}});
+        window.addEventListener('resize',height);
+        if(!stored())open();
+      })();
+    </script>
+  </>
+)}

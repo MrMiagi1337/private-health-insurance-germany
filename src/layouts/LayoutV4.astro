@@ -1,6 +1,8 @@
 ---
 import '../styles/v4.css';
 import '../styles/v4-page.css';
+import GtmHead from '../components/v4/GtmHead.astro';
+import CookieConsent from '../components/v4/CookieConsent.astro';
 
 interface Props {
   title: string;
@@ -18,6 +20,7 @@ const {
   noindex = false,
 } = Astro.props;
 
+const gtmOn = !!(import.meta.env.PUBLIC_GTM_ID || '').trim();
 const logo = (s: number) => `<img src="/favicon.svg" width="${s}" height="${s}" alt="" aria-hidden="true" style="border-radius:22%;display:block" />`;
 ---
 <!doctype html>
@@ -40,6 +43,7 @@ const logo = (s: number) => `<img src="/favicon.svg" width="${s}" height="${s}" 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <GtmHead />
   <script type="application/ld+json" is:inline>
     {"@context":"https://schema.org","@graph":[
       {"@type":"WebSite","name":"Private Health Insurance Germany","url":"https://private-health-insurance-germany.com","inLanguage":"en"},
@@ -48,6 +52,7 @@ const logo = (s: number) => `<img src="/favicon.svg" width="${s}" height="${s}" 
   </script>
 </head>
 <body>
+  <CookieConsent />
   <div class="topbar"><div class="wrap">
     <span><b>Our whole service is free.</b> <span class="hide-m">Advice, comparison, application and paperwork.</span></span>
     <span class="hide-m">Licensed brokers &sect; 34d GewO &middot; Advice in English</span>
@@ -79,7 +84,7 @@ const logo = (s: number) => `<img src="/favicon.svg" width="${s}" height="${s}" 
         <div><a class="logo" href="/"><Fragment set:html={logo(32)} /><span>Private Health Insurance<small>Germany</small></span></a><p>Independent advice in English for expats, employees, freelancers, students and families.</p></div>
         <div><h4>Explore</h4><ul><li><a href="/#who">Who it's for</a></li><li><a href="/#costs-calculator">Costs</a></li><li><a href="/guides">Guides</a></li><li><a href="/health-insurance-companies-germany">Insurers</a></li><li><a href="/private-health-insurance-eligibility">Eligibility Check</a></li><li><a href="/private-vs-public-health-insurance-germany">Private vs public</a></li><li><a href="/switching-from-public-to-private-health-insurance">Switching to private</a></li><li><a href="/best-health-insurance-germany">Best health insurance</a></li><li><a href="/glossary">Glossary</a></li></ul></div>
         <div><h4>Company</h4><ul><li><a href="/free-consultation">Free consultation</a></li><li><a href="/insurance-broker-germany">About</a></li><li><a href="/insurance-broker-germany#how-we-get-paid">How we get paid</a></li><li><a href="/insurance-broker-germany#editorial-standards">Editorial standards</a></li></ul></div>
-        <div><h4>Legal</h4><ul><li><a href="/imprint">Imprint</a></li><li><a href="/privacy">Privacy</a></li></ul></div>
+        <div><h4>Legal</h4><ul><li><a href="/imprint">Imprint</a></li><li><a href="/privacy">Privacy</a></li>{gtmOn && <li><button type="button" class="cookie-settings-link" data-cookie-settings>Cookie settings</button></li>}</ul></div>
       </div>
       <div class="legal"><span>&copy; 2026 Private Health Insurance Germany</span><span>Licensed brokers, &sect; 34d GewO</span></div>
     </div>

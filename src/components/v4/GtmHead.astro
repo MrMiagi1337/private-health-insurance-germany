@@ -1,0 +1,17 @@
+---
+// Consent Mode v2 defaults (denied) + Google Tag Manager. Renders nothing without PUBLIC_GTM_ID.
+const id = (import.meta.env.PUBLIC_GTM_ID || '').trim();
+---
+{id && (
+  <>
+    <script is:inline>{`
+window.dataLayer=window.dataLayer||[];
+function gtag(){dataLayer.push(arguments)}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});
+gtag('set','ads_data_redaction',true);
+try{var c=JSON.parse(localStorage.getItem('phig_consent_v1')||'null');
+if(c&&c.v===1){gtag('consent','update',{analytics_storage:c.analytics?'granted':'denied',ad_storage:c.marketing?'granted':'denied',ad_user_data:c.marketing?'granted':'denied',ad_personalization:c.marketing?'granted':'denied'})}}catch(e){}
+`}</script>
+    <script is:inline set:html={`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','${id}');`} />
+  </>
+)}
