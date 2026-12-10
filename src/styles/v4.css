@@ -204,6 +204,8 @@ input[type=range]{width:100%;accent-color:var(--teal);margin-top:6px;height:24px
 .rv-list{list-style:none;display:flex;gap:20px}
 .rv{flex:0 0 380px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;display:flex;scroll-snap-align:start}
 @media (prefers-reduced-motion:no-preference){.rv-track{scroll-behavior:smooth}}
+.rv-track.rv-auto{overflow:hidden;scroll-snap-type:none;scroll-behavior:auto;touch-action:pan-y}
+.rv-auto .rv-run{will-change:transform}
 .rv blockquote{display:flex;flex-direction:column;gap:12px;width:100%}
 .rv-src{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--muted)}
 .rv-src svg{width:18px;height:18px;color:#0A66C2}
