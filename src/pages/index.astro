@@ -402,14 +402,34 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
     els.forEach(function(e){io.observe(e)});
   }else els.forEach(function(e){e.classList.add('in')});
 })();
-document.querySelectorAll('.rv-body').forEach(d=>{d.classList.add('clamp');if(d.scrollHeight<=d.clientHeight+2){d.classList.remove('clamp');return}const m=document.createElement('button');m.type='button';m.className='rv-more';m.textContent='Read more';m.setAttribute('aria-expanded','false');m.onclick=()=>{const o=d.classList.toggle('clamp');m.textContent=o?'Read more':'Show less';m.setAttribute('aria-expanded',String(!o))};d.after(m)});
 {const t=document.querySelector('.rv-track'),run=t.querySelector('.rv-run'),list=run.querySelector('.rv-list');
-const moving=!matchMedia('(prefers-reduced-motion: reduce)').matches;let paused=false,resume=0,half=0,last=0;
-if(moving){const c=list.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('a,button').forEach(e=>e.tabIndex=-1);list.style.paddingRight='20px';c.style.paddingRight='20px';run.appendChild(c);t.style.scrollSnapType='none';t.style.scrollBehavior='auto';half=list.offsetWidth+20;addEventListener('resize',()=>{half=list.offsetWidth+20})}
-const hold=ms=>{paused=true;clearTimeout(resume);if(ms)resume=setTimeout(()=>paused=false,ms)};
-t.addEventListener('mouseenter',()=>hold());t.addEventListener('mouseleave',()=>hold(400));t.addEventListener('focusin',()=>hold());t.addEventListener('focusout',()=>hold(1500));t.addEventListener('touchstart',()=>hold(),{passive:true});t.addEventListener('touchend',()=>hold(3000),{passive:true});
-const s=d=>{hold(4000);const c=list.firstElementChild,st=c?c.offsetWidth+20:400;t.scrollTo({left:Math.max(0,Math.round(t.scrollLeft/st+d)*st),behavior:'smooth'})};document.querySelector('.rv-prev').onclick=()=>s(-1);document.querySelector('.rv-next').onclick=()=>s(1);
-if(moving){const step=ts=>{const dt=last?Math.min(ts-last,50):0;last=ts;if(!paused&&!document.hidden){if(Math.abs(t.scrollLeft-pos)>2)pos=t.scrollLeft;pos+=dt*0.04;if(pos>=half)pos-=half;t.scrollLeft=pos}else{pos=t.scrollLeft;if(pos>=half){pos-=half;t.scrollLeft=pos}}requestAnimationFrame(step)};let pos=t.scrollLeft;requestAnimationFrame(step)}}
+list.querySelectorAll('.rv-body').forEach(d=>{d.classList.add('clamp');if(d.scrollHeight<=d.clientHeight+2){d.classList.remove('clamp');return}const m=document.createElement('button');m.type='button';m.className='rv-more';m.textContent='Read more';m.setAttribute('aria-expanded','false');d.after(m)});
+// Read more per Delegation: gilt auch fuer die geklonten Karten im Endlosband
+let open=0;
+t.addEventListener('click',e=>{const m=e.target.closest('.rv-more');if(!m)return;const d=m.previousElementSibling,o=!d.classList.toggle('clamp');m.textContent=o?'Show less':'Read more';m.setAttribute('aria-expanded',String(o));open+=o?1:-1;sync()});
+const moving=!matchMedia('(prefers-reduced-motion: reduce)').matches;let paused=false,resume=0,sync=()=>{};
+const hold=ms=>{paused=true;clearTimeout(resume);if(ms)resume=setTimeout(()=>{paused=false;sync()},ms);sync()};
+const stepW=()=>{const c=list.firstElementChild;return c?c.offsetWidth+20:400};
+t.addEventListener('mouseenter',()=>hold());t.addEventListener('mouseleave',()=>hold(400));t.addEventListener('focusin',()=>hold());t.addEventListener('focusout',()=>hold(1500));
+if(!moving){const s=d=>{const st=stepW();t.scrollTo({left:Math.max(0,Math.round(t.scrollLeft/st+d)*st),behavior:'smooth'})};document.querySelector('.rv-prev').onclick=()=>s(-1);document.querySelector('.rv-next').onclick=()=>s(1)}
+else{
+  // Endlosband als Browser-Animation (Web Animations API, laeuft auf dem Compositor): bleibt fluessig, auch wenn GTM/Cookie-Skripte rechnen
+  const c=list.cloneNode(true);c.setAttribute('aria-hidden','true');c.querySelectorAll('a,button').forEach(e=>e.tabIndex=-1);list.style.paddingRight='20px';c.style.paddingRight='20px';run.appendChild(c);t.classList.add('rv-auto');
+  const rate=.04;let half=1,anim=null,drag=null,tween=0;
+  const getX=()=>anim?(((anim.currentTime||0)*rate)%half):0;
+  const setX=v=>{anim.currentTime=(((v%half)+half)%half)/rate};
+  sync=()=>{if(!anim)return;const stop=paused||open>0||drag||tween;if(stop&&anim.playState==='running')anim.pause();else if(!stop&&anim.playState==='paused')anim.play()};
+  const build=()=>{const x=getX();if(anim)anim.cancel();half=(c.offsetLeft-list.offsetLeft)||1;anim=run.animate([{transform:'translate3d(0,0,0)'},{transform:'translate3d('+(-half)+'px,0,0)'}],{duration:half/rate,iterations:Infinity});setX(x);sync()};
+  build();let rt=0;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(build,150)});
+  const s=d=>{hold(4000);cancelAnimationFrame(tween);const st=stepW(),from=getX(),to=(Math.round(from/st)+d)*st,t0=performance.now(),D=450;
+    const f=ts=>{const k=Math.min(1,(ts-t0)/D);setX(from+(to-from)*(1-Math.pow(1-k,3)));if(k<1)tween=requestAnimationFrame(f);else{tween=0;sync()}};tween=requestAnimationFrame(f);sync()};
+  document.querySelector('.rv-prev').onclick=()=>s(-1);document.querySelector('.rv-next').onclick=()=>s(1);
+  // Tastatur-Fokus scrollt den Container: in Versatz umrechnen
+  t.addEventListener('scroll',()=>{if(t.scrollLeft){setX(getX()+t.scrollLeft);t.scrollLeft=0}});
+  t.addEventListener('wheel',e=>{if(Math.abs(e.deltaX)>Math.abs(e.deltaY)){e.preventDefault();hold(1500);setX(getX()+e.deltaX)}},{passive:false});
+  t.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse')return;drag={id:e.pointerId,x0:e.clientX,start:getX()};hold()});
+  t.addEventListener('pointermove',e=>{if(drag&&e.pointerId===drag.id)setX(drag.start-(e.clientX-drag.x0))});
+  const end=e=>{if(drag&&e.pointerId===drag.id){drag=null;hold(3000)}};t.addEventListener('pointerup',end);t.addEventListener('pointercancel',end)}}
 (()=>{const els=document.querySelectorAll('.cu');if(!els.length||matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
 const fmt=(v,d)=>v.toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 els.forEach(e=>{const to=+e.dataset.to,d=+(e.dataset.dec||0);e.textContent=fmt(0,d);
