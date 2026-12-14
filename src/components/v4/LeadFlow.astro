@@ -116,7 +116,8 @@ const { source = 'phig-free-consultation', status = '' } = Astro.props;
     const INCOME = ['above100', 'above', 'below'], AGE = ['u30', '30-39', '40-45', '46-54', '55p'];
     const INCOME_LABEL: Record<string, string> = { above100: 'above-100000', above: '84150-100000', below: 'below-84150' };
     const pick = (v: string | null | undefined, list: string[]) => (v && list.includes(v) ? v : '');
-    const src = root.dataset.source || 'phig-free-consultation';
+    const ins = q.get('insurer') || '';
+    const src = /^[a-z0-9-]{2,40}$/.test(ins) ? `phig-insurer-${ins}` : root.dataset.source || 'phig-free-consultation';
     const st: { status: string; income: string; age: string } = {
       status: pick(q.get('status') || root.dataset.status, Object.keys(STATUS_LABEL)),
       income: pick(q.get('income'), INCOME),

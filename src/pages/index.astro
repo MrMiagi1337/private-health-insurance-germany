@@ -48,10 +48,10 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
       <div class="elig" id="elig">
         <div class="elig-side">
           <div><span class="tag">Eligibility Check</span><h2>Can you get private health insurance?</h2></div>
-          <p>Two questions, 20 seconds. No sign-up.</p>
+          <p>20 seconds. No sign-up.</p>
         </div>
         <div class="elig-main">
-          <div class="elig-top"><span id="elig-step">Question 1 of 2</span><span><button type="button" class="elig-back" id="elig-back" hidden>&larr; Back</button><button type="button" class="elig-again" id="elig-again" hidden>Start again</button></span></div>
+          <div class="elig-top"><span id="elig-step">Question 1</span><span><button type="button" class="elig-back" id="elig-back" hidden>&larr; Back</button><button type="button" class="elig-again" id="elig-again" hidden>Start again</button></span></div>
           <div class="estep" data-s="1">
             <h3 tabindex="-1">What's your situation?</h3>
             <div class="opts">
@@ -203,11 +203,11 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
 
 <section class="sec warm" id="costs-numbers">
   <div class="wrap">
-    <div class="sec-head reveal"><h2>Three numbers that <span class="acc">decide it</span></h2></div>
+    <div class="sec-head reveal"><h2>Three numbers that <span class="acc" style="color:var(--yellow)">decide it</span></h2></div>
     <div class="nums reveal">
       <div class="num"><span class="k">Income threshold 2027</span><div class="big">&euro;<span class="cu" data-to="84150">84,150</span></div><p>Employees earning more than this a year can choose private health insurance.</p></div>
       <div class="num"><span class="k">Contribution ceiling 2027</span><div class="big">&euro;<span class="cu" data-to="6375">6,375</span></div><p>Monthly income up to which public health insurance charges contributions.</p></div>
-      <div class="num"><span class="k">What you pay us</span><div class="big">&euro;0</div><p>For our whole service: advice, comparison, application and paperwork.</p></div>
+      <div class="num"><span class="k">What you pay us</span><div class="big" style="color:var(--yellow)">&euro;0</div><p>For our whole service: advice, comparison, application and paperwork.</p></div>
     </div>
   </div>
 </section>
@@ -220,7 +220,7 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
     <div class="sec-head reveal"><span class="tag">English-speaking concierge</span><h2 style="margin-top:16px">Still here <span class="acc">after you sign</span></h2><p>Signing is not the end of it. You keep the broker who arranged your private health insurance.</p></div>
     <div class="comp">
       <div class="comp-row reveal"><div class="ph"><img src="/images/photos/nb-man-sofa.webp" alt="Man reading a message from his insurer on his phone" loading="lazy"></div><div><h3>German letters, explained in English</h3><p>A letter from your insurer arrives and you are not sure what it wants. Send it to us and we tell you what it means and what to do.</p></div></div>
-      <div class="comp-row reveal"><div class="ph"><img src="/images/photos/row-man-homeoffice.webp" alt="Man on a phone call in his home office" loading="lazy"></div><div><h3>Claims and doctors&rsquo; invoices</h3><p>With private health insurance you often pay the doctor first and claim it back. We help when a claim gets stuck.</p><p class="comp-q">&ldquo;Great service end to end from upfront selection and switching to on-going day to day support.&rdquo;<small>Anish P., on LinkedIn, August 2024</small></p></div></div>
+      <div class="comp-row reveal"><div class="ph"><img src="/images/photos/row-man-homeoffice.webp" alt="Man on a phone call in his home office" loading="lazy"></div><div><h3>Ongoing English support from a real person</h3><p>After you sign, you have your own dedicated contact who knows you and your plan. Whatever comes up, you ask the same person, in English.</p><p class="comp-q">&ldquo;Great service end to end from upfront selection and switching to on-going day to day support.&rdquo;<small>Anish P., on LinkedIn, August 2024</small></p></div></div>
       <div class="comp-row reveal"><div class="ph"><img src="/images/photos/row-couple-balcony.webp" alt="Couple on their balcony looking at a tablet" loading="lazy"></div><div><h3>Changes when your life changes</h3><p>You marry, have a child or change jobs. We check what that means for your plan and handle the paperwork.</p></div></div>
     </div>
   </div>
@@ -368,7 +368,7 @@ import BrokerCost from '../components/v4/BrokerCost.astro';
     function show(k,focus){
       Object.keys(steps).forEach(function(x){steps[x].hidden=(x!==k)});
       back.hidden=(k==='1');again.hidden=(k!=='r');
-      stepL.innerHTML=k==='r'?'Your result':'Question '+k+' of '+(st==='emp'?2:1);
+      stepL.innerHTML=k==='r'?'Your result':'Question '+k;
       if(focus){var h=steps[k].querySelector('h2,h3');if(h)h.focus({preventScroll:true})}
     }
     function result(key){

@@ -1,0 +1,85 @@
+---
+// Eligibility Check for insurer pages: same card as on the homepage (styles in v4.css), result leads into /free-consultation with answers + insurer prefilled.
+import { topInsurers } from '../../data/top-insurers';
+interface Props { insurer: string; slug: string; }
+const { insurer, slug } = Astro.props;
+const rest = topInsurers.filter((i) => i.slug !== slug).map((i) => i.name);
+const vs = `${rest.slice(0, -1).join(', ')} and ${rest.at(-1)}`;
+const short = insurer.replace(/\s*\(.*\)$/, '');
+---
+<div class="elig-band elig-sub">
+  <div class="wrap">
+    <div class="elig" data-elig data-slug={slug} data-insurer={short} data-vs={vs}>
+      <div class="elig-side">
+        <div><span class="tag">Eligibility Check</span><h2>Which private health insurance is right for me?</h2></div>
+        <p>20 seconds. No sign-up. Free.</p>
+      </div>
+      <div class="elig-main">
+        <div class="elig-top"><span data-label>Question 1</span><span><button type="button" class="elig-back" data-back hidden>&larr; Back</button></span></div>
+        <div class="estep" data-s="1">
+          <h3 tabindex="-1">What's your situation?</h3>
+          <div class="opts">
+            <button type="button" class="opt" data-a="employee">Employee</button>
+            <button type="button" class="opt" data-a="self-employed">Self-employed or freelancer</button>
+            <button type="button" class="opt" data-a="student">Student</button>
+          </div>
+        </div>
+        <div class="estep" data-s="2" hidden>
+          <h3 tabindex="-1">What is your gross salary per year?</h3>
+          <p class="q-sub">&euro;84,150 is the 2027 threshold for employees.</p>
+          <div class="opts">
+            <button type="button" class="opt" data-a="below">Below &euro;84,150</button>
+            <button type="button" class="opt" data-a="above">&euro;84,150 to &euro;100,000</button>
+            <button type="button" class="opt" data-a="above100">Above &euro;100,000</button>
+          </div>
+        </div>
+        <div class="estep" data-s="r" hidden aria-live="polite">
+          <h3 data-rh tabindex="-1"></h3>
+          <p class="res-text" data-rp></p>
+          <div class="res-actions"><a class="btn" data-cta href={`/free-consultation?insurer=${slug}`}></a><a class="l" href="/private-health-insurance-calculator">See what it would cost</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  .elig-sub{margin-top:0;padding:8px 0 12px}
+  .elig-sub::after{display:none}
+</style>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-elig]').forEach((root) => {
+    const $ = <T extends HTMLElement>(s: string) => root.querySelector<T>(s)!;
+    const name = root.dataset.insurer!, vs = root.dataset.vs!, slug = root.dataset.slug!, source = `phig-insurer-${slug}`;
+    const push = (o: object) => { const w = window as any; (w.dataLayer = w.dataLayer || []).push(o); };
+    const R: Record<string, [string, string]> = {
+      above: ['Private health insurance is open to you.', `Above €84,150 a year (2027 threshold) you can leave public insurance, and your employer pays up to half of the premium. Next step: check whether ${name} would accept you and how it compares with ${vs}.`],
+      below: ['Not open to you yet.', 'Employees need a salary above €84,150 in 2027 to choose private health insurance. Below that, you stay in public health insurance for now.'],
+      'self-employed': ['Private health insurance is open to you, at any income.', `Next step: check whether ${name} would accept you and how it compares with ${vs}.`],
+      student: ['You can choose, once.', 'At the start of your studies you can opt out of public student insurance. That decision holds for your whole studies, so check it first.'],
+    };
+    let status = '';
+    const show = (k: string, focus = true) => {
+      root.querySelectorAll<HTMLElement>('.estep').forEach((e) => { e.hidden = e.dataset.s !== k; });
+      $('[data-back]').hidden = k === '1';
+      $('[data-label]').textContent = k === 'r' ? 'Your result' : `Question ${k}`;
+      if (focus) $(`.estep[data-s="${k}"] h3`).focus({ preventScroll: true });
+    };
+    const result = (key: string, income = '') => {
+      const [h, p] = R[key === 'above100' ? 'above' : key];
+      $('[data-rh]').textContent = h; $('[data-rp]').textContent = p;
+      const cta = $<HTMLAnchorElement>('[data-cta]');
+      if (key === 'below') { cta.href = '/private-health-insurance-salary-threshold'; cta.textContent = 'See the salary threshold →'; }
+      else { cta.href = `/free-consultation?status=${status}${income ? `&income=${income}` : ''}&insurer=${slug}`; cta.textContent = `Compare ${name} for me, free →`; }
+      push({ event: 'eligcheck_result', status, income: income || 'n/a', source });
+      show('r');
+    };
+    root.querySelectorAll<HTMLButtonElement>('.opt').forEach((b) => b.addEventListener('click', () => {
+      const a = b.dataset.a!;
+      if (b.closest<HTMLElement>('.estep')!.dataset.s === '1') {
+        status = a; push({ event: 'eligcheck_start', status, source });
+        if (a === 'employee') show('2'); else result(a);
+      } else result(a, a);
+    }));
+    $('[data-back]').addEventListener('click', () => show('1'));
+  });
+</script>

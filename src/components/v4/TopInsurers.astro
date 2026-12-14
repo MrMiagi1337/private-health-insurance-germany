@@ -1,0 +1,36 @@
+---
+// Compact row of the insurers we recommend most often, shown under the quiz on insurer pages. The current insurer is left out.
+import { topInsurers } from '../../data/top-insurers';
+interface Props { current: string; name: string; }
+const { current, name } = Astro.props;
+const list = topInsurers.filter((i) => i.slug !== current);
+const isTop = list.length < topInsurers.length;
+---
+<section class="ti">
+  <div class="wrap">
+    <h2>{isTop ? `Compare ${name} with the others we recommend most often` : `Compare ${name} with the six insurers we recommend most often`}</h2>
+    <ul style={`--n:${list.length === 6 ? 3 : list.length}`}>
+      {list.map((i) => (
+        <li><a href={`/health-insurance-companies-germany/${i.slug}`}>
+          <span class="ti-logo">{i.logo ? <img src={i.logo} alt={i.name} width="120" height="40" loading="lazy" decoding="async" /> : i.name}</span>
+          <span class="ti-fit">{i.fit}</span>
+          <span class="ti-more">{i.name} profile <span aria-hidden="true">&rarr;</span></span>
+        </a></li>
+      ))}
+    </ul>
+  </div>
+</section>
+<style>
+  .ti{padding:28px 0 8px}
+  .ti h2{font-size:24px;line-height:30px;margin:0 0 16px}
+  .ti ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:12px}
+  .ti li{display:flex}
+  .ti a{flex:1;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;text-decoration:none;color:var(--ink)}
+  .ti a:hover{border-color:var(--teal)}
+  .ti-logo{height:40px;display:flex;align-items:center;font-weight:900;font-size:20px;color:var(--teal)}
+  .ti-logo img{max-width:120px;max-height:40px;width:auto;height:auto;object-fit:contain}
+  .ti-fit{font-size:14.5px;line-height:21px;flex:1}
+  .ti-more{font-size:14.5px;font-weight:800;color:var(--teal)}
+  @media (max-width:1000px){.ti ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:560px){.ti ul{grid-template-columns:1fr}.ti a{gap:8px;padding:16px}}
+</style>

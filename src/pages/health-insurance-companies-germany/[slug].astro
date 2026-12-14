@@ -4,6 +4,8 @@ import LayoutV4 from '../../layouts/LayoutV4.astro';
 import PageHero from '../../components/v4/PageHero.astro';
 import Article from '../../components/v4/Article.astro';
 import KeyFacts from '../../components/v4/KeyFacts.astro';
+import EligCheck from '../../components/v4/EligCheck.astro';
+import TopInsurers from '../../components/v4/TopInsurers.astro';
 import Faq from '../../components/v4/Faq.astro';
 import ConsultBlock from '../../components/v4/ConsultBlock.astro';
 import ReviewSources from '../../components/v4/ReviewSources.astro';
@@ -17,7 +19,7 @@ const base = '/health-insurance-companies-germany';
 const url = `https://private-health-insurance-germany.com${base}/${p.slug}`;
 const toc = [...p.sections.map((s) => ({ id: s.id, label: s.h })), { id: 'faq', label: 'FAQ' }];
 const others = insurerProfiles.filter((o) => o.slug !== p.slug);
-const REVIEWED = '2026-12-07';
+const REVIEWED = p.checked ?? '2026-12-07';
 ---
 <LayoutV4 title={p.title} description={p.description} canonicalUrl={url}>
   <PageHero
@@ -26,6 +28,9 @@ const REVIEWED = '2026-12-07';
     primary={{ label: `Compare ${p.name} for me, free`, href: `/free-consultation?insurer=${p.slug}` }}
     secondary={{ label: 'All insurers', href: base }}
   >{p.name} private health insurance</PageHero>
+
+  <EligCheck insurer={p.name} slug={p.slug} />
+  <TopInsurers current={p.slug} name={p.name.replace(/\s*\(.*\)$/, '')} />
 
   <Article toc={toc}>
     <div class="ip-top">
@@ -49,7 +54,7 @@ const REVIEWED = '2026-12-07';
     {p.sections.map((s) => (<Fragment><h2 id={s.id}>{s.h}</h2><Fragment set:html={s.html} /></Fragment>))}
     <div class="ip-suits"><b>Tends to suit</b><p>{p.suits}</p></div>
     <div class="ip-oth">
-      <b>Other insurers we compare</b>
+      <b>Other private health insurers</b>
       <div>{others.map((o) => <a href={`${base}/${o.slug}`}>{o.name}</a>)}</div>
     </div>
   </Article>

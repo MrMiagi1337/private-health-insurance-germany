@@ -2,6 +2,8 @@
 // Facts checked against primary sources (insurer websites) on 7 Dec 2026. No premiums, ratings or rankings.
 // Written in our own words. Update the "checked" date when facts are re-verified.
 
+import extra from './insurer-profiles-extra.json';
+
 export interface InsurerProfile {
   slug: string;
   name: string;
@@ -20,6 +22,7 @@ export interface InsurerProfile {
   suits: string;
   faq: { q: string; a: string }[];
   sources: { name: string; url: string }[];
+  checked?: string;
 }
 
 const how = (n: string): string =>
@@ -28,7 +31,7 @@ const how = (n: string): string =>
 const cmp = (n: string, line: string): string =>
   `<p>${n} is one option among many. ${line} The tariff, not the brand, decides what you receive, so compare the exact tariff before you decide.</p><ul><li><strong>Cost-sharing:</strong> a <a href="/glossary/selbstbeteiligung">deductible</a> lowers the premium, but you pay the first part of each year's bills yourself.</li><li><strong>Refunds:</strong> a <a href="/glossary/beitragsrueckerstattung">premium refund</a> rewards a year without claims, and the rules differ by tariff.</li><li><strong>Future flexibility:</strong> the <a href="/glossary/tarifwechselrecht">right to change tariff</a> and the <a href="/glossary/altersrueckstellung">ageing reserve</a> matter over decades.</li></ul><p>See the full <a href="/health-insurance-companies-germany">list of insurers</a>, our guide to the <a href="/best-health-insurance-germany">best health insurance in Germany</a> and the <a href="/private-health-insurance-cost">cost overview</a>. A <strong>free comparison</strong> from our brokers shows which insurers would accept you.</p>`;
 
-export const insurerProfiles: InsurerProfile[] = [
+const coreProfiles: InsurerProfile[] = [
   {
     slug: 'allianz',
     name: 'Allianz',
@@ -564,3 +567,16 @@ export const insurerProfiles: InsurerProfile[] = [
     ],
   },
 ];
+
+// 17 further insurers, researched on the insurers' own websites on 14 Dec 2026 (insurer-profiles-extra.json).
+// "how-to-apply" and "compare" are the shared blocks from above.
+const extraProfiles: InsurerProfile[] = extra.map(({ cmpLine, ...p }) => ({
+  ...p,
+  sections: [
+    ...p.sections,
+    { id: 'how-to-apply', h: `How to apply to ${p.name}`, html: how(p.name) },
+    { id: 'compare', h: `Comparing ${p.name} with other insurers`, html: cmp(p.name, cmpLine) },
+  ],
+}));
+
+export const insurerProfiles: InsurerProfile[] = [...coreProfiles, ...extraProfiles].sort((a, b) => a.name.localeCompare(b.name, 'en', { sensitivity: 'base' }));

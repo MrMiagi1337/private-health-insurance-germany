@@ -1,0 +1,1432 @@
+[
+  {
+    "slug": "alte-oldenburger",
+    "name": "Alte Oldenburger",
+    "legalName": "ALTE OLDENBURGER Krankenversicherung AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Vechta",
+    "type": "Stock company",
+    "title": "Alte Oldenburger Private Health Insurance: Review (2027)",
+    "description": "Alte Oldenburger private health insurance in Germany: building-block tariffs such as A 106, K 20 and Z 80/60, and who can apply. Free comparison.",
+    "short": "Alte Oldenburger is a private health insurer based in Vechta in Lower Saxony. It builds full cover from separate outpatient, hospital and dental tariffs, and it offers it to employees, self-employed people and freelancers.",
+    "keyFacts": [
+      "Legal name ALTE OLDENBURGER Krankenversicherung AG, based in Vechta",
+      "Full cover is built from outpatient (A), hospital (K) and dental (Z) tariffs",
+      "Outpatient deductibles from a 10 percent share up to a fixed annual amount",
+      "Pages and contract are in German; no English service is mentioned"
+    ],
+    "tariffs": [
+      {
+        "name": "A 90/100 and A 80/100",
+        "note": "Outpatient tariffs with a percentage deductible of 10 or 20 percent of the invoice, each capped per person and calendar year."
+      },
+      {
+        "name": "A 106, A 112 and A 118",
+        "note": "Outpatient tariffs with a fixed annual deductible, stepping up from 500 euros to 1,250 euros per person."
+      },
+      {
+        "name": "K 30, K 20 and K/S",
+        "note": "Hospital tariffs. K 20 adds private-patient status and a two-bed room, and K/S adds a single room on top of K 20."
+      },
+      {
+        "name": "Z 100/80 and Z 80/60",
+        "note": "Dental tariffs with different reimbursement rates for treatment and for dentures and orthodontics."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About Alte Oldenburger private health insurance",
+        "html": "<p>Alte Oldenburger is a stock company with its seat in Vechta, Lower Saxony. Its legal name is ALTE OLDENBURGER Krankenversicherung AG. Besides full private cover, its website lists travel health, dental and other supplementary products, and cooperation products with two regional public health funds.</p><p>Private cover is a long-term contract. Part of each premium builds an <a href=\"/glossary/altersrueckstellung\">ageing reserve</a> that helps keep premiums steadier in older age.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Building-block tariffs: outpatient, hospital and dental",
+        "html": "<p>Alte Oldenburger does not sell one single package. You combine one tariff from each area. The insurer lists them on its page for employees, self-employed people and freelancers.</p><ul><li><strong>Outpatient (A):</strong> A 90/100 has a <a href=\"/glossary/selbstbeteiligung\">deductible</a> of 10 percent of the invoice, capped at 165 euros per person and year. A 80/100 uses 20 percent, capped at 330 euros. A 106, A 112 and A 118 use fixed amounts of 500, 900 and 1,250 euros per year (as of 1 January 2027).</li><li><strong>Hospital (K):</strong> K 30 covers general hospital services with free choice of hospital. K 20 adds private-patient status, a two-bed room and fees up to 3.5 times the standard fee schedule. K/S adds a single room.</li><li><strong>Dental (Z):</strong> Z 100/80 pays 100 percent for treatment and 80 percent for dentures and orthodontics. Z 80/60 pays 80 and 60 percent.</li></ul><p>The insurer also lists recognition of alternative medicine, no cap on psychotherapy sessions and an open catalogue of medical aids. Refund rules are on a separate page, so ask for them before you decide.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "Alte Oldenburger for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service. The contract language is German.</p><p>Employees can choose private cover only above the income threshold. The insurer names 84,150 euros a year for 2027. See our page on the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>. Self-employed people and freelancers can apply without that threshold.</p><p>One detail matters if you may leave Germany. The insurer says a surcharge for stays abroad can be agreed only for existing policyholders, and without it benefits abroad are limited to the German fee schedules from the first day.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want to assemble outpatient, hospital and dental cover piece by piece and are comfortable with German-language documents.",
+    "suits": "Applicants who want to combine separate outpatient, hospital and dental tariffs and can handle German-language paperwork, ideally with a broker.",
+    "faq": [
+      {
+        "q": "Does Alte Oldenburger sell full private health insurance to new customers?",
+        "a": "Yes. Its website lists private health insurance for employees, self-employed people and freelancers and students, with a premium calculator and an advice request."
+      },
+      {
+        "q": "How does Alte Oldenburger structure its tariffs?",
+        "a": "You combine an outpatient tariff (A), a hospital tariff (K) and a dental tariff (Z), plus the mandatory care insurance tariff. Each part has its own deductible or reimbursement level."
+      },
+      {
+        "q": "What deductibles does Alte Oldenburger offer?",
+        "a": "Outpatient options include 10 or 20 percent of the invoice with an annual cap, or fixed annual amounts of 500, 900 or 1,250 euros (as of 1 January 2027). The figures come from the insurer page and can change."
+      },
+      {
+        "q": "Is there an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Alte Oldenburger: private health insurance",
+        "url": "https://alte-oldenburger.de/private-krankenversicherung"
+      },
+      {
+        "name": "Alte Oldenburger: employees, self-employed and freelancers",
+        "url": "https://alte-oldenburger.de/private-krankenversicherung/arbeitnehmer-selbststaendige-freiberufler"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "concordia",
+    "name": "Concordia",
+    "legalName": "Concordia Krankenversicherungs-AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Hanover",
+    "type": "Stock company",
+    "title": "Concordia Private Health Insurance: Review (2027)",
+    "description": "Concordia private health insurance in Germany: the modular AV, SV and ZV tariffs, four deductible levels and who can apply. Free comparison.",
+    "short": "Concordia is a private health insurer based in Hanover. It builds its full cover from outpatient (AV), hospital (SV) and dental (ZV) tariffs and sells it to employees above the income threshold, self-employed people and freelancers.",
+    "keyFacts": [
+      "Legal name Concordia Krankenversicherungs-AG, seat in Hanover",
+      "Full cover from tariffs AV (outpatient), SV (hospital) and ZV (dental)",
+      "Four outpatient deductible levels, AV 1 to AV 4",
+      "Add-on tariffs for natural medicine, glasses and hearing, and prevention"
+    ],
+    "tariffs": [
+      {
+        "name": "AV 1 to AV 4",
+        "note": "Outpatient tariffs. AV 1 has no deductible, AV 2 to AV 4 have 600, 1,080 and 2,040 euros a year for adults."
+      },
+      {
+        "name": "SV 1, SV 2 and SV 3",
+        "note": "Hospital tariffs. SV 1 and SV 2 include free choice of hospital and doctor with single or double rooms, SV 3 covers a multi-bed room."
+      },
+      {
+        "name": "ZV 1 and ZV 2",
+        "note": "Dental tariffs with different reimbursement rates for cleaning, treatment, dentures and orthodontics."
+      },
+      {
+        "name": "VV PLUS",
+        "note": "Supplementary tariff for costs above the fee schedule after prior approval, plus extras such as rooming-in for parents."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About Concordia private health insurance",
+        "html": "<p>Concordia Krankenversicherungs-AG is registered in Hanover. Concordia also sells other products on its website, such as travel health, supplementary dental and hospital policies and pet insurance.</p><p>The full cover is aimed at self-employed people, freelancers and employees whose income is above the insurance obligation threshold.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Concordia tariffs: AV, SV and ZV",
+        "html": "<p>You combine tariffs from three areas, plus the mandatory care insurance tariff PVN.</p><ul><li><strong>Outpatient (AV):</strong> AV 1 has no <a href=\"/glossary/selbstbeteiligung\">deductible</a>. AV 2, AV 3 and AV 4 have deductibles of 600, 1,080 and 2,040 euros a year for adults, and half that for children and young people.</li><li><strong>Hospital (SV):</strong> SV 1 and SV 2 give free choice of hospital and doctor in a single or double room. SV 3 covers a multi-bed room.</li><li><strong>Dental (ZV):</strong> ZV 1 and ZV 2 cover cleaning, treatment, dentures and orthodontics at different reimbursement rates.</li><li><strong>Extras:</strong> tariffs for natural medicine (80 percent up to 1,500 euros a year), glasses and hearing aids, and prevention.</li></ul><p>The insurer says you can receive up to two monthly premiums back if you claim nothing for a year. Hospital and dental invoices and preventive care do not affect the <a href=\"/glossary/beitragsrueckerstattung\">premium refund</a>.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "Concordia for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>Employees need an income above the threshold, see <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>. Self-employed people and freelancers do not. Before applying you answer <a href=\"/glossary/gesundheitspruefung\">health questions</a>, so a broker pre-check is useful.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want clearly labelled outpatient, hospital and dental building blocks with four outpatient deductible steps.",
+    "suits": "Self-employed people and well-paid employees who want to pick outpatient, hospital and dental levels separately and can handle German-language paperwork.",
+    "faq": [
+      {
+        "q": "Does Concordia sell full private health insurance?",
+        "a": "Yes. Its website lists a Vollversicherung for self-employed people and employees, alongside supplementary products."
+      },
+      {
+        "q": "What deductibles does Concordia offer?",
+        "a": "The outpatient tariff AV comes in four levels. AV 1 has none, and AV 2, AV 3 and AV 4 have 600, 1,080 and 2,040 euros a year for adults according to the insurer page."
+      },
+      {
+        "q": "Does Concordia pay back premiums?",
+        "a": "The insurer states that up to two monthly premiums can be returned after a claim-free year. Certain bills, such as preventive care, do not count against it."
+      },
+      {
+        "q": "Is there an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Concordia: health insurance overview",
+        "url": "https://www.concordia.de/produkte/gesundheit-lifestyle/krankenversicherungen/"
+      },
+      {
+        "name": "Concordia: private full health insurance",
+        "url": "https://www.concordia.de/produkte/gesundheit-lifestyle/krankenversicherungen/private-vollversicherung/"
+      },
+      {
+        "name": "Concordia: legal notice",
+        "url": "https://www.concordia.de/impressum/"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "devk",
+    "name": "DEVK",
+    "legalName": "DEVK Krankenversicherungs-AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Cologne",
+    "type": "Stock company",
+    "title": "DEVK Private Health Insurance: Review (2027)",
+    "description": "DEVK private health insurance in Germany: the AM-V, ZE-V and ST-V tariffs, who can apply and what hospital cover includes. Free comparison.",
+    "short": "DEVK Krankenversicherungs-AG is the health insurer of the DEVK group in Cologne. Its full cover pairs outpatient and dental tariffs with a hospital tariff and is offered to the self-employed and to employees above the income threshold.",
+    "keyFacts": [
+      "Legal name DEVK Krankenversicherungs-AG, Cologne",
+      "Outpatient and dental tariffs AM-V and ZE-V, hospital tariffs ST-V3 and ST-V2",
+      "Open to the self-employed, freelancers and employees above the income threshold",
+      "Worldwide cover including private doctor care, according to the insurer"
+    ],
+    "tariffs": [
+      {
+        "name": "AM-V + ZE-V",
+        "note": "Outpatient and dental cover, including 80 percent for high-quality dentures and 100 percent for glasses and contact lenses."
+      },
+      {
+        "name": "ST-V3 + ST-V2",
+        "note": "Hospital cover with free choice of hospital, private doctor of your choice and a two-bed room."
+      },
+      {
+        "name": "ST-V3 alone",
+        "note": "A lower-cost hospital option without the two-bed room and the private doctor."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About DEVK private health insurance",
+        "html": "<p>DEVK Krankenversicherungs-AG has its address in Cologne and is one of several companies in the DEVK group. The group is better known for other lines of insurance, and health is one product category on its website.</p><p>The insurer presents its full cover as an alternative for people who can choose private insurance.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "AM-V, ZE-V and ST-V: how the cover is built",
+        "html": "<p>DEVK describes its full cover as a package of outpatient, dental and hospital tariffs.</p><ul><li><strong>Outpatient and dental (AM-V + ZE-V):</strong> 100 percent for treatment by private doctors, 80 percent for high-quality dentures without a sum limit, 100 percent for glasses and contact lenses with frames up to 200 euros, and aids without prescription fees.</li><li><strong>Hospital (ST-V3 + ST-V2):</strong> free choice of hospital, a private doctor of your choice and a two-bed room. A single room is possible with a daily co-payment.</li><li><strong>ST-V3 alone:</strong> cheaper, but without the two-bed room and private doctor care.</li><li><strong>Extras:</strong> worldwide cover, medical repatriation and a daily hospital allowance if you waive private services.</li></ul><p>Ask for the <a href=\"/glossary/selbstbeteiligung\">deductible</a> levels and refund rules in the current tariff sheet.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "DEVK for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>Employees need an income above the threshold. Self-employed people and freelancers do not. Our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a> explains the rules.</p><p>The insurer lists worldwide cover including private doctor care. Check the exact conditions for long stays abroad in the tariff terms.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want a straightforward three-part package with private doctor treatment and a two-bed hospital room.",
+    "suits": "Self-employed people and established employees who want private doctor treatment in hospital and can handle German-language paperwork, ideally with a broker.",
+    "faq": [
+      {
+        "q": "Who can apply for DEVK full cover?",
+        "a": "DEVK names self-employed people, freelancers and employees above the income threshold."
+      },
+      {
+        "q": "What are the DEVK tariffs called?",
+        "a": "The outpatient and dental tariffs are AM-V and ZE-V. The hospital tariffs are ST-V3 and ST-V2, and ST-V3 can be taken alone as a cheaper option."
+      },
+      {
+        "q": "Does DEVK cover treatment abroad?",
+        "a": "The insurer states worldwide cover, including private doctor care, and worldwide medical repatriation. Check the tariff terms for limits on long stays."
+      },
+      {
+        "q": "Is there an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "DEVK: private health insurance",
+        "url": "https://www.devk.de/produkte/krankenversicherung/private-krankenversicherung/"
+      },
+      {
+        "name": "DEVK: legal notice",
+        "url": "https://www.devk.de/rechtliches/impressum"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "generali",
+    "name": "Generali",
+    "legalName": "Generali Deutschland Krankenversicherung AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Cologne",
+    "type": "Stock company",
+    "title": "Generali Private Health Insurance: Review (2027)",
+    "description": "Generali private health insurance in Germany: the GesundSmart, GesundPlus and GesundPro tariffs, deductibles and who can apply. Free comparison.",
+    "short": "Generali Deutschland Krankenversicherung AG sells full private cover under the names GesundSmart, GesundPlus and GesundPro. Its pages stress an option to move up to higher cover later without a new health check.",
+    "keyFacts": [
+      "Legal name Generali Deutschland Krankenversicherung AG, Cologne",
+      "Tariffs GesundSmart (entry level), GesundPlus (comfort) and GesundPro",
+      "GesundSmart has a fixed annual deductible of 1,000 euros for adults",
+      "Special tariffs exist for doctors, dentists, students and trainees"
+    ],
+    "tariffs": [
+      {
+        "name": "GesundSmart",
+        "note": "The entry-level full cover, with an annual deductible of 1,000 euros for adults and 500 euros for children and young people."
+      },
+      {
+        "name": "GesundPlus",
+        "note": "The comfort tariff, with 100 percent for doctor services, a two-bed hospital room and treatment by a chief physician."
+      },
+      {
+        "name": "GesundPro and GesundProP",
+        "note": "Higher-benefit tariffs. The P variant adds a performance-based premium refund."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About Generali private health insurance",
+        "html": "<p>Generali Deutschland Krankenversicherung AG has its address in Cologne. Its website points interested people to a Deutsche Vermögensberatung adviser for personal advice.</p><p>The full cover is offered to employees and self-employed people, and to students and trainees on special terms.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "GesundSmart, GesundPlus and GesundPro",
+        "html": "<p>Generali groups its full cover into tiers.</p><ul><li><strong>GesundSmart:</strong> an entry-level tariff with an absolute <a href=\"/glossary/selbstbeteiligung\">deductible</a> of 1,000 euros a year for adults. It pays 70 percent for dentures under a staged scale and includes an option right: after 3 or 5 years you can move to higher cover without a new <a href=\"/glossary/gesundheitspruefung\">health check</a> or waiting periods.</li><li><strong>GesundPlus:</strong> doctor services at 100 percent, a two-bed room, chief physician treatment, and 80 percent for dentures including implants, with a benefit scale in the first five years. You can switch to GesundPro later.</li><li><strong>GesundPro and GesundProP:</strong> the higher tiers. The P variants include a performance-based refund for claim-free years.</li></ul><p>Each refund is decided by the board every year, so it is not guaranteed. See also our note on the <a href=\"/glossary/beitragsrueckerstattung\">premium refund</a>.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "Generali for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>Employees need an income above the threshold, see <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>. Confirm age limits and residency requirements in the tariff terms before you apply.</p><p>GesundPlus covers repatriation from stays abroad of up to three months, which is worth checking if you travel home often.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want to start with a lower-cost tariff and keep the option to move up later without a new health check.",
+    "suits": "Applicants who want an entry-level tariff with a later upgrade option and can handle German-language paperwork, ideally with a broker.",
+    "faq": [
+      {
+        "q": "What full-cover tariffs does Generali offer?",
+        "a": "They are GesundSmart, GesundPlus and GesundPro, with GesundProP, plus special tariffs for doctors, dentists, students and trainees."
+      },
+      {
+        "q": "What is the GesundSmart deductible?",
+        "a": "The insurer page states an annual deductible of 1,000 euros for adults and 500 euros for children and young people up to age 20."
+      },
+      {
+        "q": "Can I move to higher cover later?",
+        "a": "Generali says GesundSmart has an option right after 3 or 5 years to switch to higher-value cover without a new health check or waiting periods."
+      },
+      {
+        "q": "Is there an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Generali: private health insurance",
+        "url": "https://www.generali.de/krankenversicherung/"
+      },
+      {
+        "name": "Generali: GesundSmart",
+        "url": "https://www.generali.de/privatkunden/gesundheit-freizeit/krankenvollversicherung/selbststaendige-arbeitnehmer/grundschutz"
+      },
+      {
+        "name": "Generali: GesundPlus",
+        "url": "https://www.generali.de/privatkunden/gesundheit-freizeit/krankenvollversicherung/selbststaendige-arbeitnehmer/komfortschutz"
+      },
+      {
+        "name": "Generali: legal notice",
+        "url": "https://www.generali.de/impressum"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "huk-coburg",
+    "name": "HUK-COBURG",
+    "legalName": "HUK-COBURG-Krankenversicherung AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Coburg",
+    "type": "Stock company",
+    "title": "HUK-COBURG Private Health Insurance: Review (2027)",
+    "description": "HUK-COBURG private health insurance in Germany: the Komfort, SelectPro and E tariffs, deductible levels and refund rules. Free comparison.",
+    "short": "HUK-COBURG-Krankenversicherung AG has its seat in Coburg and offers three full-cover tariffs: Komfort, SelectPro and E. Its pages stress that preventive bills do not reduce the premium refund.",
+    "keyFacts": [
+      "Legal name HUK-COBURG-Krankenversicherung AG, Coburg",
+      "Three tariffs: Komfort, SelectPro and E",
+      "Deductibles of 0, 300, 600 or 1,500 euros in Komfort and SelectPro",
+      "Check-ups and cleaning do not reduce the premium refund"
+    ],
+    "tariffs": [
+      {
+        "name": "Komfort",
+        "note": "The broadest tariff, with 100 percent for doctor visits, a single room, chief physician treatment and two dental cleanings a year."
+      },
+      {
+        "name": "SelectPro",
+        "note": "A tariff with 80 percent for most outpatient services, a two-bed room and chief physician treatment."
+      },
+      {
+        "name": "E",
+        "note": "The basic tariff for new self-employed people, with a multi-bed room and a ward doctor, and deductibles of 300 or 1,500 euros."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About HUK-COBURG private health insurance",
+        "html": "<p>HUK-COBURG-Krankenversicherung AG is a stock company registered in Coburg, Bavaria. HUK-COBURG is best known as a motor insurer, and health insurance is one of its other business lines.</p><p>The insurer keeps its full-cover range to three tariffs, which makes it easier to compare than many larger ranges.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Komfort, SelectPro and E compared",
+        "html": "<p>The three tariffs differ mainly in outpatient reimbursement, hospital room and dental extras.</p><ul><li><strong>Komfort:</strong> 100 percent for doctor visits, a single room with chief physician treatment, free choice of hospital, two dental cleanings a year and no age limit for orthodontics. Dentures are reimbursed at 80 percent.</li><li><strong>SelectPro:</strong> 80 percent for most outpatient services and 100 percent for first consultations with certain doctors. Hospital cover is a two-bed room. Dentures at 60 percent.</li><li><strong>E:</strong> multi-bed room with a ward doctor, dental cleaning once a year, orthodontics up to age 21.</li><li><strong>Deductibles:</strong> Komfort and SelectPro offer 0, 300, 600 or 1,500 euros a year, E offers 300 or 1,500. A higher <a href=\"/glossary/selbstbeteiligung\">deductible</a> lowers the premium.</li></ul><p>The <a href=\"/glossary/beitragsrueckerstattung\">premium refund</a> is available from the first claim-free year. HUK-COBURG says bills for check-ups, dental check-ups, professional cleaning and routine vaccinations do not reduce it.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "HUK-COBURG for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>Employees can apply when their income is above the threshold, see <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>. Self-employed people and freelancers need no minimum income. Cover applies across Europe, and worldwide for up to two months on a temporary stay.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want a short, clear range of three tariffs and a refund that does not penalise routine check-ups.",
+    "suits": "Self-employed people and established employees who want a short tariff range and can handle German-language paperwork, ideally with a broker.",
+    "faq": [
+      {
+        "q": "What tariffs does HUK-COBURG offer for full cover?",
+        "a": "Komfort, SelectPro and E. E is described as the basic cover for new self-employed people."
+      },
+      {
+        "q": "What deductibles are available?",
+        "a": "Komfort and SelectPro offer 0, 300, 600 or 1,500 euros a year. E offers 300 or 1,500 euros, according to the insurer page."
+      },
+      {
+        "q": "Do check-ups reduce the premium refund?",
+        "a": "HUK-COBURG states that bills for check-ups, dental check-ups, professional teeth cleaning and routine vaccinations do not reduce the refund."
+      },
+      {
+        "q": "Is there an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "HUK-COBURG: private health insurance",
+        "url": "https://www.huk.de/gesundheit-vorsorge-vermoegen/krankenversicherung/krankenvollversicherung.html"
+      },
+      {
+        "name": "HUK-COBURG: legal notice",
+        "url": "https://www.huk.de/impressum.html"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "inter",
+    "name": "INTER",
+    "legalName": "INTER Krankenversicherung AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Mannheim",
+    "type": "Stock company",
+    "group": "INTER Versicherungsgruppe",
+    "title": "INTER Private Health Insurance: Review (2027)",
+    "description": "INTER private health insurance in Germany: the QualiMed tariff in three levels, four deductible steps and the option tariff Opti. Free comparison.",
+    "short": "INTER Krankenversicherung AG is the health insurer of the INTER group in Mannheim. Its main full-cover tariff for employees is QualiMed, in the levels Basis, Exklusiv and Premium.",
+    "keyFacts": [
+      "Legal name INTER Krankenversicherung AG, Mannheim",
+      "Part of the INTER Versicherungsgruppe",
+      "QualiMed in three levels: Basis, Exklusiv and Premium",
+      "Four deductible levels in QualiMed"
+    ],
+    "tariffs": [
+      {
+        "name": "INTER QualiMed Basis",
+        "note": "Entry level, with private-doctor and single or double room only after accidents."
+      },
+      {
+        "name": "INTER QualiMed Exklusiv",
+        "note": "Middle level, with a double room, alternative medicine up to 1,500 euros a year and 80 percent for dentures and implants."
+      },
+      {
+        "name": "INTER QualiMed Premium",
+        "note": "Top level, with fees above the standard schedule, a single or double room and 90 percent for dentures and implants."
+      },
+      {
+        "name": "INTER Opti",
+        "note": "An option tariff for switching to full private cover later without a new health check."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About INTER private health insurance",
+        "html": "<p>INTER Krankenversicherung AG is registered in Mannheim and is one of four companies in the INTER Versicherungsgruppe, alongside life, general insurance and a mutual association.</p><p>Its website offers private cover for employees, the self-employed, founders, doctors and dentists.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "QualiMed Basis, Exklusiv and Premium",
+        "html": "<p>For employees the main tariff is <strong>QualiMed</strong>. You choose a level and a <a href=\"/glossary/selbstbeteiligung\">deductible</a>. INTER says the tariff now has four deductible steps instead of three, and you pick the step when the contract starts.</p><ul><li><strong>Basis:</strong> psychotherapy up to 50 sessions a year, orthodontics and dentures at 70 percent, no implants cover.</li><li><strong>Exklusiv:</strong> alternative medicine at 100 percent up to 1,500 euros a year, a double room, dentures and implants at 80 percent.</li><li><strong>Premium:</strong> alternative medicine up to 3,000 euros a year, fees above the standard schedule, a single or double room, dentures and implants at 90 percent.</li></ul><p>All levels have benefit limits in the first four years. A <a href=\"/glossary/beitragsrueckerstattung\">premium refund</a> of up to three monthly premiums is possible after a claim-free year, and INTER sets the amount every year. INTER also lists the contribution-relief tariff BEAflex for older age.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "INTER for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>Employees can switch to private cover once their income exceeds the threshold, see <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>. Family members can be insured on the same level, and the employer contribution applies to eligible spouses and children.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want three clearly stepped levels and a choice of four deductible steps.",
+    "suits": "Employees and self-employed people who want clearly stepped tariff levels and can handle German-language paperwork, ideally with a broker.",
+    "faq": [
+      {
+        "q": "What is INTER QualiMed?",
+        "a": "QualiMed is INTER's main full-cover tariff for employees. It comes in three levels, Basis, Exklusiv and Premium, with four deductible steps."
+      },
+      {
+        "q": "What is INTER Opti?",
+        "a": "Opti is an option tariff. It lets you move into private cover later without a new health check, according to the INTER page."
+      },
+      {
+        "q": "Does INTER pay back premiums?",
+        "a": "Up to three monthly premiums can be returned after a claim-free year. The amount is set each year and you must keep your full cover without arrears."
+      },
+      {
+        "q": "Is there an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "INTER: private health insurance",
+        "url": "https://www.inter.de/gesundheit/private-krankenversicherung/"
+      },
+      {
+        "name": "INTER: private health insurance for employees",
+        "url": "https://www.inter.de/gesundheit/private-krankenversicherung/private-krankenversicherung-fuer-angestellte/"
+      },
+      {
+        "name": "INTER: legal notice",
+        "url": "https://www.inter.de/impressum/"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "lvm",
+    "name": "LVM",
+    "legalName": "LVM Krankenversicherungs-AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Münster",
+    "type": "Stock company",
+    "title": "LVM Private Health Insurance: Review (2027)",
+    "description": "LVM private health insurance in Germany: full cover with or without a deductible and a refund after claim-free years. Free comparison.",
+    "short": "LVM is a German insurance group based in Münster. Its health arm, LVM Krankenversicherungs-AG, sells private full cover to self-employed people, freelancers and employees above the income threshold.",
+    "keyFacts": [
+      "Legal entity: LVM Krankenversicherungs-AG, Münster",
+      "Full cover with or without a deductible, your choice",
+      "Refund of up to four monthly outpatient premiums after a claim-free calendar year",
+      "Hospital cover includes free choice of hospital, chief physician and a single or double room"
+    ],
+    "tariffs": [],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About LVM private health insurance",
+        "html": "<p>LVM is a German insurance group headquartered in Münster. Its health insurance is run by LVM Krankenversicherungs-AG. On its own site the group refers to 130 years of experience.</p><p>The private health pages describe full cover (in German, <em>Krankheitskostenvollversicherung</em>) as an alternative to public health insurance. Premiums depend on your age and health at the start of the contract, and LVM points out that joining earlier generally means lower premiums.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "LVM full cover: deductible, refund and benefits",
+        "html": "<p>LVM describes one full-cover offer and lets you decide for or against a deductible. Ask for the current tariff sheet before you decide.</p><ul><li><strong>Deductible:</strong> you choose whether to insure with or without a <a href=\"/glossary/selbstbeteiligung\">deductible</a>. Preventive and early-detection check-ups do not count towards it.</li><li><strong>Refund:</strong> after a claim-free calendar year you can get back up to four monthly premiums of the outpatient tariff. Hospital stays and dental visits do not affect this <a href=\"/glossary/beitragsrueckerstattung\">refund</a>.</li><li><strong>Hospital:</strong> free choice of hospital, treatment by a chief physician and a single or double room.</li><li><strong>Dental:</strong> cover against high costs for dental treatment, dentures and orthodontics. A separate dental top-up product also exists.</li></ul>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "LVM for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service. LVM describes its private cover for self-employed people, freelancers and employees above the income threshold. Check the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a> and our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a> first.</p><p>LVM also notes that if your income later falls below the threshold, public health insurance becomes compulsory again when you are under 55. That matters if your income in Germany may change.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want a simple choice between cover with or without a deductible and a refund tied to claim-free years.",
+    "suits": "Applicants who want a straightforward private offer from a large regional group and are comfortable with German-language documents.",
+    "faq": [
+      {
+        "q": "Does LVM sell private full health insurance?",
+        "a": "Yes. The LVM site describes a private full health insurance for self-employed people, freelancers and employees above the income threshold."
+      },
+      {
+        "q": "Can I choose a deductible with LVM?",
+        "a": "LVM says you decide whether to insure with or without a deductible. Ask for the current amounts in the tariff sheet."
+      },
+      {
+        "q": "How does the LVM refund work?",
+        "a": "After a claim-free calendar year you can get back up to four monthly premiums of the outpatient tariff. Hospital stays and dental visits do not affect it, and preventive check-ups do not jeopardise it."
+      },
+      {
+        "q": "Does LVM offer an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "LVM: private health insurance",
+        "url": "https://www.lvm.de/versicherungen-und-finanzen/kranken-und-pflegeversicherung/private_krankenversicherung"
+      },
+      {
+        "name": "LVM: legal notice",
+        "url": "https://www.lvm.de/unternehmen/rechtliches/rechtliche-angaben"
+      },
+      {
+        "name": "LVM: homepage",
+        "url": "https://www.lvm.de/"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "mecklenburgische",
+    "name": "Mecklenburgische",
+    "legalName": "Mecklenburgische Krankenversicherungs-Aktiengesellschaft",
+    "logo": "",
+    "founded": "",
+    "hq": "Hanover",
+    "type": "Stock company",
+    "title": "Mecklenburgische Private Health Insurance: Review (2027)",
+    "description": "Mecklenburgische private health insurance in Germany: the Einsteigertarif, Komforttarif and Spitzentarif compared. Free comparison.",
+    "short": "Mecklenburgische is a Hanover-based insurer whose group was founded in 1797. Its health company offers private full cover in three levels: Einsteigertarif, Komforttarif and Spitzentarif.",
+    "keyFacts": [
+      "Legal entity: Mecklenburgische Krankenversicherungs-Aktiengesellschaft",
+      "The group was founded in 1797 in Neubrandenburg and is headquartered in Hanover",
+      "Three levels: Einsteigertarif (entry), Komforttarif (comfort), Spitzentarif (top)",
+      "Refund of up to three monthly premiums"
+    ],
+    "tariffs": [
+      {
+        "name": "Einsteigertarif",
+        "note": "The entry level of the three full-cover tariffs."
+      },
+      {
+        "name": "Komforttarif",
+        "note": "The middle level."
+      },
+      {
+        "name": "Spitzentarif",
+        "note": "The top level."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About Mecklenburgische private health insurance",
+        "html": "<p>The Mecklenburgische group describes itself as the oldest mutual insurance association with its headquarters in Hanover. It was founded in 1797 in Neubrandenburg. The health insurer itself is a stock company, Mecklenburgische Krankenversicherungs-Aktiengesellschaft, registered in Hanover.</p><p>The group began in agricultural insurance and today insures business and private customers across Germany.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Einsteigertarif, Komforttarif and Spitzentarif",
+        "html": "<p>Mecklenburgische names three full-cover tariffs, to be chosen according to need and budget. Which benefit belongs to which level is set out in the policy terms, so compare the tariff sheets before you decide.</p><ul><li><strong>Refund:</strong> a <a href=\"/glossary/beitragsrueckerstattung\">premium refund</a> of up to three monthly premiums is mentioned.</li><li><strong>Hospital:</strong> free choice of hospital. Chief physician treatment appears with a waiver payment of 40 euros a day, and room payments of 20 or 40 euros a day when you are placed in a multi-bed room.</li><li><strong>Dental:</strong> treatment, dentures, orthodontics and dental lab costs are listed. One example states 80 percent for adult orthodontics after review.</li><li><strong>Other items:</strong> glasses and contact lenses, psychotherapy, treatment abroad and alternative practitioners are in the benefit table.</li><li><strong>Flexibility:</strong> a switch to a less comprehensive tariff is possible without a new <a href=\"/glossary/gesundheitspruefung\">health check</a>.</li></ul>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "Mecklenburgische for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service. Mecklenburgische names self-employed people, freelancers and employees with higher income as the people who may choose private cover, and refers to the statutory insurance threshold. Check the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a> and our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a>.</p>"
+      }
+    ],
+    "cmpLine": "Its three clearly named levels suit applicants who want a simple step from entry to top cover with an insurer that has a long history.",
+    "suits": "Applicants who want to choose between three clearly named levels and are happy to work through German tariff documents with a broker.",
+    "faq": [
+      {
+        "q": "What full-cover tariffs does Mecklenburgische offer?",
+        "a": "Mecklenburgische names three: Einsteigertarif, Komforttarif and Spitzentarif. You choose according to your needs and budget."
+      },
+      {
+        "q": "Does Mecklenburgische refund part of the premium?",
+        "a": "Mecklenburgische mentions a refund of up to three monthly premiums. The conditions are in the policy terms."
+      },
+      {
+        "q": "Can I switch to a smaller tariff later?",
+        "a": "Mecklenburgische says a change to a less comprehensive tariff is possible without a new health check. Moving to a broader tariff is a different matter, so ask for the rules."
+      },
+      {
+        "q": "Does Mecklenburgische offer an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mecklenburgische: private health insurance",
+        "url": "https://www.mecklenburgische.de/privat/gesundheit-freizeit/private-krankenversicherung"
+      },
+      {
+        "name": "Mecklenburgische: about the company",
+        "url": "https://www.mecklenburgische.de/unternehmen"
+      },
+      {
+        "name": "Mecklenburgische: legal notice",
+        "url": "https://www.mecklenburgische.de/impressum"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "muenchener-verein",
+    "name": "Münchener Verein",
+    "legalName": "Münchener Verein Krankenversicherung a.G.",
+    "logo": "",
+    "founded": "",
+    "hq": "Munich",
+    "type": "Mutual insurer",
+    "group": "Münchener Verein Versicherungsgruppe",
+    "title": "Münchener Verein Private Health Insurance: Review (2027)",
+    "description": "Münchener Verein private health insurance in Germany: BestensGesund Premium, Master Care and Bonus Care Classic. Free comparison.",
+    "short": "Münchener Verein is a mutual insurer based in Munich. Its main full-cover tariff is BestensGesund Premium, with Master Care and Bonus Care Classic for the self-employed and cost-conscious applicants.",
+    "keyFacts": [
+      "Mutual insurer (a.G.), seat Pettenkoferstraße 19, Munich",
+      "Main tariff BestensGesund Premium with deductible levels of 0, 500 or 1,000 euros",
+      "Cash-back of up to 2,210 euros after a claim-free year, up to 3,190 euros from year five",
+      "Hospital: free choice incl. private clinics, 1- or 2-bed room, chief physician included"
+    ],
+    "tariffs": [
+      {
+        "name": "BestensGesund Premium",
+        "note": "The main full-cover tariff for employees, in three levels (895, 896, 897) with a deductible of 0, 500 or 1,000 euros a year."
+      },
+      {
+        "name": "Master Care",
+        "note": "For young craftspeople and self-employed people."
+      },
+      {
+        "name": "Bonus Care Classic",
+        "note": "For self-employed people and employees who accept a higher deductible for lower cost."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About Münchener Verein private health insurance",
+        "html": "<p>Münchener Verein describes itself as a <em>Versicherungsverein auf Gegenseitigkeit</em>, a mutual insurer owned by its members, and says it started more than 100 years ago. The health company is Münchener Verein Krankenversicherung a.G., with its seat in Munich.</p><p>Its pages present private full cover alongside hospital, outpatient and dental top-up products.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "BestensGesund Premium, Master Care and Bonus Care Classic",
+        "html": "<p>The main tariff is <strong>BestensGesund Premium</strong>, offered in three levels that differ by <a href=\"/glossary/selbstbeteiligung\">deductible</a>.</p><ul><li><strong>Deductible:</strong> tariff 895 has none, 896 has 500 euros a year and 897 has 1,000 euros a year. The deductible is halved for people up to age 21.</li><li><strong>Cash-back:</strong> up to 2,210 euros after one full claim-free calendar year, rising to up to 3,190 euros from the fifth year. The fixed part of 1,000 euros applies only with no deductible, and the variable part is capped at 50 percent of the premium paid. See <a href=\"/glossary/beitragsrueckerstattung\">premium refunds</a>.</li><li><strong>Dental:</strong> dentures 100 percent up to age 21 and 90 percent after. Treatment and prophylaxis 100 percent. Yearly caps rise from 1,500 euros in year one to unlimited from year five. Earlier dental cover can be credited if it paid at least 80 percent for dentures.</li><li><strong>Hospital:</strong> free choice of hospital including private clinics, a 1- or 2-bed room and chief physician treatment.</li></ul><p><strong>Master Care</strong> targets young craftspeople and the self-employed. <strong>Bonus Care Classic</strong> targets those who want lower cost with a higher deductible.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "Münchener Verein for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service. The tariff includes worldwide cover for stays abroad of up to six months.</p><p>It says employees above the income threshold can switch to private cover, and that self-employed people and freelancers can also apply. Check the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a> and our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a>.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want to pick their deductible level inside one main tariff and care about a large cash-back.",
+    "suits": "Applicants who want a choice of deductible within one main tariff, strong dental benefits that build up over time, and a mutual insurer.",
+    "faq": [
+      {
+        "q": "What is BestensGesund Premium?",
+        "a": "It is the main full-cover tariff of Münchener Verein for employees. It comes in three levels with a yearly deductible of 0, 500 or 1,000 euros."
+      },
+      {
+        "q": "How does the Münchener Verein cash-back work?",
+        "a": "After one claim-free calendar year you can receive up to 2,210 euros, and up to 3,190 euros from the fifth year. Part of it is a fixed amount that applies only with no deductible, and the other part is capped at 50 percent of your premium."
+      },
+      {
+        "q": "Does Münchener Verein have tariffs for the self-employed?",
+        "a": "Yes. Münchener Verein names Master Care for young craftspeople and self-employed people, and Bonus Care Classic for self-employed people and employees who accept a higher deductible."
+      },
+      {
+        "q": "Does Münchener Verein offer an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Münchener Verein: full health insurance",
+        "url": "https://www.muenchener-verein.de/privatkunden/gesundheit/krankenvollversicherung/"
+      },
+      {
+        "name": "Münchener Verein: legal notice",
+        "url": "https://www.muenchener-verein.de/impressum/"
+      },
+      {
+        "name": "Münchener Verein: homepage",
+        "url": "https://www.muenchener-verein.de/"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "nuernberger",
+    "name": "Nürnberger",
+    "legalName": "NÜRNBERGER Krankenversicherung AG",
+    "logo": "/logos/insurers/nurnberger.png",
+    "founded": "",
+    "hq": "Nuremberg",
+    "type": "Stock company",
+    "title": "Nürnberger Private Health Insurance: Review (2027)",
+    "description": "Nürnberger private health insurance in Germany: the Hausarzttarif, TOP and MAX6+ tariffs and their add-ons. Free comparison.",
+    "short": "Nürnberger Krankenversicherung AG is a private health insurer based in Nuremberg. Its full-cover range includes the Hausarzttarif (family doctor model), the TOP series and the premium tariffs MAX and MAX6+.",
+    "keyFacts": [
+      "Legal entity: NÜRNBERGER Krankenversicherung AG, Ostendstraße 100, Nuremberg",
+      "Full-cover tariffs: Hausarzttarif, Einsteigertarif, TOP series, MAX and MAX6+",
+      "MAX and MAX6+ Gesundheitsplus pays up to 1,500 euros a year when no benefits are claimed",
+      "Dental add-on ZZ20 pays 20 percent more on dentures, inlays and orthodontics (TOP tariffs only)"
+    ],
+    "tariffs": [
+      {
+        "name": "Hausarzttarif (HAT)",
+        "note": "Built around your family doctor as the first point of contact."
+      },
+      {
+        "name": "Einsteigertarif",
+        "note": "The entry tariff."
+      },
+      {
+        "name": "Komforttarif TOP",
+        "note": "The comfort level, sold as the TOP series with a refund variant called TOP+."
+      },
+      {
+        "name": "Premiumtarif MAX and MAX6+",
+        "note": "The premium level, with the Gesundheitsplus refund and Medgate consultations that do not count towards the deductible in MAX6+."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About Nürnberger private health insurance",
+        "html": "<p>NÜRNBERGER Krankenversicherung AG is a stock company with its seat in Nuremberg, at Ostendstraße 100. Its main business is private health insurance.</p><p>On its page for private health insurance it presents several full-cover tariffs, from an entry tariff to a premium one, plus optional add-on modules.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Hausarzttarif, TOP and MAX tariffs",
+        "html": "<p>Nürnberger lists the Hausarzttarif, an Einsteigertarif, the Komforttarif series TOP and the premium tariffs MAX and MAX6+.</p><ul><li><strong>Refund:</strong> the MAX and MAX6+ <em>Gesundheitsplus</em> pays up to 1,500 euros a year when no benefits are claimed. TOP+ also offers a <a href=\"/glossary/beitragsrueckerstattung\">refund</a>.</li><li><strong>Deductible:</strong> in MAX6+, Medgate consultations and prescriptions do not count towards the <a href=\"/glossary/selbstbeteiligung\">deductible</a>.</li><li><strong>Dental:</strong> tariff ZZ20 adds 20 percent for dentures, inlays and orthodontics, and is available only with a TOP tariff.</li><li><strong>Hospital top-ups:</strong> S1 Premium adds chief physician treatment and a 1- or 2-bed room. S2 Komfort adds chief physician treatment and a 2-bed room. Both need HAT6 or a TOP tariff.</li><li><strong>Moving up:</strong> TOP and HAT customers can switch to higher tariffs at the end of the third policy year without waiting periods or a new health check. HAT customers can move to the TOP series at any time.</li></ul>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "Nürnberger for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service. Nürnberger mentions worldwide cover and says a partner organisation will bring you home if local medical standards are not sufficient.</p><p>Employees need an income above the threshold, while self-employed people, freelancers, artists and students can apply regardless of income. See the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a> and our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a>. Nürnberger warns that switching from another private insurer needs a new <a href=\"/glossary/gesundheitspruefung\">health check</a>, may bring a surcharge, and means you lose part of your <a href=\"/glossary/altersrueckstellung\">ageing reserve</a>.</p>"
+      }
+    ],
+    "cmpLine": "Its family-doctor tariff and modular TOP and MAX line suit applicants who like to build cover from a base tariff plus add-ons.",
+    "suits": "Applicants who like building cover from a base tariff plus modules, or who are happy to see a family doctor first in return for a lower-cost tariff.",
+    "faq": [
+      {
+        "q": "What full-cover tariffs does Nürnberger offer?",
+        "a": "Nürnberger lists the Hausarzttarif, an Einsteigertarif, the TOP series and the premium tariffs MAX and MAX6+."
+      },
+      {
+        "q": "What is the Nürnberger Hausarzttarif?",
+        "a": "It is a tariff built around your family doctor as the first point of contact. Nürnberger says HAT customers can move to the TOP series at any time."
+      },
+      {
+        "q": "Does Nürnberger pay a refund?",
+        "a": "The MAX and MAX6+ Gesundheitsplus pays up to 1,500 euros a year when no benefits are claimed. TOP+ also offers a refund."
+      },
+      {
+        "q": "Does Nürnberger offer an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Nürnberger: private health insurance",
+        "url": "https://www.nuernberger.de/gesundheit-freizeit/krankenversicherung/private-krankenversicherung/"
+      },
+      {
+        "name": "Nürnberger: legal notice",
+        "url": "https://www.nuernberger.de/impressum/"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "provinzial",
+    "name": "Provinzial",
+    "legalName": "Provinzial Krankenversicherung Hannover AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Hanover",
+    "type": "Stock company",
+    "group": "VGH Versicherungen",
+    "title": "Provinzial Private Health Insurance: Review (2027)",
+    "description": "Provinzial private health insurance in Germany: the full-cost tariff VK with deductibles from 300 to 1,300 euros. Free comparison.",
+    "short": "Provinzial Krankenversicherung Hannover AG is the risk carrier behind the private health insurance sold by VGH Versicherungen. Its full-cover product is the Vollversicherungstarif VK, with a choice of deductible and optional add-on modules.",
+    "keyFacts": [
+      "Legal entity: Provinzial Krankenversicherung Hannover AG, registered in Hanover (HRB 59699)",
+      "Sold through VGH Versicherungen, Schiffgraben 4, Hanover",
+      "Full-cost tariff VK with deductibles of 300, 500, 1,000 or 1,300 euros a year",
+      "Dentures, crowns, inlays and implants at 80 percent for employees and the self-employed"
+    ],
+    "tariffs": [
+      {
+        "name": "Vollversicherungstarif (VK)",
+        "note": "The full-cost tariff with optional add-on modules."
+      },
+      {
+        "name": "First Class im Krankenhaus",
+        "note": "A hospital add-on with single or double room and treatment up to the maximum fee rates."
+      },
+      {
+        "name": "Krankenhaustagegeld",
+        "note": "A daily allowance for each day of a medically necessary hospital stay."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About Provinzial private health insurance",
+        "html": "<p>Provinzial Krankenversicherung Hannover AG is a stock company registered in Hanover. According to the VGH legal notice it joined the VGH association in 2001, and private health cover is sold under the VGH Versicherungen name.</p><p>On the VGH page, Provinzial Krankenversicherung Hannover AG is named as the risk carrier and your contract partner.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Vollversicherungstarif VK and its add-ons",
+        "html": "<p>The full-cover product is the <strong>Vollversicherungstarif (VK)</strong>, which you can extend with modules.</p><ul><li><strong>Deductible:</strong> you can choose 300, 500, 1,000 or 1,300 euros per person per year, and children and teenagers can be insured with none. Raising the <a href=\"/glossary/selbstbeteiligung\">deductible</a> needs no health check, while lowering it does.</li><li><strong>Refund:</strong> if you submit no invoices in a calendar year, part of the premium is refunded. See <a href=\"/glossary/beitragsrueckerstattung\">premium refunds</a>.</li><li><strong>Dental:</strong> treatment is covered. Dentures, crowns, inlays, implants and orthodontics are reimbursed at 80 percent for employees, self-employed people and freelancers.</li><li><strong>Hospital:</strong> base cover includes multi-bed rooms. The add-on First Class im Krankenhaus adds single or double rooms and free choice of hospital, with up to 40 euros a day if you waive premium services.</li></ul>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "Provinzial for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service. It says private cover is open to everyone who can take it out, which includes employees above the insurance threshold, the self-employed, trainees, homemakers, children and students who opt out of public cover. See our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a>.</p><p>Health questions are required, and the insurer may charge a risk surcharge or decline the application. Your old policy is cancelled only after the new one is accepted. See the <a href=\"/glossary/gesundheitspruefung\">health check</a> explanation.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want a wide deductible range in one tariff and may add hospital upgrades later as modules.",
+    "suits": "Applicants who want a modular full-cover tariff with a wide choice of deductible and a regional insurer behind it.",
+    "faq": [
+      {
+        "q": "Who is the insurer behind VGH private health insurance?",
+        "a": "The VGH page names Provinzial Krankenversicherung Hannover AG, Schiffgraben 4, Hanover, as the risk carrier and your contract partner."
+      },
+      {
+        "q": "What deductibles can I choose?",
+        "a": "Provinzial lists 300, 500, 1,000 or 1,300 euros per person per calendar year. Children and teenagers can be insured without a deductible."
+      },
+      {
+        "q": "Can I lower my deductible later?",
+        "a": "Raising the deductible needs no health check. Lowering it requires an application and a health check."
+      },
+      {
+        "q": "Does Provinzial offer an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "VGH: private health insurance",
+        "url": "https://www.vgh.de/de/gesundheit-versicherung/private-krankenversicherung"
+      },
+      {
+        "name": "VGH: legal notice",
+        "url": "https://www.vgh.de/de/impressum"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "r-und-v",
+    "name": "R+V",
+    "legalName": "R+V Krankenversicherung AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Wiesbaden",
+    "type": "Stock company",
+    "title": "R+V Private Health Insurance: Review (2027)",
+    "description": "R+V private health insurance in Germany: the GesundheitsKonzept AGIL with classic pro, comfort and premium tiers. Free comparison.",
+    "short": "R+V Krankenversicherung AG is the private health insurer of the R+V group. Its full-cover concept AGIL has three tiers: AGIL classic pro, AGIL comfort and AGIL premium.",
+    "keyFacts": [
+      "Legal entity: R+V Krankenversicherung AG, seat in Wiesbaden",
+      "GesundheitsKonzept AGIL with tiers classic pro, comfort and premium",
+      "Four deductible levels: 0, 480, 960 or 1,920 euros a year",
+      "Switch to a higher tier after policy years 5, 10 or 15, between ages 16 and 50, without a new health check"
+    ],
+    "tariffs": [
+      {
+        "name": "AGIL classic pro",
+        "note": "The entry tier. Ask for the dental and hospital benefits in the tariff sheet."
+      },
+      {
+        "name": "AGIL comfort",
+        "note": "Two-bed room and private doctor treatment, with higher dental benefits as an option."
+      },
+      {
+        "name": "AGIL premium",
+        "note": "Single room, private doctor treatment and high benefits for dental treatment, dentures and orthodontics."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About R+V private health insurance",
+        "html": "<p>R+V Krankenversicherung AG is the private health insurer of the R+V group. Its seat is at Raiffeisenplatz 1 in Wiesbaden.</p><p>R+V presents its full cover as the <em>GesundheitsKonzept AGIL</em>, built in three tiers. It also sells option tariffs for students and employees, and supplementary products.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "AGIL classic pro, comfort and premium",
+        "html": "<p>The R+V page describes one concept with three tiers.</p><ul><li><strong>AGIL classic pro:</strong> the entry tier. Check its dental and hospital benefits in the tariff sheet.</li><li><strong>AGIL comfort:</strong> a two-bed room and private doctor treatment, with higher dental benefits as an optional add-on.</li><li><strong>AGIL premium:</strong> a single room, private doctor treatment, and high benefits for dental treatment, dentures and orthodontics. R+V calls it worldwide all-round protection.</li></ul><p>The <a href=\"/glossary/selbstbeteiligung\">deductible</a> has four levels: 0, 480, 960 or 1,920 euros a year. You can raise it at any time and lower it every five years until age 50. A <a href=\"/glossary/beitragsrueckerstattung\">premium refund</a> is paid after a claim-free year, and separately billed check-ups and vaccinations do not affect it. You can also add a contribution relief in old age when you take out the policy.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "R+V for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service. R+V names self-employed people, freelancers and students, who can apply regardless of income, and employees above the income threshold. See the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a> and our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a>.</p><p>R+V states that you can move up a tier after the fifth, tenth or fifteenth policy year between ages 16 and 50 whatever your health. It also says the option to return to public health insurance generally ends around age 55.</p>"
+      }
+    ],
+    "cmpLine": "Its clear three-tier structure and flexible deductible suit applicants who want to adjust cover over the years.",
+    "suits": "Applicants who like a three-tier structure, a wide deductible range and the option to move to a higher tier later without a new health check.",
+    "faq": [
+      {
+        "q": "What tiers does R+V offer?",
+        "a": "R+V offers the GesundheitsKonzept AGIL in three tiers: AGIL classic pro, AGIL comfort and AGIL premium."
+      },
+      {
+        "q": "Can I change my deductible with R+V?",
+        "a": "R+V lists four levels: 0, 480, 960 and 1,920 euros a year. You can raise the deductible at any time and lower it every five years until age 50."
+      },
+      {
+        "q": "Can I move to a higher tier later?",
+        "a": "R+V says you can switch to a higher tier after the 5th, 10th or 15th policy year, between ages 16 and 50, regardless of your health."
+      },
+      {
+        "q": "Does R+V offer an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "R+V: private health insurance",
+        "url": "https://www.ruv.de/private-krankenversicherung"
+      },
+      {
+        "name": "R+V: homepage",
+        "url": "https://www.ruv.de/"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "sdk",
+    "name": "SDK",
+    "legalName": "SDK Süddeutsche Krankenversicherung AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Fellbach",
+    "type": "Stock company",
+    "group": "DIE SÜD",
+    "title": "SDK Private Health Insurance: Review (2027)",
+    "description": "SDK private health insurance in Germany: the Basis-Schutz, Komfort-Schutz and Premium-Schutz tariffs compared. Free comparison.",
+    "short": "SDK Süddeutsche Krankenversicherung is based in Fellbach near Stuttgart and is part of DIE SÜD. For employees it offers three example tariffs, Basis-Schutz, Komfort-Schutz and Premium-Schutz, plus an individual tariff.",
+    "keyFacts": [
+      "Legal entity: SDK Süddeutsche Krankenversicherung AG, Raiffeisenplatz 11, Fellbach",
+      "Tariffs: Basis-Schutz, Komfort-Schutz, Premium-Schutz and an individual tariff",
+      "Outpatient deductible 30 percent up to 960 euros (Basis) or 20 percent up to 480 euros (Komfort and Premium)",
+      "Service modules include a specialist appointment service, second opinion and the Medgate app"
+    ],
+    "tariffs": [
+      {
+        "name": "Basis-Schutz",
+        "note": "Multi-bed room, 80 percent for dentures, outpatient deductible of 30 percent up to 960 euros including alternative practitioner benefits."
+      },
+      {
+        "name": "Komfort-Schutz",
+        "note": "Single room and chief physician, 80 percent for dentures, outpatient deductible of 20 percent up to 480 euros."
+      },
+      {
+        "name": "Premium-Schutz",
+        "note": "Like Komfort with 90 percent for dentures, including above the maximum fee rates."
+      },
+      {
+        "name": "Individueller Tarif",
+        "note": "Outpatient deductible of 0 to 30 percent, with chief physician, free choice of clinic and single room selectable."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About SDK private health insurance",
+        "html": "<p>SDK Süddeutsche Krankenversicherung AG has its seat at Raiffeisenplatz 11 in Fellbach and is registered at the Stuttgart court. It is part of the DIE SÜD group.</p><p>The company sells private full cover to employees, the self-employed, doctors and dentists, and offers option tariffs for students and employees.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Basis-Schutz, Komfort-Schutz and Premium-Schutz",
+        "html": "<p>For employees the SDK page shows three example tariffs and an individual one.</p><ul><li><strong>Outpatient deductible:</strong> Basis-Schutz has 30 percent up to 960 euros. Komfort-Schutz and Premium-Schutz have 20 percent up to 480 euros. The individual tariff lets you choose 0 to 30 percent. See <a href=\"/glossary/selbstbeteiligung\">deductibles</a>.</li><li><strong>Dental:</strong> treatment at 100 percent in Basis and Komfort. Dentures at 80 percent in Basis and Komfort and 90 percent in Premium, which also pays above the maximum fee rates.</li><li><strong>Hospital:</strong> Basis-Schutz covers a multi-bed room. Komfort and Premium cover a single room, chief physician and private clinic.</li><li><strong>Refund:</strong> a <a href=\"/glossary/beitragsrueckerstattung\">premium refund</a> is possible from the first year if you claim nothing.</li><li><strong>Extras:</strong> a specialist appointment service, second opinion, a prevention programme, the Medgate app, and optional modules such as an old-age contribution relief.</li></ul>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "SDK for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service. SDK names employees above the income threshold, the self-employed, doctors and dentists as target groups. See the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a> and our <a href=\"/private-health-insurance-eligibility\">eligibility guide</a>.</p><p>The application includes health questions before an offer is issued, and the SDK says it will look for a solution if you have pre-existing conditions. See the <a href=\"/glossary/gesundheitspruefung\">health check</a> explanation.</p>"
+      }
+    ],
+    "cmpLine": "Its example tariffs trade a higher outpatient deductible for lower cost, which suits applicants who rarely visit a doctor.",
+    "suits": "Applicants who want a choice between a 30 percent and a 20 percent outpatient deductible, plus a tailor-made tariff and digital service modules.",
+    "faq": [
+      {
+        "q": "What tariffs does SDK offer for employees?",
+        "a": "SDK shows Basis-Schutz, Komfort-Schutz and Premium-Schutz as examples, plus an individual tariff you can build yourself."
+      },
+      {
+        "q": "How do the SDK deductibles work?",
+        "a": "In the example tariffs, outpatient cost-sharing is 30 percent up to 960 euros in Basis-Schutz and 20 percent up to 480 euros in Komfort-Schutz and Premium-Schutz. The individual tariff allows 0 to 30 percent."
+      },
+      {
+        "q": "Does SDK pay a refund?",
+        "a": "SDK says a premium refund is possible from the first year if you do not claim benefits."
+      },
+      {
+        "q": "Does SDK offer an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "SDK: private health insurance for employees",
+        "url": "https://www.sdk.de/versicherungen/private-krankenversicherung/pkv-fuer-angestellte"
+      },
+      {
+        "name": "SDK: private health insurance",
+        "url": "https://www.sdk.de/versicherungen/private-krankenversicherung"
+      },
+      {
+        "name": "SDK: legal notice",
+        "url": "https://www.sdk.de/impressum"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "union",
+    "name": "Union Krankenversicherung (UKV)",
+    "legalName": "UKV Union Krankenversicherung Aktiengesellschaft",
+    "logo": "",
+    "founded": "",
+    "hq": "Saarbrücken",
+    "type": "Stock company",
+    "group": "Versicherungskammer",
+    "title": "UKV Private Health Insurance: Review (2027)",
+    "description": "UKV private health insurance in Germany: the modular GesundheitVARIO tariff with AmbulantPlus, KlinikPlus and ZahnPlus add-ons. Free comparison.",
+    "short": "Union Krankenversicherung, called UKV, is a stock insurer in Saarbrücken and part of the Versicherungskammer group. Its current full-cover tariff for employees is GesundheitVARIO, which you extend with optional add-on modules.",
+    "keyFacts": [
+      "Stock company (AG) based in Saarbrücken, part of the Versicherungskammer group",
+      "Current employee tariff: GesundheitVARIO, built from a core cover plus add-ons",
+      "Add-ons for outpatient, hospital and dental care: AmbulantPlus, KlinikPlus, ZahnPlus",
+      "Customer app Mein GesundheitsManager for sending invoices"
+    ],
+    "tariffs": [
+      {
+        "name": "GesundheitVARIO",
+        "note": "The base tariff, described by UKV as flexible premium cover. You choose the deductible level and add modules."
+      },
+      {
+        "name": "VARIO AmbulantPlus",
+        "note": "Add-on that raises benefits for outpatient care."
+      },
+      {
+        "name": "VARIO KlinikPlus",
+        "note": "Add-on for hospital stays: doctor of your choice, chief physician and a single or double room."
+      },
+      {
+        "name": "VARIO ZahnPlus",
+        "note": "Dental add-on: fees above the standard GOZ maximum rates and dentures reimbursed at 90 percent."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About UKV private health insurance",
+        "html": "<p>Union Krankenversicherung, shortened to UKV, is a stock company (<em>Aktiengesellschaft</em>) with its registered office in Saarbrücken. Its website names it as part of the Versicherungskammer group. UKV sells private cover to employees and self-employed people.</p><p>This profile covers the employee range.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "GesundheitVARIO and its add-on modules",
+        "html": "<p>For employees, UKV currently sells <strong>GesundheitVARIO</strong>. You start from the core cover and then add what you need.</p><ul><li><strong>VARIO AmbulantPlus:</strong> higher benefits for outpatient care.</li><li><strong>VARIO KlinikPlus:</strong> treatment by a doctor of your choice, chief physician care and a single or double room. If you give up the single room, UKV pays a replacement daily allowance of 20 euros. If you give up both room types or the private doctor, it pays 50 euros.</li><li><strong>VARIO ZahnPlus:</strong> dental fees above the GOZ maximum rates are covered, and dentures are reimbursed at 90 percent.</li><li><strong>Extras:</strong> daily sickness benefit, a premium reduction in retirement, a hospital daily allowance and a spa daily allowance can be added.</li></ul><p>UKV says you can choose among several levels of <a href=\"/glossary/selbstbeteiligung\">deductible</a>. Ask for the amounts in the current tariff sheet. If you claim nothing, UKV pays a <a href=\"/glossary/beitragsrueckerstattung\">premium refund</a>. UKV lists older series such as GesundheitCOMFORT as closed to new business.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "UKV for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>For service, UKV points to the Mein GesundheitsManager app, where you photograph a receipt to submit it, and to video consultations through a partner. Language support for these is not stated. As an employee you can only choose private cover if your salary is above the threshold, which UKV gives as 84,150 euros gross for 2027. See <a href=\"/private-health-insurance-eligibility\">eligibility</a> and the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>. UKV also says you must pass a <a href=\"/glossary/gesundheitspruefung\">health check</a>, so serious existing conditions can stop an application.</p>"
+      }
+    ],
+    "cmpLine": "It suits employees who like to build their cover from a core tariff and add only the hospital, dental or outpatient modules they want.",
+    "suits": "Employees who want a modular tariff and are comfortable choosing add-ons one by one.",
+    "faq": [
+      {
+        "q": "What is UKV?",
+        "a": "UKV is short for Union Krankenversicherung, a stock company based in Saarbrücken that is part of the Versicherungskammer group."
+      },
+      {
+        "q": "What is GesundheitVARIO?",
+        "a": "It is UKV's current tariff for employees. You take the core cover and can add the modules AmbulantPlus, KlinikPlus and ZahnPlus."
+      },
+      {
+        "q": "Is the older GesundheitCOMFORT still sold?",
+        "a": "No. UKV's tariff list shows GesundheitCOMFORT as closed to new customers."
+      },
+      {
+        "q": "Does UKV offer an English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention one. Ask UKV or your broker before you rely on English support."
+      }
+    ],
+    "sources": [
+      {
+        "name": "UKV: private health insurance for employees",
+        "url": "https://www.ukv.de/v/krankenversicherung/private-krankenversicherung/angestellte.html"
+      },
+      {
+        "name": "UKV: tariff overview",
+        "url": "https://www.ukv.de/content/service/tarife/private_krankenversicherung/"
+      },
+      {
+        "name": "UKV: Impressum",
+        "url": "https://www.ukv.de/impressum"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "universa",
+    "name": "uniVersa",
+    "legalName": "uniVersa Krankenversicherung a.G.",
+    "logo": "",
+    "founded": "",
+    "hq": "Nuremberg",
+    "type": "Mutual insurer",
+    "title": "uniVersa Private Health Insurance: Review (2027)",
+    "description": "uniVersa private health insurance in Germany: Top|Privat, CLASSIC, ECONOMY and intro|Privat tariff lines and who they suit. Free comparison.",
+    "short": "uniVersa is a mutual insurer from Nuremberg. Its full-cover range has four lines: Top|Privat, CLASSIC, ECONOMY and the entry line intro|Privat.",
+    "keyFacts": [
+      "Mutual insurer (a.G.) based in Nuremberg",
+      "Four full-cover lines: Top|Privat, CLASSIC, ECONOMY, intro|Privat",
+      "Top|Privat comes with a 300 or 1,000 euro deductible",
+      "Minimum contract term of two years on Top|Privat and intro|Privat"
+    ],
+    "tariffs": [
+      {
+        "name": "uni-Top|Privat 300 and 1000",
+        "note": "Deductible of 300 or 1,000 euros a year, half for children and young people up to age 20. Single or double room with chief physician care."
+      },
+      {
+        "name": "CLASSIC",
+        "note": "A line where you assemble your own benefit package."
+      },
+      {
+        "name": "ECONOMY (uni-VE 1300 G, 2000 G, 1300 H, 2000 H, 900 K)",
+        "note": "Higher deductibles of 900, 1,300 or 2,000 euros in exchange for lower premiums."
+      },
+      {
+        "name": "uni-intro|Privat 300 and 600",
+        "note": "Entry line with a 300 or 600 euro deductible. The 600 version includes a two-bed room and chief physician care."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About uniVersa private health insurance",
+        "html": "<p>uniVersa Krankenversicherung a.G. has its seat in Nuremberg. The \"a.G.\" in the name stands for <em>auf Gegenseitigkeit</em>, which means a mutual insurer owned by its members, not by shareholders. The company calls its private health insurance the oldest in Germany.</p><p>uniVersa sells four full-cover lines. Because there are many sub-tariffs, comparing the exact tariff name matters more here than with insurers that have one main product.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Four tariff lines, from entry level to top cover",
+        "html": "<p>The four lines target different budgets.</p><ul><li><strong>Top|Privat:</strong> uniVersa's top line, with the tariffs uni-Top|Privat 300 and 1000. The number is the yearly <a href=\"/glossary/selbstbeteiligung\">deductible</a> in euros. Dental treatment is covered at 100 percent and dentures and orthodontics at 90 percent, with annual caps in the first four contract years. You get a single or double room and chief physician care. Claim-free years earn a performance-based <a href=\"/glossary/beitragsrueckerstattung\">refund</a>, currently 2.5 monthly premiums, and the 300 tariff adds a guaranteed refund of 600 euros.</li><li><strong>CLASSIC:</strong> you build the benefit package yourself.</li><li><strong>ECONOMY:</strong> deductibles of 900, 1,300 or 2,000 euros. The H tariffs halve the deductible up to age 15 and from age 65. uniVersa says you can move to a lower deductible at any time without a new health check or waiting period.</li><li><strong>intro|Privat:</strong> the entry line, uni-intro|Privat 300 and 600. In the 300 tariff you are placed in a multi-bed room unless you add a supplement.</li></ul>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "uniVersa for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>uniVersa offers a customer portal and an invoice app, plus an e-health app for e-prescriptions and the electronic patient file. Medical repatriation from abroad is covered when it is medically sensible and economically reasonable. Employees need a salary above the threshold, which uniVersa gives as 77,400 euros for 2026. Self-employed people, freelancers and students can insure privately regardless of income. See <a href=\"/private-health-insurance-eligibility\">eligibility</a> and the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>. The minimum contract term on Top|Privat and intro|Privat is two years, then three months' notice.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want a mutual insurer with a clear ladder from an entry tariff to a top tariff, and who will compare tariff names closely.",
+    "suits": "People who prefer a mutual insurer and want to pick between an entry, a mid-range or a top tariff line.",
+    "faq": [
+      {
+        "q": "What does a.G. mean in uniVersa Krankenversicherung a.G.?",
+        "a": "It stands for auf Gegenseitigkeit, a mutual insurer owned by its policyholders."
+      },
+      {
+        "q": "What full-cover lines does uniVersa have?",
+        "a": "Top|Privat, CLASSIC, ECONOMY and intro|Privat."
+      },
+      {
+        "q": "What does the number in uni-Top|Privat 300 mean?",
+        "a": "It is the yearly deductible in euros. Children and young people up to age 20 pay half."
+      },
+      {
+        "q": "Does uniVersa have English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "uniVersa: private health insurance overview",
+        "url": "https://www.universa.de/produkte/private-krankenversicherung/"
+      },
+      {
+        "name": "uniVersa: Top|Privat",
+        "url": "https://www.universa.de/produkte/private-krankenversicherung/top-privat/"
+      },
+      {
+        "name": "uniVersa: ECONOMY",
+        "url": "https://www.universa.de/produkte/private-krankenversicherung/economy/"
+      },
+      {
+        "name": "uniVersa: intro|Privat",
+        "url": "https://www.universa.de/produkte/private-krankenversicherung/intro-privat/"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "vrk",
+    "name": "VRK (Versicherer im Raum der Kirchen)",
+    "legalName": "Versicherer im Raum der Kirchen Krankenversicherung AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Detmold",
+    "type": "Stock company",
+    "group": "VRK Versicherungsgruppe",
+    "title": "VRK Private Health Insurance: Review (2027)",
+    "description": "VRK private health insurance in Germany: the full-cover tariffs Eco, SelectU and Premium, with deductible options. Free comparison.",
+    "short": "VRK, short for Versicherer im Raum der Kirchen, is a stock insurer in Detmold. Its full-cover tariffs are Eco, SelectU and Premium, open to more than church staff.",
+    "keyFacts": [
+      "Stock company (AG) in Detmold, part of the VRK insurance group",
+      "Three full-cover tariffs: Eco, SelectU and Premium",
+      "Yearly deductible options from 0 to 1,500 euros",
+      "Digital services: Mein VRK portal, receipt app, TeleClinic video doctor"
+    ],
+    "tariffs": [
+      {
+        "name": "Premium",
+        "note": "Single or double room. Deductible choices of 0, 300, 600 or 1,500 euros for employees and the self-employed."
+      },
+      {
+        "name": "SelectU",
+        "note": "Single or double room, same deductible choices as Premium. Some benefits are set lower, for example dentures at 60 percent."
+      },
+      {
+        "name": "Eco",
+        "note": "Multi-bed rooms and deductible choices of 300 or 1,500 euros."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About VRK private health insurance",
+        "html": "<p>The name <em>Versicherer im Raum der Kirchen</em> means insurer in the sphere of the churches. VRK Krankenversicherung AG is a stock company with its address in Detmold and belongs to the VRK insurance group. The group also runs a mutual association and offers special products for church institutions and their staff.</p><p>The full cover is also aimed at employees above the income threshold, self-employed people, freelancers and students.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Eco, SelectU and Premium compared",
+        "html": "<p>VRK sells full cover in three tariffs. All three reimburse dental treatment at 100 percent and let you choose your doctor and hospital.</p><ul><li><strong>Premium:</strong> single or double room, dentures and crowns at 80 percent, glasses up to 600 euros and two professional teeth cleanings a year.</li><li><strong>SelectU:</strong> single or double room, dentures at 60 percent, glasses up to 300 euros and one cleaning a year.</li><li><strong>Eco:</strong> multi-bed rooms, dentures at 60 percent and glasses up to 100 euros.</li></ul><p>The yearly <a href=\"/glossary/selbstbeteiligung\">deductible</a> is 0, 300, 600 or 1,500 euros for Premium and SelectU, and 300 or 1,500 euros for Eco. Students get lower options. Refunds start after the first claim-free year, and after four claim-free years up to four monthly premiums can be paid back (<a href=\"/glossary/beitragsrueckerstattung\">premium refund</a>). If you give up a single room and chief physician care, VRK pays a hospital daily allowance of up to 70 euros.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "VRK for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>Services include the Mein VRK online portal, the VRK Meine Belege app for sending receipts and video consultations through TeleClinic. Temporary stays abroad are covered worldwide for up to two months, which matters if you travel home often. Check the details if you plan longer stays. Employees must earn above the salary threshold to choose private cover. See <a href=\"/private-health-insurance-eligibility\">eligibility</a> and the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want a three-step tariff ladder with clear deductible choices and digital claims handling.",
+    "suits": "Employees, freelancers and students who want a simple three-tariff choice with a wide range of deductible options.",
+    "faq": [
+      {
+        "q": "Is VRK only for church employees?",
+        "a": "VRK also addresses employees, self-employed people, freelancers and students. Ask VRK to confirm your case."
+      },
+      {
+        "q": "What tariffs does VRK offer?",
+        "a": "Eco, SelectU and Premium. They differ in hospital room, dentures, glasses and deductible choices."
+      },
+      {
+        "q": "What deductibles can I choose?",
+        "a": "0, 300, 600 or 1,500 euros for Premium and SelectU, and 300 or 1,500 euros for Eco."
+      },
+      {
+        "q": "Does VRK have English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "VRK: private full health insurance",
+        "url": "https://www.vrk.de/vrk/gesundheit-vorsorge-vermoegen/private-krankenversicherung/private-krankenvollversicherung.html"
+      },
+      {
+        "name": "VRK: Impressum",
+        "url": "https://www.vrk.de/vrk/impressum.html"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
+    "slug": "wuerttembergische",
+    "name": "Württembergische",
+    "legalName": "Württembergische Krankenversicherung AG",
+    "logo": "",
+    "founded": "",
+    "hq": "Kornwestheim",
+    "type": "Stock company",
+    "group": "W&W-Gruppe",
+    "title": "Württembergische Private Health Insurance: Review (2027)",
+    "description": "Württembergische private health insurance in Germany: Kompakt, Komfort and Premium packages or your own modules. Free comparison.",
+    "short": "Württembergische Krankenversicherung AG is a stock insurer in Kornwestheim and part of the W&W group. Its full cover comes in three packages, Kompakt, Komfort and Premium, or as your own mix of modules.",
+    "keyFacts": [
+      "Stock company (AG) with its office in Kornwestheim, part of the W&W group",
+      "Three packages: Kompakt, Komfort, Premium, or combine modules yourself",
+      "Modules for outpatient, hospital and dental care",
+      "Outpatient deductible of 0, 480, 960 or 1,440 euros a year"
+    ],
+    "tariffs": [
+      {
+        "name": "Kompakt",
+        "note": "Package with multi-bed hospital rooms. Doctor and dental fees are reimbursed up to the GOÄ and GOZ rates."
+      },
+      {
+        "name": "Komfort",
+        "note": "Package with two-bed rooms and chief physician fees at 100 percent, including amounts above the GOÄ limits."
+      },
+      {
+        "name": "Premium",
+        "note": "Package with single rooms and dental fees up to a fivefold rate."
+      }
+    ],
+    "sections": [
+      {
+        "id": "about",
+        "h": "About Württembergische private health insurance",
+        "html": "<p>Württembergische Krankenversicherung AG is a stock company registered in Stuttgart, with its office address in Kornwestheim. It belongs to the W&amp;W group, whose other brands include Wüstenrot. The health insurer sells private full cover as well as supplementary products.</p><p>Its full cover is built in modules for outpatient care, hospital care and dental care. That gives you more freedom to mix than a single fixed tariff, but you need to check each module.</p>"
+      },
+      {
+        "id": "tariffs",
+        "h": "Packages and modules",
+        "html": "<p>You can take a ready package or combine modules from each area.</p><ul><li><strong>Kompakt:</strong> hospital stays in multi-bed rooms, doctor and dental fees up to the GOÄ and GOZ rates.</li><li><strong>Komfort:</strong> two-bed room, chief physician and other doctor fees at 100 percent, including amounts above the GOÄ limits.</li><li><strong>Premium:</strong> single room, dental fees up to a fivefold rate, physiotherapy and similar remedies at 100 percent.</li></ul><p>The <a href=\"/glossary/selbstbeteiligung\">deductible</a> applies only to outpatient care. You choose 0, 480, 960 or 1,440 euros a year. It does not apply to hospital or dental bills. After one claim-free year you get two monthly premiums back, rising over five years to up to four (<a href=\"/glossary/beitragsrueckerstattung\">premium refund</a>). Preventive check-ups do not count as claims. Daily sickness benefit can start on day 43 or 92 for employees, and the self-employed can also choose day 29.</p>"
+      },
+      {
+        "id": "for-internationals",
+        "h": "Württembergische for international residents",
+        "html": "<p>The pages we checked on 14 December 2026 do not mention an English-language service.</p><p>The insurer lists digital doctor consultations, a health app and online claims through a customer portal, usually processed within 24 hours. Cover applies across Europe, and for six months worldwide. Employees need a salary above the threshold. Self-employed people, freelancers and students who opt out of public cover in their first three months can also apply. See <a href=\"/private-health-insurance-eligibility\">eligibility</a> and the <a href=\"/private-health-insurance-salary-threshold\">salary threshold</a>. A spouse without income can only be insured if the partner already holds a full policy with the insurer.</p>"
+      }
+    ],
+    "cmpLine": "It suits applicants who want to assemble outpatient, hospital and dental cover module by module, or pick a ready package.",
+    "suits": "People who want to mix cover levels between outpatient, hospital and dental care.",
+    "faq": [
+      {
+        "q": "What packages does Württembergische offer?",
+        "a": "Kompakt, Komfort and Premium. You can also combine the modules for outpatient, hospital and dental care yourself."
+      },
+      {
+        "q": "Does the deductible apply to hospital stays?",
+        "a": "No. According to the insurer, the deductible of 0, 480, 960 or 1,440 euros applies only to outpatient care, not to hospital or dental treatment."
+      },
+      {
+        "q": "Who can apply for full cover?",
+        "a": "Employees above the salary threshold, self-employed people, freelancers and students who opt out of public cover within their first three months."
+      },
+      {
+        "q": "Does Württembergische have English-language service?",
+        "a": "The pages we checked on 14 December 2026 do not mention an English-language service."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Württembergische: private full health insurance",
+        "url": "https://www.wuerttembergische.de/private-krankenvollversicherung/"
+      },
+      {
+        "name": "Württembergische: private health insurance",
+        "url": "https://www.wuerttembergische.de/gesundheit/private-krankenversicherung"
+      },
+      {
+        "name": "Württembergische: Impressum",
+        "url": "https://www.wuerttembergische.de/impressum/wk/"
+      }
+    ],
+    "checked": "2026-12-14"
+  }
+]
