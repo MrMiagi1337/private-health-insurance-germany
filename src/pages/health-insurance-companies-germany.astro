@@ -46,9 +46,53 @@ const insurers = [
 // ARAG is named in the "among others" sentence only (no verified profile data); keep the 10 profiles factual.
 const profiles = insurers.filter((i) => i.facts.length);
 
+// All 39 ordinary members of the PKV-Verband (source: https://www.pkv.de/verband/mitglieder/, checked 14 Dec 2026).
+// 33 of the 39 offer full cover; the association does not name the other six on that page, so we do not mark them.
+const allInsurers = [
+  { name: 'Allianz', type: 'Stock company', city: 'Unterföhring near Munich', slug: 'allianz' },
+  { name: 'Alte Oldenburger Krankenversicherung AG', type: 'Stock company', city: 'Vechta', slug: '' },
+  { name: 'Alte Oldenburger Krankenversicherung von 1927', type: 'Mutual insurer', city: 'Vechta', slug: '' },
+  { name: 'ARAG', type: 'Stock company', city: 'Munich', slug: 'arag' },
+  { name: 'AXA', type: 'Stock company', city: 'Cologne', slug: 'axa' },
+  { name: 'Barmenia Krankenversicherung AG', type: 'Stock company', city: 'Wuppertal', slug: 'barmenia' },
+  { name: 'Barmenia Versicherungen a. G.', type: 'Mutual insurer', city: 'Wuppertal', slug: '' },
+  { name: 'Bayerische Beamtenkrankenkasse', type: 'Stock company', city: 'Munich', slug: '' },
+  { name: 'Concordia', type: 'Stock company', city: 'Hanover', slug: '' },
+  { name: 'Continentale', type: 'Mutual insurer', city: 'Dortmund', slug: 'continentale' },
+  { name: 'Debeka', type: 'Mutual insurer', city: 'Koblenz', slug: 'debeka' },
+  { name: 'DEVK', type: 'Stock company', city: 'Cologne', slug: '' },
+  { name: 'DKV', type: 'Stock company', city: 'Cologne', slug: 'dkv' },
+  { name: 'Envivas', type: 'Stock company', city: 'Cologne', slug: '' },
+  { name: 'ERGO Krankenversicherung', type: 'Stock company', city: 'Nuremberg', slug: '' },
+  { name: 'Generali Deutschland Krankenversicherung', type: 'Stock company', city: 'Cologne', slug: '' },
+  { name: 'Gothaer', type: 'Stock company', city: 'Cologne', slug: 'gothaer' },
+  { name: 'Hallesche', type: 'Mutual insurer', city: 'Stuttgart', slug: 'hallesche' },
+  { name: 'HanseMerkur', type: 'Stock company', city: 'Hamburg', slug: 'hansemerkur' },
+  { name: 'HanseMerkur Speziale', type: 'Stock company', city: 'Hamburg', slug: '' },
+  { name: 'HUK-COBURG', type: 'Stock company', city: 'Coburg', slug: '' },
+  { name: 'INTER', type: 'Stock company', city: 'Mannheim', slug: '' },
+  { name: 'Landeskrankenhilfe (LKH)', type: 'Mutual insurer', city: 'Lüneburg', slug: 'lkh' },
+  { name: 'LIGA Krankenversicherung katholischer Priester', type: 'Mutual insurer', city: 'Regensburg', slug: '' },
+  { name: 'LVM', type: 'Stock company', city: 'Münster', slug: '' },
+  { name: 'Mecklenburgische', type: 'Stock company', city: 'Hanover', slug: '' },
+  { name: 'Münchener Verein', type: 'Insurance group', city: 'Munich', slug: '' },
+  { name: 'Nürnberger', type: 'Stock company', city: 'Nuremberg', slug: '' },
+  { name: 'ottonova', type: 'Stock company', city: 'Munich', slug: 'ottonova' },
+  { name: 'Provinzial Krankenversicherung Hannover', type: 'Stock company', city: 'Hanover', slug: '' },
+  { name: 'R+V', type: 'Stock company', city: 'Wiesbaden', slug: '' },
+  { name: 'SDK Süddeutsche Krankenversicherung', type: 'Stock company', city: 'Fellbach', slug: '' },
+  { name: 'Signal Iduna', type: 'Mutual insurer', city: 'Dortmund', slug: 'signal-iduna' },
+  { name: 'SONO', type: 'Mutual insurer', city: 'Bottrop', slug: '' },
+  { name: 'Union Krankenversicherung', type: 'Stock company', city: 'Saarbrücken', slug: '' },
+  { name: 'uniVersa', type: 'Mutual insurer', city: 'Nuremberg', slug: '' },
+  { name: 'Versicherer im Raum der Kirchen (VRK)', type: 'Stock company', city: 'Detmold', slug: '' },
+  { name: 'vigo', type: 'Mutual insurer', city: 'Düsseldorf', slug: '' },
+  { name: 'Württembergische', type: 'Stock company', city: 'Kornwestheim', slug: '' },
+];
+
 const toc = [
   { id: 'overview', label: 'Private health insurers in Germany' },
-  { id: 'list', label: 'The list: 10 insurers we compare' },
+  { id: 'list', label: 'The list: all 39 insurers' },
   { id: 'profiles', label: 'Short profiles' },
   { id: 'public-funds', label: 'Public health insurance funds' },
   { id: 'choose', label: 'How to choose between them' },
@@ -57,7 +101,7 @@ const toc = [
 
 const faq = [
   { q: 'What are the health insurance companies in Germany?', a: 'Germany has two systems. Public health insurance funds cover most people. Private health insurance companies, such as Allianz, AXA, Barmenia, Continentale, Debeka, DKV, Gothaer, Hallesche, HanseMerkur and Signal Iduna, among others, offer private cover to those who can choose it.' },
-  { q: 'Is there a list of private health insurance companies in Germany?', a: 'Yes. The table on this page lists the ten insurers we compare most often, with their type and headquarters. Other private insurers exist on the market, and a broker can include them when your case calls for it.' },
+  { q: 'Is there a list of private health insurance companies in Germany?', a: 'Yes. The table on this page lists all 39 ordinary members of the Association of Private Health Insurers (PKV-Verband), with their type and location. According to the association, 33 of them offer full private health insurance.' },
   { q: 'What is the difference between a mutual and a stock insurer?', a: 'A mutual insurer is owned by its policyholders and has no outside shareholders. A stock insurer is a company owned by shareholders, often as part of a larger group. Both are regulated, and both can be strong choices. The tariff and the terms matter more than the legal form.' },
   { q: 'Can I apply to any private health insurance company?', a: 'You can apply, but each insurer decides whether to accept you. Your health history, age and job all play a part. This is why a comparison before you apply helps: it avoids rejections on your record.' },
   { q: 'Which German health insurance company speaks English?', a: 'Service in English varies and is not always stated by the insurer. You can work through a broker who speaks English and handles the paperwork with the insurer for you.' },
@@ -67,13 +111,13 @@ const faq = [
 ---
 <LayoutV4
   title="Health Insurance Companies in Germany: List (2027)"
-  description="List of health insurance companies in Germany: ten private insurers with type, tariffs and who each suits. Free comparison in English."
+  description="List of health insurance companies in Germany: all 39 private insurers with type and location, plus ten profiles. Free comparison in English."
 >
   <PageHero
     crumbs={[{ name: 'Health insurance in Germany', href: '/health-insurance-germany' }, { name: 'Health insurance companies', href: '/health-insurance-companies-germany' }]}
     tag="Updated December 2026"
-    lede="Here are the <strong>health insurance companies in Germany</strong> that international residents ask about most: ten private insurers, what type each one is and who it tends to suit. <strong>Which of these would accept you? Get a free comparison.</strong>"
-    facts={['10 insurers profiled', 'Names, types and tariffs', 'Free comparison']}
+    lede="Here are the <strong>health insurance companies in Germany</strong> that international residents ask about: the full list of 39 private insurers, plus profiles of the ten we compare most often. <strong>Which of these would accept you? Get a free comparison.</strong>"
+    facts={['All 39 private insurers', '10 insurers profiled', 'Free comparison']}
     img="/images/photos/row-man-homeoffice.webp"
     imgAlt="Man working from home reviewing a list of health insurance companies in Germany"
     secondary={{ label: 'Compare insurers for me', href: '/free-consultation' }}
@@ -94,19 +138,19 @@ const faq = [
     <p>The name of the insurer is only half the picture. Inside one insurer you can find a lean entry tariff and a top-level tariff that differ in hospital room, dental, deductible and more. That is why a plain list of names does not tell you what is right for you. Use it as a map, then compare tariffs.</p>
 
     <h2 id="list">List of private health insurance companies in Germany</h2>
-    <p>These are the ten insurers we compare most often for international residents, in alphabetical order. The type shows how the company is owned.</p>
+    <p>These are all 39 ordinary members of the <a href="https://www.pkv.de/verband/mitglieder/" target="_blank" rel="noopener">Association of Private Health Insurers (PKV-Verband)</a>, in alphabetical order. According to the association, 33 of the 39 offer full private health insurance. The others do not, and some are aimed at a specific group, such as Catholic priests. The type shows how the company is owned. Checked on 14 December 2026.</p>
     <div class="tbl-wrap"><table class="tbl">
-      <thead><tr><th>Insurer</th><th>Type</th><th>Headquarters</th></tr></thead>
+      <thead><tr><th>Insurer</th><th>Type</th><th>Based in</th></tr></thead>
       <tbody>
-        {profiles.map((i) => <tr><td><a href={`#${i.slug}`}>{i.name}</a></td><td>{i.type}</td><td>{i.hq}</td></tr>)}
+        {allInsurers.map((i) => <tr><td>{i.slug ? <a href={`/health-insurance-companies-germany/${i.slug}`}>{i.name}</a> : i.name}</td><td>{i.type}</td><td>{i.city}</td></tr>)}
       </tbody>
     </table></div>
-    <p>The market includes further private health insurers. We also have profiles of <a href="/health-insurance-companies-germany/arag">ARAG</a>, <a href="/health-insurance-companies-germany/lkh">Landeskrankenhilfe (LKH)</a> and <a href="/health-insurance-companies-germany/ottonova">ottonova</a>, and a broker can include any of them in your comparison when they fit your case.</p>
+    <p>Linked names lead to our full profile of that insurer. Not sure which of them would accept you? A broker compares them for your case, free of charge.</p>
 
     <MiniCheck source="phig-health-insurance-companies-germany" />
 
-    <h2 id="profiles">Short profiles of the ten insurers</h2>
-    <p>Each profile gives the main facts and the kind of applicant the insurer tends to suit. These are not rankings. For tariffs, deductibles and acceptance for your case, talk to a broker.</p>
+    <h2 id="profiles">Short profiles of ten insurers</h2>
+    <p>These are the ten insurers we compare most often for international residents. Each profile gives the main facts and the kind of applicant the insurer tends to suit. These are not rankings. For tariffs, deductibles and acceptance for your case, talk to a broker.</p>
     <div class="ins-list">
       {profiles.map((i) => (
         <article class="ins" id={i.slug}>
