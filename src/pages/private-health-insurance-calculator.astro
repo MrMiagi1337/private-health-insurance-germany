@@ -22,8 +22,8 @@ const faq = [
   { q: 'How accurate is the private health insurance calculator?', a: 'It gives an indicative range, not a quote. The private range uses illustrative age factors and a mid-range plan. Your real price depends on your health answers, your deductible and the tariff you choose.' },
   { q: 'Does the calculator use real tariffs from insurers?', a: 'No. It does not use any insurer\'s price list. The age factors are illustrative so you can see how entry age moves the cost. A broker gets real quotes for your age and health.' },
   { q: 'Why does the calculator say private is not open to me?', a: 'Employees can only choose private health insurance above the income threshold, which is €84,150 a year in 2027. Self-employed people and freelancers can choose at any income. Use the Eligibility Check if you are unsure which group you are in.' },
-  { q: 'What does the employee share mean?', a: 'It is what you pay after your employer contribution. In public health insurance you pay half of the contribution rate. In private health insurance your employer pays half of the premium, up to €557.81 a month in 2027 for the health insurance part.' },
-  { q: 'Is long-term care insurance included?', a: 'No. Long-term care insurance is an extra cost in both public and private health insurance and is not part of the figures in the calculator.' },
+  { q: 'What does the employee share mean?', a: 'It is what you pay after your employer contribution. In public health insurance you pay about half of the contribution rate, and people without children pay a care surcharge on their own. In private health insurance your employer pays half of the premium, up to €672.56 a month in 2027: €557.81 for health insurance and €114.75 for long-term care insurance.' },
+  { q: 'Is long-term care insurance included?', a: 'Yes. The figures for both public and private health insurance include long-term care insurance. For public, the calculator uses 3.6% of income, or 4.5% for people without children. That is why public shows a range.' },
   { q: 'Is the calculator free to use?', a: 'Yes. The calculator and our whole service are free, and you are under no obligation.' },
 ];
 ---
@@ -50,15 +50,15 @@ const faq = [
 
     <MiniCheck source="phig-private-health-insurance-calculator" />
     <h2 id="assumptions">What the estimate assumes</h2>
-    <!-- FACTCHECK: homepage calculator logic. Public: employee 8.75% of income up to EUR 6,375/month (half of 17.5% = 14.6% + 2.9% avg additional rate, 2027); self-employed 17.5%, minimum base EUR 1,376.67/month. Private: base EUR 300 to 450/month total at age 32 for a mid-range plan, scaled by illustrative age factors (0.8 at 20 up to 2.4 at 60); employer pays half up to EUR 557.81 (2027). Confirm these are fine to show as "illustrative". -->
+    <!-- FACTCHECK: homepage calculator logic. Public incl. care: employee 10.55% (11.45% childless) of income up to EUR 6,375/month; self-employed 21.1% (22% childless), minimum base EUR 1,376.67/month. Private incl. care: base EUR 280 to 550/month total at age 32, scaled by illustrative age factors (0.82 at 20 up to 3.1 at 60); employer pays half up to EUR 672.56 (2027). Confirm these are fine to show as "illustrative". -->
     <ul>
-      <li><strong>Public health insurance.</strong> The calculator uses 17.5% of income: the general rate of 14.6% plus the average additional rate of 2.9% for 2027. Each fund sets its own additional rate. Employees pay half, employers pay half. The calculation stops at the contribution ceiling of <strong>€6,375 a month</strong> (€76,500 a year).</li>
-      <li><strong>Self-employed in public.</strong> You pay the full 17.5%. If your income is low, a minimum assessment base of <strong>€1,376.67 a month</strong> applies, which is about €241 a month for health insurance.</li>
+      <li><strong>Public health insurance.</strong> The calculator uses 17.5% of income for health insurance: the general rate of 14.6% plus the average additional rate of 2.9% for 2027. Each fund sets its own additional rate. Long-term care insurance adds 3.6%, or 4.5% without children. As an employee you pay 10.55% in total, or 11.45% without children. The calculation stops at the contribution ceiling of <strong>€6,375 a month</strong> (€76,500 a year).</li>
+      <li><strong>Self-employed in public.</strong> You pay the full 21.1%, or 22% without children. If your income is low, a minimum assessment base of <strong>€1,376.67 a month</strong> applies, which is about €290 a month, or €303 without children.</li>
       <li><strong>Private health insurance.</strong> The calculator shows a range for a mid-range plan. It starts from a base range for a 32-year-old and multiplies it by an <strong>age factor</strong>: younger starters pay less, older starters pay more. The age factors are illustrative, not taken from any insurer's tariffs.</li>
-      <li><strong>Employer share.</strong> For employees, the employer pays half of the private premium, up to <strong>€557.81 a month</strong> in 2027 for the health insurance part. The calculator shows what is left for you.</li>
+      <li><strong>Employer share.</strong> For employees, the employer pays half of the private premium, up to <strong>€672.56 a month</strong> in 2027 (€557.81 for health and €114.75 for long-term care). The calculator shows what is left for you.</li>
       <li><strong>Who can choose.</strong> Employees need a regular gross salary above <strong>€84,150 a year</strong> in 2027. Below that, the calculator shows that private health insurance is not open yet. See the <a href="/private-health-insurance-salary-threshold">private health insurance salary threshold</a> for what counts.</li>
     </ul>
-    <p>Long-term care insurance is an extra cost in both systems and is not included.</p>
+    <p>Long-term care insurance is included in the figures for both systems.</p>
 
     <h2 id="cannot-know">What the calculator cannot know</h2>
     <p>A tool with two sliders cannot see the things that move a private premium the most:</p>
